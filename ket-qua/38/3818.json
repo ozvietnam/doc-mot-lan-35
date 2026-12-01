@@ -1,0 +1,216 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "3818",
+    "nut": "bieu:3818",
+    "chuong": "38",
+    "ten": "Các nguyên tố hóa học đã được kích tạp dùng trong điện tử, ở dạng đĩa, tấm mỏng hoặc các dạng tương tự; các hợp chất hóa học đã được kích tạp dùng trong điện tử",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "173d3ebc7f6681f8b2c6695159def62a20d4b2277a6ca8e912fb35de017e6171",
+    "canCu": [
+      {
+        "idCau": "bieu:3818#1",
+        "trich": "Các nguyên tố hóa học đã được kích tạp dùng trong điện tử, ở dạng đĩa, tấm mỏng hoặc các dạng tương tự; các hợp chất hóa học đã được kích tạp dùng trong điện tử",
+        "vanTay": "ef70bad92469aa75327ed6fc95b1a716448233be67d2c814395f8a01c852b887"
+      },
+      {
+        "idCau": "nhom:3818:ct:1#1",
+        "trich": "Nhóm này bao gồm:",
+        "vanTay": "d85f89db0e6942093f3eeca2fa0aae4ebb35c9ce7de2e4454f27edb73705b6d2"
+      },
+      {
+        "idCau": "nhom:3818:ct:2#1",
+        "trich": "(1) Các nguyên tố hóa học thuộc Chương 28 (ví dụ, silic và selen) kích tạp, bởi Bo hoặc phospho chẳng hạn, thường theo tỷ lệ yêu cầu là một phần triệu, với điền kiện là chúng ở dạng đĩa, tấm mỏng hoặc các dạng tương tự.",
+        "vanTay": "d6af720f37e4eb8c5c750a89cd6ada390ed2b9a6ec948eecd3edbc1970ab5d5f"
+      },
+      {
+        "idCau": "nhom:3818:ct:3#1",
+        "trich": "(2) Các hợp chất hóa học như cadimi selenide và sulphide;",
+        "vanTay": "8bf5c232c4ac62c776032d5b43ca91a5a5f9bfa09215938b495069b33ede38d9"
+      },
+      {
+        "idCau": "nhom:3818:ct:4#1",
+        "trich": "Nhóm này bao gồm các hợp chất trên ở dạng tinh thể, đã hoặc chưa được đánh bóng, có hoặc không được phủ với một lớp epitaxi đồng nhất.",
+        "vanTay": "028819dfe455b9099fc73097151fc1eb8d994b15e625ec1c22b1e8c4485683ae"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Các nguyên tố hóa học đã được kích tạp dùng trong điện tử, ở dạng đĩa, tấm mỏng hoặc các dạng tương tự; các hợp chất hóa học đã được kích tạp dùng trong điện tử (ở bất kỳ dạng hình trụ, thanh, đĩa, tấm mỏng...).",
+        "canCu": [
+          {
+            "idCau": "bieu:3818#1",
+            "trich": "Các nguyên tố hóa học đã được kích tạp dùng trong điện tử, ở dạng đĩa, tấm mỏng hoặc các dạng tương tự; các hợp chất hóa học đã được kích tạp dùng trong điện tử",
+            "vanTay": "ef70bad92469aa75327ed6fc95b1a716448233be67d2c814395f8a01c852b887"
+          },
+          {
+            "idCau": "nhom:3818:ct:1#1",
+            "trich": "Nhóm này bao gồm:",
+            "vanTay": "d85f89db0e6942093f3eeca2fa0aae4ebb35c9ce7de2e4454f27edb73705b6d2"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Các nguyên tố hóa học thuộc Chương 28 ở dạng chưa gia công như mới kéo ra, hoặc ở dạng hình trụ hay hình que chưa cắt thành đĩa/tấm mỏng (Chương 28).",
+        "dich": "chuong:28",
+        "canCu": [
+          {
+            "idCau": "nhom:3818:ct:2#2",
+            "trich": "Khi chúng ở dạng chưa gia công như được kéo ra, hoặc ở dạng hình trụ hoặc hình que, thì chúng được phân loại vào Chương 28.",
+            "vanTay": "9812da567ac9afff8691ac8489d4f3c94169ebe3721d44465cd91926852fec37"
+          }
+        ]
+      },
+      {
+        "moTa": "Những tinh thể/tấm mỏng đã được gia công toàn diện hơn (ví dụ bằng khuếch tán chọn lọc) thành thiết bị bán dẫn (nhóm 85.41).",
+        "dich": "bieu:8541",
+        "canCu": [
+          {
+            "idCau": "nhom:3818:ct:5#1",
+            "trich": "Những hợp chất được gia công toàn diện hơn (ví dụ, bởi các quá trình khuyếch tán chọn lọc) được đưa vào nhóm 85.41 như các thiết bị bán dẫn.",
+            "vanTay": "643ef3fa3c69aa27515c3462d12418fa4999323f5a3cece27fcde0226d490ef6"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [],
+    "khongCanhTranh": [],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:3818",
+        "truc": "Phân nhánh cấp dưới của bieu:3818 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:381800"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:381800#1",
+            "trich": "Các nguyên tố hóa học đã được kích tạp dùng trong điện tử, ở dạng đĩa, tấm mỏng hoặc các dạng tương tự; các hợp chất hóa học đã được kích tạp dùng trong điện tử",
+            "vanTay": "ef70bad92469aa75327ed6fc95b1a716448233be67d2c814395f8a01c852b887"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:381800",
+        "truc": "Phân nhánh cấp dưới của bieu:381800 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38180000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38180000#1",
+            "trich": "Các nguyên tố hóa học đã được kích tạp dùng trong điện tử, ở dạng đĩa, tấm mỏng hoặc các dạng tương tự; các hợp chất hóa học đã được kích tạp dùng trong điện tử",
+            "vanTay": "ef70bad92469aa75327ed6fc95b1a716448233be67d2c814395f8a01c852b887"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:3818:8101",
+      "nut": "bieu:3818",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38",
+      "daTri": false,
+      "tap": [
+        "Các nguyên tố hóa học đã được kích tạp dùng trong điện tử, ở dạng đĩa, tấm mỏng hoặc các dạng tương tự; các hợp chất hóa học đã được kích tạp dùng trong điện tử"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Các nguyên tố hóa học đã được kích tạp dùng trong điện tử, ở dạng đĩa, tấm mỏng hoặc các dạng tương tự; các hợp chất hóa học đã được kích tạp dùng trong điện tử\" tại bieu:3818 không?",
+      "nguon": "bieu:3818#1",
+      "trich": "Các nguyên tố hóa học đã được kích tạp dùng trong điện tử, ở dạng đĩa, tấm mỏng hoặc các dạng tương tự; các hợp chất hóa học đã được kích tạp dùng trong điện tử",
+      "vanTay": "ef70bad92469aa75327ed6fc95b1a716448233be67d2c814395f8a01c852b887"
+    },
+    {
+      "id": "hs:bieu:381800:8101",
+      "nut": "bieu:381800",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3818",
+      "daTri": false,
+      "tap": [
+        "Các nguyên tố hóa học đã được kích tạp dùng trong điện tử, ở dạng đĩa, tấm mỏng hoặc các dạng tương tự; các hợp chất hóa học đã được kích tạp dùng trong điện tử"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Các nguyên tố hóa học đã được kích tạp dùng trong điện tử, ở dạng đĩa, tấm mỏng hoặc các dạng tương tự; các hợp chất hóa học đã được kích tạp dùng trong điện tử\" tại bieu:381800 không?",
+      "nguon": "bieu:381800#1",
+      "trich": "Các nguyên tố hóa học đã được kích tạp dùng trong điện tử, ở dạng đĩa, tấm mỏng hoặc các dạng tương tự; các hợp chất hóa học đã được kích tạp dùng trong điện tử",
+      "vanTay": "ef70bad92469aa75327ed6fc95b1a716448233be67d2c814395f8a01c852b887"
+    },
+    {
+      "id": "hs:bieu:38180000:8101",
+      "nut": "bieu:38180000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_381800",
+      "daTri": false,
+      "tap": [
+        "Các nguyên tố hóa học đã được kích tạp dùng trong điện tử, ở dạng đĩa, tấm mỏng hoặc các dạng tương tự; các hợp chất hóa học đã được kích tạp dùng trong điện tử"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Các nguyên tố hóa học đã được kích tạp dùng trong điện tử, ở dạng đĩa, tấm mỏng hoặc các dạng tương tự; các hợp chất hóa học đã được kích tạp dùng trong điện tử\" tại bieu:38180000 không?",
+      "nguon": "bieu:38180000#1",
+      "trich": "Các nguyên tố hóa học đã được kích tạp dùng trong điện tử, ở dạng đĩa, tấm mỏng hoặc các dạng tương tự; các hợp chất hóa học đã được kích tạp dùng trong điện tử",
+      "vanTay": "ef70bad92469aa75327ed6fc95b1a716448233be67d2c814395f8a01c852b887"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:381800",
+      "maSo": "381800",
+      "cap": 6,
+      "ten": "Các nguyên tố hóa học đã được kích tạp dùng trong điện tử, ở dạng đĩa, tấm mỏng hoặc các dạng tương tự; các hợp chất hóa học đã được kích tạp dùng trong điện tử",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3818 thỏa mãn trực tiếp mô tả của mã 381800: Các nguyên tố hóa học đã được kích tạp dùng trong điện tử, ở dạng đĩa, tấm mỏng hoặc các dạng tương tự; các hợp chất hóa học đã được kích tạp dùng trong điện tử.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:381800:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:381800#1",
+          "trich": "Các nguyên tố hóa học đã được kích tạp dùng trong điện tử, ở dạng đĩa, tấm mỏng hoặc các dạng tương tự; các hợp chất hóa học đã được kích tạp dùng trong điện tử",
+          "vanTay": "ef70bad92469aa75327ed6fc95b1a716448233be67d2c814395f8a01c852b887"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:38180000",
+      "maSo": "38180000",
+      "cap": 8,
+      "ten": "Các nguyên tố hóa học đã được kích tạp dùng trong điện tử, ở dạng đĩa, tấm mỏng hoặc các dạng tương tự; các hợp chất hóa học đã được kích tạp dùng trong điện tử",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3818 thỏa mãn trực tiếp mô tả của mã 38180000: Các nguyên tố hóa học đã được kích tạp dùng trong điện tử, ở dạng đĩa, tấm mỏng hoặc các dạng tương tự; các hợp chất hóa học đã được kích tạp dùng trong điện tử.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38180000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38180000#1",
+          "trich": "Các nguyên tố hóa học đã được kích tạp dùng trong điện tử, ở dạng đĩa, tấm mỏng hoặc các dạng tương tự; các hợp chất hóa học đã được kích tạp dùng trong điện tử",
+          "vanTay": "ef70bad92469aa75327ed6fc95b1a716448233be67d2c814395f8a01c852b887"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

@@ -1,0 +1,3335 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "3827",
+    "nut": "bieu:3827",
+    "chuong": "38",
+    "ten": "Các hỗn hợp chứa các dẫn xuất đã halogen hóa của metan, etan hoặc propan, chưa được chi tiết hoặc ghi ở nơi khác",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "24601f6a70d882c95ab0a7a744ce0ffa4da7eaf83b4fd1fdbd231f0500c4cd36",
+    "canCu": [
+      {
+        "idCau": "bieu:3827#1",
+        "trich": "Các hỗn hợp chứa các dẫn xuất đã halogen hóa của metan, etan hoặc propan, chưa được chi tiết hoặc ghi ở nơi khác",
+        "vanTay": "be52c41c78dc1ff394f9a0bdc7319e66d17ae4764033033377fff18f0b5bf0d6"
+      },
+      {
+        "idCau": "phan:VI:cg:4#1",
+        "trich": "4. Trường hợp sản phẩm đáp ứng mô tả tại một hoặc nhiều nhóm trong Phần VI do được mô tả theo tên hoặc nhóm chức và đáp ứng nhóm 38.27, thì sản phẩm đó được phân loại vào nhóm tương ứng theo tên hoặc nhóm chức và không phân loại vào nhóm 38.27.",
+        "vanTay": "c966054e7511d4bb3b17a882a50fd295f4dc1d210e963f65aad22ff9272fb82a"
+      },
+      {
+        "idCau": "phan:VI:kq:13#1",
+        "trich": "Chú giải Phần 4 quy định rằng nhóm 38.27 không được ưu tiên hơn các nhóm khác trong Phần VI khi đề cập đến hàng hóa theo tên hoặc nhóm chức.",
+        "vanTay": "8d766e770de0f93e2c6af620766db969325776eebe422ec0431c530eb3b6016a"
+      },
+      {
+        "idCau": "phan:VI:kq:13#3",
+        "trich": "Tuy nhiên, cần lưu ý rằng nhóm 38.27 được ưu tiên hơn nhóm 38.24 vì nhóm này không đề cập đến những hàng hóa đó theo tên hoặc nhóm chức.",
+        "vanTay": "1ae46613a768669102ac712e127901bd211bc6ab90ab09a744bab3df678316ef"
+      },
+      {
+        "idCau": "nhom:3827:ct:1#1",
+        "trich": "Nhóm này bao gồm các hỗn hợp chứa các dẫn xuất halogen hóa của metan, etan hoặc propan, kể cả hỗn hợp của các dẫn xuất halogen hóa đó với các chất khác.",
+        "vanTay": "3a700d3edc648ea03e31202fbebea16241ad36fcd15e944314c3c4a8442b6e5c"
+      },
+      {
+        "idCau": "nhom:3827:ct:3#1",
+        "trich": "Theo Chú giải 4 của Phần VI, trường hợp sản phẩm đáp ứng mô tả tại một hoặc nhiều nhóm trong Phần VI do được mô tả theo tên hoặc nhóm chức và đáp ứng nhóm 38.27, thì sản phẩm đó được phân loại vào nhóm tương ứng theo tên hoặc nhóm chức và không phân loại vào nhóm 38.27.",
+        "vanTay": "75f66169af5406686ea011a4b818184d261e16d0a338f5ca11adaeafa4b7ce8a"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Các hỗn hợp chứa các dẫn xuất đã halogen hóa của metan, etan hoặc propan (như CFCs, HCFCs, HFCs, PFCs, HBFCs, Halons, methyl bromide, carbon tetrachloride, methyl chloroform...), chưa được chi tiết hoặc ghi ở nơi khác.",
+        "canCu": [
+          {
+            "idCau": "bieu:3827#1",
+            "trich": "Các hỗn hợp chứa các dẫn xuất đã halogen hóa của metan, etan hoặc propan, chưa được chi tiết hoặc ghi ở nơi khác",
+            "vanTay": "be52c41c78dc1ff394f9a0bdc7319e66d17ae4764033033377fff18f0b5bf0d6"
+          },
+          {
+            "idCau": "phan:VI:cg:4#1",
+            "trich": "4. Trường hợp sản phẩm đáp ứng mô tả tại một hoặc nhiều nhóm trong Phần VI do được mô tả theo tên hoặc nhóm chức và đáp ứng nhóm 38.27, thì sản phẩm đó được phân loại vào nhóm tương ứng theo tên hoặc nhóm chức và không phân loại vào nhóm 38.27.",
+            "vanTay": "c966054e7511d4bb3b17a882a50fd295f4dc1d210e963f65aad22ff9272fb82a"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Các dẫn xuất đã halogen hóa của hydrocarbon xác định về mặt hóa học riêng biệt (nhóm 29.03).",
+        "dich": "bieu:2903",
+        "canCu": [
+          {
+            "idCau": "chuong:38:cg:1:a#1",
+            "trich": "(a) Các nguyên tố hoặc các hợp chất được xác định về mặt hóa học riêng biệt trừ những trường hợp sau:",
+            "vanTay": "85a0162a92f7fa2a7cbd0340e27f9637af77c82cefa564f7dc2f322be03550c0"
+          }
+        ]
+      },
+      {
+        "moTa": "Các sản phẩm đáp ứng mô tả tại một hoặc nhiều nhóm khác trong Phần VI theo tên hoặc nhóm chức (như nhóm 38.08, 38.13, 38.14...) theo Chú giải 4 Phần VI; hoặc dầu từ dầu mỏ/khoáng bitum chứa từ 70% trở lên (nhóm 27.10).",
+        "dich": "bieu:3814",
+        "canCu": [
+          {
+            "idCau": "phan:VI:cg:4#1",
+            "trich": "4. Trường hợp sản phẩm đáp ứng mô tả tại một hoặc nhiều nhóm trong Phần VI do được mô tả theo tên hoặc nhóm chức và đáp ứng nhóm 38.27, thì sản phẩm đó được phân loại vào nhóm tương ứng theo tên hoặc nhóm chức và không phân loại vào nhóm 38.27.",
+            "vanTay": "c966054e7511d4bb3b17a882a50fd295f4dc1d210e963f65aad22ff9272fb82a"
+          },
+          {
+            "idCau": "phan:VI:kq:13#1",
+            "trich": "Chú giải Phần 4 quy định rằng nhóm 38.27 không được ưu tiên hơn các nhóm khác trong Phần VI khi đề cập đến hàng hóa theo tên hoặc nhóm chức.",
+            "vanTay": "8d766e770de0f93e2c6af620766db969325776eebe422ec0431c530eb3b6016a"
+          },
+          {
+            "idCau": "phan:VI:kq:13#2",
+            "trich": "Vì vậy, ví dụ, hàng hóa có thể thuộc loại đầu tiên của nhóm 38.14, như “hỗn hợp dung môi hữu cơ” và nhóm 38.27, sẽ được phân loại vào nhóm 38.14, mặc dù nội dung của các loại đầu tiên của nhóm 38.14 và nhóm 38.27 có cùng cụm từ “chưa được chi tiết hoặc ghi ở nơi khác”.",
+            "vanTay": "241516248944661470cc95297f8bef7bc59e731222a433b7108bbc7bd00e92cb"
+          },
+          {
+            "idCau": "nhom:3827:ct:3#1",
+            "trich": "Theo Chú giải 4 của Phần VI, trường hợp sản phẩm đáp ứng mô tả tại một hoặc nhiều nhóm trong Phần VI do được mô tả theo tên hoặc nhóm chức và đáp ứng nhóm 38.27, thì sản phẩm đó được phân loại vào nhóm tương ứng theo tên hoặc nhóm chức và không phân loại vào nhóm 38.27.",
+            "vanTay": "75f66169af5406686ea011a4b818184d261e16d0a338f5ca11adaeafa4b7ce8a"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "2710",
+        "tenNhom": "Dầu có nguồn gốc từ dầu mỏ và các loại dầu thu được từ các khoáng bi-tum, trừ dầu thô; các chế phẩm chưa được chi tiết hoặc ghi ở nơi khác, có chứa hàm lượng từ 70% trở lên là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ các khoáng bi-tum, những loại dầu này là thành phần cơ bản của các chế phẩm đó; dầu thải. (SEN)",
+        "phanRanh": "Nhóm 38.27 bao gồm: Các hỗn hợp chứa các dẫn xuất đã halogen hóa của metan, etan hoặc propan, chưa được chi tiết hoặc ghi ở nơi khác; phân biệt với nhóm 27.10 (Dầu có nguồn gốc từ dầu mỏ và các loại dầu thu được từ các khoáng bi-tum, trừ dầu thô; các chế phẩm chưa được chi tiết hoặc ghi ở nơi khác, có chứa hàm lượng từ 70% trở lên là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ các khoáng bi-tum, những loại dầu này là thành phần cơ bản của các chế phẩm đó; dầu thải. (SEN)) theo bản chất hóa học, mức độ chế biến/pha trộn, tỷ lệ thành phần hoặc quy tắc ưu tiên tại Chú giải Phần VI và Chú giải Chương 38.",
+        "canCu": [
+          {
+            "idCau": "bieu:3827#1",
+            "trich": "Các hỗn hợp chứa các dẫn xuất đã halogen hóa của metan, etan hoặc propan, chưa được chi tiết hoặc ghi ở nơi khác",
+            "vanTay": "be52c41c78dc1ff394f9a0bdc7319e66d17ae4764033033377fff18f0b5bf0d6"
+          },
+          {
+            "idCau": "bieu:2710#1",
+            "trich": "Dầu có nguồn gốc từ dầu mỏ và các loại dầu thu được từ các khoáng bi-tum, trừ dầu thô; các chế phẩm chưa được chi tiết hoặc ghi ở nơi khác, có chứa hàm lượng từ 70% trở lên là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ các khoáng bi-tum, những loại dầu này là thành phần cơ bản của các chế phẩm đó; dầu thải. (SEN)",
+            "vanTay": "752cab2783c64f0e5a5cacd57007cecdc5ca12b6d80de614e088c8d3c95c7c55"
+          }
+        ]
+      },
+      {
+        "nhom": "2903",
+        "tenNhom": "Dẫn xuất halogen hóa của hydrocarbon",
+        "phanRanh": "Nhóm 38.27 bao gồm: Các hỗn hợp chứa các dẫn xuất đã halogen hóa của metan, etan hoặc propan, chưa được chi tiết hoặc ghi ở nơi khác; phân biệt với nhóm 29.03 (Dẫn xuất halogen hóa của hydrocarbon) theo bản chất hóa học, mức độ chế biến/pha trộn, tỷ lệ thành phần hoặc quy tắc ưu tiên tại Chú giải Phần VI và Chú giải Chương 38.",
+        "canCu": [
+          {
+            "idCau": "bieu:3827#1",
+            "trich": "Các hỗn hợp chứa các dẫn xuất đã halogen hóa của metan, etan hoặc propan, chưa được chi tiết hoặc ghi ở nơi khác",
+            "vanTay": "be52c41c78dc1ff394f9a0bdc7319e66d17ae4764033033377fff18f0b5bf0d6"
+          },
+          {
+            "idCau": "bieu:2903#1",
+            "trich": "Dẫn xuất halogen hóa của hydrocarbon",
+            "vanTay": "35499520d361fd1113067925722852cfe21dd4f2d4bc6f350f3133888d7bf738"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [
+      {
+        "nhom": "3826",
+        "tenNhom": "Diesel sinh học và hỗn hợp của chúng, không chứa hoặc chứa dưới 70% trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ các khoáng bi-tum",
+        "lyDo": "Nhóm 3826 (Diesel sinh học và hỗn hợp của chúng, không chứa hoặc chứa dưới 70% trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ các khoáng bi-tum) có bản chất hàng hóa và phạm vi định danh khác biệt rõ rệt với nhóm 3827 (Các hỗn hợp chứa các dẫn xuất đã halogen hóa của metan, etan hoặc propan, chưa được chi tiết hoặc ghi ở nơi khác), chỉ trùng từ khóa bề mặt trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:3827#1",
+            "trich": "Các hỗn hợp chứa các dẫn xuất đã halogen hóa của metan, etan hoặc propan, chưa được chi tiết hoặc ghi ở nơi khác",
+            "vanTay": "be52c41c78dc1ff394f9a0bdc7319e66d17ae4764033033377fff18f0b5bf0d6"
+          },
+          {
+            "idCau": "bieu:3826#1",
+            "trich": "Diesel sinh học và hỗn hợp của chúng, không chứa hoặc chứa dưới 70% trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ các khoáng bi-tum",
+            "vanTay": "6edb93b521fe2c39bdb5137844519d932ad852614a436aa0f6c06b483306043e"
+          }
+        ]
+      },
+      {
+        "nhom": "2713",
+        "tenNhom": "Cốc dầu mỏ, bi-tum dầu mỏ và các cặn khác từ dầu có nguồn gốc từ dầu mỏ hoặc từ các loại dầu thu được từ các khoáng bi-tum",
+        "lyDo": "Nhóm 2713 (Cốc dầu mỏ, bi-tum dầu mỏ và các cặn khác từ dầu có nguồn gốc từ dầu mỏ hoặc từ các loại dầu thu được từ các khoáng bi-tum) có bản chất hàng hóa và phạm vi định danh khác biệt rõ rệt với nhóm 3827 (Các hỗn hợp chứa các dẫn xuất đã halogen hóa của metan, etan hoặc propan, chưa được chi tiết hoặc ghi ở nơi khác), chỉ trùng từ khóa bề mặt trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:3827#1",
+            "trich": "Các hỗn hợp chứa các dẫn xuất đã halogen hóa của metan, etan hoặc propan, chưa được chi tiết hoặc ghi ở nơi khác",
+            "vanTay": "be52c41c78dc1ff394f9a0bdc7319e66d17ae4764033033377fff18f0b5bf0d6"
+          },
+          {
+            "idCau": "bieu:2713#1",
+            "trich": "Cốc dầu mỏ, bi-tum dầu mỏ và các cặn khác từ dầu có nguồn gốc từ dầu mỏ hoặc từ các loại dầu thu được từ các khoáng bi-tum",
+            "vanTay": "7af0c316e46c460041bb449df664462bc07886edb9e8f0f078b98d635338d991"
+          }
+        ]
+      },
+      {
+        "nhom": "3403",
+        "tenNhom": "Các chế phẩm bôi trơn (kể cả các chế phẩm dầu cắt, các chế phẩm dùng cho việc tháo bu lông hoặc đai ốc, các chế phẩm chống gỉ hoặc chống mài mòn và các chế phẩm dùng cho việc tách khuôn đúc, có thành phần cơ bản là dầu bôi trơn) và các chế phẩm dùng để xử lý bằng dầu hoặc mỡ cho các vật liệu dệt, da thuộc, da lông hoặc các vật liệu khác, nhưng trừ các chế phẩm có thành phần cơ bản chứa từ 70% trở lên tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum",
+        "lyDo": "Nhóm 3403 (Các chế phẩm bôi trơn (kể cả các chế phẩm dầu cắt, các chế phẩm dùng cho việc tháo bu lông hoặc đai ốc, các chế phẩm chống gỉ hoặc chống mài mòn và các chế phẩm dùng cho việc tách khuôn đúc, có thành phần cơ bản là dầu bôi trơn) và các chế phẩm dùng để xử lý bằng dầu hoặc mỡ cho các vật liệu dệt, da thuộc, da lông hoặc các vật liệu khác, nhưng trừ các chế phẩm có thành phần cơ bản chứa từ 70% trở lên tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum) có bản chất hàng hóa và phạm vi định danh khác biệt rõ rệt với nhóm 3827 (Các hỗn hợp chứa các dẫn xuất đã halogen hóa của metan, etan hoặc propan, chưa được chi tiết hoặc ghi ở nơi khác), chỉ trùng từ khóa bề mặt trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:3827#1",
+            "trich": "Các hỗn hợp chứa các dẫn xuất đã halogen hóa của metan, etan hoặc propan, chưa được chi tiết hoặc ghi ở nơi khác",
+            "vanTay": "be52c41c78dc1ff394f9a0bdc7319e66d17ae4764033033377fff18f0b5bf0d6"
+          },
+          {
+            "idCau": "bieu:3403#1",
+            "trich": "Các chế phẩm bôi trơn (kể cả các chế phẩm dầu cắt, các chế phẩm dùng cho việc tháo bu lông hoặc đai ốc, các chế phẩm chống gỉ hoặc chống mài mòn và các chế phẩm dùng cho việc tách khuôn đúc, có thành phần cơ bản là dầu bôi trơn) và các chế phẩm dùng để xử lý bằng dầu hoặc mỡ cho các vật liệu dệt, da thuộc, da lông hoặc các vật liệu khác, nhưng trừ các chế phẩm có thành phần cơ bản chứa từ 70% trở lên tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum",
+            "vanTay": "8063479d747cf70f38eb7ff48f01542d83f11ad06564e70f5f36bf9ba2bb0b90"
+          }
+        ]
+      },
+      {
+        "nhom": "2709",
+        "tenNhom": "Dầu mỏ và các loại dầu thu được từ các khoáng bi-tum, ở dạng thô",
+        "lyDo": "Nhóm 2709 (Dầu mỏ và các loại dầu thu được từ các khoáng bi-tum, ở dạng thô) có bản chất hàng hóa và phạm vi định danh khác biệt rõ rệt với nhóm 3827 (Các hỗn hợp chứa các dẫn xuất đã halogen hóa của metan, etan hoặc propan, chưa được chi tiết hoặc ghi ở nơi khác), chỉ trùng từ khóa bề mặt trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:3827#1",
+            "trich": "Các hỗn hợp chứa các dẫn xuất đã halogen hóa của metan, etan hoặc propan, chưa được chi tiết hoặc ghi ở nơi khác",
+            "vanTay": "be52c41c78dc1ff394f9a0bdc7319e66d17ae4764033033377fff18f0b5bf0d6"
+          },
+          {
+            "idCau": "bieu:2709#1",
+            "trich": "Dầu mỏ và các loại dầu thu được từ các khoáng bi-tum, ở dạng thô",
+            "vanTay": "0ffa3756e9e9d02a60bcc3106a28e80479cf3bcfb1ae16e2aaca0db8d6e015eb"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:3827",
+        "truc": "Phân nhánh cấp dưới của bieu:3827 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38271",
+          "bieu:382720",
+          "bieu:38273",
+          "bieu:382740",
+          "bieu:38275",
+          "bieu:38276",
+          "bieu:382790"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38271#1",
+            "trich": "- Chứa chlorofluorocarbons (CFCs), chứa hoặc không chứa hydrochlorofluorocarbons (HCFCs), perfluorocarbons (PFCs) hoặc hydrofluorocarbons (HFCs); chứa hydrobromofluorocarbons (HBFCs); chứa carbon tetrachloride; chứa 1,1,1-trichloroethane (methyl chloroform):",
+            "vanTay": "1009899deb63e83dc198ed28f9ae86d58d72cbf7480108b17e48a22274b816a4"
+          },
+          {
+            "idCau": "bieu:382720#1",
+            "trich": "- Chứa bromochlorodifluoromethane (Halon-1211), bromotrifluoromethane (Halon-1301) hoặc dibromotetrafluoroethanes (Halon-2402)",
+            "vanTay": "07a2206613c9d00e13f90a864f4bedbdd70cd987cb72cc9a364f615d4ad1685b"
+          },
+          {
+            "idCau": "bieu:38273#1",
+            "trich": "- Chứa hydrochlorofluorocarbons (HCFCs), chứa hoặc không chứa perfluorocarbons (PFCs) hoặc hydrofluorocarbons (HFCs), nhưng không chứa chlorofluorocarbons (CFCs):",
+            "vanTay": "9464d3943d55861ba9f32784996d096f35a5d0a52745304411ebd4fb44f1511b"
+          },
+          {
+            "idCau": "bieu:382740#1",
+            "trich": "- Chứa methyl bromide (bromomethane) hoặc bromochloromethane",
+            "vanTay": "9ee55e846c146e3670058bc224f247e3ce2aa8bd4cb29948c03e47286a43c016"
+          },
+          {
+            "idCau": "bieu:38275#1",
+            "trich": "- Chứa trifluoromethane (HFC-23) hoặc perfluorocarbons (PFCs) nhưng không chứa chlorofluorocarbons (CFCs) hoặc hydrochlorofluorocarbons (HCFCs):",
+            "vanTay": "885d514716895c296429b4d907619031c757307aedbda37bae480a217906d05c"
+          },
+          {
+            "idCau": "bieu:38276#1",
+            "trich": "- Chứa các hydrofluorocarbons (HFCs) khác nhưng không chứa chlorofluorocarbons (CFCs) hoặc hydrochlorofluorocarbons (HCFCs):",
+            "vanTay": "ef061ddb475af5b031957dba165699bc08f3fb0177c500293a834bf6459ed3da"
+          },
+          {
+            "idCau": "bieu:382790#1",
+            "trich": "- Loại khác",
+            "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:38271",
+        "truc": "Phân nhánh cấp dưới của bieu:38271 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:382711",
+          "bieu:382712",
+          "bieu:382713",
+          "bieu:382714"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:382711#1",
+            "trich": "- - Chứa chlorofluorocarbons (CFCs), chứa hoặc không chứa hydrochlorofluorocarbons (HCFCs), perfluorocarbons (PFCs) hoặc hydrofluorocarbons (HFCs):",
+            "vanTay": "42944b053d4b1ff69a908ab3a3d3bc068ec137ba1b42c578da6be0d60335593f"
+          },
+          {
+            "idCau": "bieu:382712#1",
+            "trich": "- - Chứa hydrobromofluorocarbons (HBFCs)",
+            "vanTay": "d467825bbeb3c41894beee37dc369d79c7b302766e9dd5ce513e24f63f79f783"
+          },
+          {
+            "idCau": "bieu:382713#1",
+            "trich": "- - Chứa carbon tetrachloride",
+            "vanTay": "bda3c8cb306d884073e41890bc4ff19fd32c405052b1a5ac73e2d2bc9866100f"
+          },
+          {
+            "idCau": "bieu:382714#1",
+            "trich": "- - Chứa 1,1,1-trichloroethane (methyl chloroform)",
+            "vanTay": "11394c65a106857cfbf3e4e04ec30003d926eb94fadfa1d477d11c75f8f039cc"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:382711",
+        "truc": "Phân nhánh cấp dưới của bieu:382711 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38271110",
+          "bieu:38271190"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38271110#1",
+            "trich": "- - - Dầu dùng cho máy biến điện (máy biến áp và máy biến dòng) và bộ phận ngắt mạch, có hàm lượng nhỏ hơn 70% tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ các khoáng bi-tum (SEN)",
+            "vanTay": "828a8d7dfb3ebd0eb3e63fbbb5de8034cf6c66b67724ad5c0779beaf1c55ad79"
+          },
+          {
+            "idCau": "bieu:38271190#1",
+            "trich": "- - - Loại khác",
+            "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:382712",
+        "truc": "Phân nhánh cấp dưới của bieu:382712 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38271200"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38271200#1",
+            "trich": "- - Chứa hydrobromofluorocarbons (HBFCs)",
+            "vanTay": "d467825bbeb3c41894beee37dc369d79c7b302766e9dd5ce513e24f63f79f783"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:382713",
+        "truc": "Phân nhánh cấp dưới của bieu:382713 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38271300"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38271300#1",
+            "trich": "- - Chứa carbon tetrachloride",
+            "vanTay": "bda3c8cb306d884073e41890bc4ff19fd32c405052b1a5ac73e2d2bc9866100f"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:382714",
+        "truc": "Phân nhánh cấp dưới của bieu:382714 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38271400"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38271400#1",
+            "trich": "- - Chứa 1,1,1-trichloroethane (methyl chloroform)",
+            "vanTay": "11394c65a106857cfbf3e4e04ec30003d926eb94fadfa1d477d11c75f8f039cc"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:382720",
+        "truc": "Phân nhánh cấp dưới của bieu:382720 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38272000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38272000#1",
+            "trich": "- Chứa bromochlorodifluoromethane (Halon-1211), bromotrifluoromethane (Halon-1301) hoặc dibromotetrafluoroethanes (Halon-2402)",
+            "vanTay": "07a2206613c9d00e13f90a864f4bedbdd70cd987cb72cc9a364f615d4ad1685b"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:38273",
+        "truc": "Phân nhánh cấp dưới của bieu:38273 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:382731",
+          "bieu:382732",
+          "bieu:382739"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:382731#1",
+            "trich": "- - Chứa các chất của các phân nhóm từ 2903.41 đến 2903.48",
+            "vanTay": "e3517e22ecaa7b418e45ecf2f77af8c7f02646f722a5af73141a706ffe9d61ce"
+          },
+          {
+            "idCau": "bieu:382732#1",
+            "trich": "- - Loại khác, chứa các chất của các phân nhóm từ 2903.71 đến 2903.75",
+            "vanTay": "0b2a10825029e94e3180ac2f39662ac9180dedb645e4c4f3c969477a6e29ebe1"
+          },
+          {
+            "idCau": "bieu:382739#1",
+            "trich": "- - Loại khác:",
+            "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:382731",
+        "truc": "Phân nhánh cấp dưới của bieu:382731 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38273100"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38273100#1",
+            "trich": "- - Chứa các chất của các phân nhóm từ 2903.41 đến 2903.48",
+            "vanTay": "e3517e22ecaa7b418e45ecf2f77af8c7f02646f722a5af73141a706ffe9d61ce"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:382732",
+        "truc": "Phân nhánh cấp dưới của bieu:382732 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38273200"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38273200#1",
+            "trich": "- - Loại khác, chứa các chất của các phân nhóm từ 2903.71 đến 2903.75",
+            "vanTay": "0b2a10825029e94e3180ac2f39662ac9180dedb645e4c4f3c969477a6e29ebe1"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:382739",
+        "truc": "Phân nhánh cấp dưới của bieu:382739 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38273910",
+          "bieu:38273990"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38273910#1",
+            "trich": "- - - Dầu dùng cho máy biến điện (máy biến áp và máy biến dòng) và bộ phận ngắt mạch, có hàm lượng nhỏ hơn 70% tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ các khoáng bi-tum (SEN)",
+            "vanTay": "828a8d7dfb3ebd0eb3e63fbbb5de8034cf6c66b67724ad5c0779beaf1c55ad79"
+          },
+          {
+            "idCau": "bieu:38273990#1",
+            "trich": "- - - Loại khác",
+            "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:382740",
+        "truc": "Phân nhánh cấp dưới của bieu:382740 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38274000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38274000#1",
+            "trich": "- Chứa methyl bromide (bromomethane) hoặc bromochloromethane",
+            "vanTay": "9ee55e846c146e3670058bc224f247e3ce2aa8bd4cb29948c03e47286a43c016"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:38275",
+        "truc": "Phân nhánh cấp dưới của bieu:38275 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:382751",
+          "bieu:382759"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:382751#1",
+            "trich": "- - Chứa trifluoromethane (HFC-23)",
+            "vanTay": "0997e1da54d1f7a1a3222132414ae748fc549a735d0525a8e2b090c33caaec72"
+          },
+          {
+            "idCau": "bieu:382759#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:382751",
+        "truc": "Phân nhánh cấp dưới của bieu:382751 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38275100"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38275100#1",
+            "trich": "- - Chứa trifluoromethane (HFC-23)",
+            "vanTay": "0997e1da54d1f7a1a3222132414ae748fc549a735d0525a8e2b090c33caaec72"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:382759",
+        "truc": "Phân nhánh cấp dưới của bieu:382759 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38275900"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38275900#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:38276",
+        "truc": "Phân nhánh cấp dưới của bieu:38276 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:382761",
+          "bieu:382762",
+          "bieu:382763",
+          "bieu:382764",
+          "bieu:382765",
+          "bieu:382768",
+          "bieu:382769"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:382761#1",
+            "trich": "- - Chứa từ 15% trở lên tính theo khối lượng là 1,1,1-trifluoroethane (HFC-143a):",
+            "vanTay": "56c8a4630813ac2389dc6c4f5e959df110294604681c6e4ab258fc5285e3e636"
+          },
+          {
+            "idCau": "bieu:382762#1",
+            "trich": "- - Loại khác, chưa được chi tiết tại phân nhóm trên, chứa từ 55% trở lên tính theo khối lượng là pentafluoroethane (HFC-125) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)",
+            "vanTay": "8477e896b7566193512fc815a876bba0502a038ed7e51d028359ce0aaaa825ba"
+          },
+          {
+            "idCau": "bieu:382763#1",
+            "trich": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 40% trở lên tính theo khối lượng là pentafluoroethane (HFC-125):",
+            "vanTay": "888ed20bcfa938f916b40040507356298a3c1c2d43645d11d1247f85274d0106"
+          },
+          {
+            "idCau": "bieu:382764#1",
+            "trich": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 30% trở lên tính theo khối lượng là 1,1,1,2-tetrafluoroethane (HFC-134a) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)",
+            "vanTay": "fc2092292c177d5e5aaa142fccc78679e2cab07bdaf3418ceb0102f919c4cfb1"
+          },
+          {
+            "idCau": "bieu:382765#1",
+            "trich": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 20% trở lên tính theo khối lượng là difluoromethane (HFC-32) và từ 20% trở lên tính theo khối lượng là pentafluoroethane (HFC-125)",
+            "vanTay": "4d31e53613091af4c09e31faa5d48a16cf2aa104aaf8a134555b3ce87701773f"
+          },
+          {
+            "idCau": "bieu:382768#1",
+            "trich": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa các chất thuộc các phân nhóm từ 2903.41 đến 2903.48",
+            "vanTay": "0e3406860522115651be6248c44b82d2a61cfdfacdaae04ed4aa745f2afd699b"
+          },
+          {
+            "idCau": "bieu:382769#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:382761",
+        "truc": "Phân nhánh cấp dưới của bieu:382761 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38276110",
+          "bieu:38276120",
+          "bieu:38276190"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38276110#1",
+            "trich": "- - - Chứa hỗn hợp của HFC-125, HFC-143a và HFC-134a (HFC-404a)",
+            "vanTay": "9e1a7509eec7e23d68805eb3d751f459146eb792803835aefc321657b357c085"
+          },
+          {
+            "idCau": "bieu:38276120#1",
+            "trich": "- - - Chứa hỗn hợp của HFC-125 và HFC-143a (HFC-507a)",
+            "vanTay": "23ab72cf42d5deade9d6b2544ebe31213bed7e47aa3e2427bed664dcfe625987"
+          },
+          {
+            "idCau": "bieu:38276190#1",
+            "trich": "- - - Loại khác",
+            "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:382762",
+        "truc": "Phân nhánh cấp dưới của bieu:382762 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38276200"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38276200#1",
+            "trich": "- - Loại khác, chưa được chi tiết tại phân nhóm trên, chứa từ 55% trở lên tính theo khối lượng là pentafluoroethane (HFC-125) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)",
+            "vanTay": "8477e896b7566193512fc815a876bba0502a038ed7e51d028359ce0aaaa825ba"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:382763",
+        "truc": "Phân nhánh cấp dưới của bieu:382763 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38276310",
+          "bieu:38276390"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38276310#1",
+            "trich": "- - - Chứa hỗn hợp của HFC-32 và HFC-125 (HFC-410a)",
+            "vanTay": "1543e0a7f9ede9852bf8f34ee95a3b272d1ec5a2b3e7c86f14a96f7b22abf7c0"
+          },
+          {
+            "idCau": "bieu:38276390#1",
+            "trich": "- - - Loại khác",
+            "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:382764",
+        "truc": "Phân nhánh cấp dưới của bieu:382764 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38276400"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38276400#1",
+            "trich": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 30% trở lên tính theo khối lượng là 1,1,1,2-tetrafluoroethane (HFC-134a) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)",
+            "vanTay": "fc2092292c177d5e5aaa142fccc78679e2cab07bdaf3418ceb0102f919c4cfb1"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:382765",
+        "truc": "Phân nhánh cấp dưới của bieu:382765 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38276500"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38276500#1",
+            "trich": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 20% trở lên tính theo khối lượng là difluoromethane (HFC-32) và từ 20% trở lên tính theo khối lượng là pentafluoroethane (HFC-125)",
+            "vanTay": "4d31e53613091af4c09e31faa5d48a16cf2aa104aaf8a134555b3ce87701773f"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:382768",
+        "truc": "Phân nhánh cấp dưới của bieu:382768 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38276800"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38276800#1",
+            "trich": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa các chất thuộc các phân nhóm từ 2903.41 đến 2903.48",
+            "vanTay": "0e3406860522115651be6248c44b82d2a61cfdfacdaae04ed4aa745f2afd699b"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:382769",
+        "truc": "Phân nhánh cấp dưới của bieu:382769 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38276900"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38276900#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:382790",
+        "truc": "Phân nhánh cấp dưới của bieu:382790 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38279000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38279000#1",
+            "trich": "- Loại khác",
+            "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:3827:8101",
+      "nut": "bieu:3827",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38",
+      "daTri": false,
+      "tap": [
+        "Các hỗn hợp chứa các dẫn xuất đã halogen hóa của metan, etan hoặc propan, chưa được chi tiết hoặc ghi ở nơi khác"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Các hỗn hợp chứa các dẫn xuất đã halogen hóa của metan, etan hoặc propan, chưa được chi tiết hoặc ghi ở nơi khác\" tại bieu:3827 không?",
+      "nguon": "bieu:3827#1",
+      "trich": "Các hỗn hợp chứa các dẫn xuất đã halogen hóa của metan, etan hoặc propan, chưa được chi tiết hoặc ghi ở nơi khác",
+      "vanTay": "be52c41c78dc1ff394f9a0bdc7319e66d17ae4764033033377fff18f0b5bf0d6"
+    },
+    {
+      "id": "hs:bieu:38271:8101",
+      "nut": "bieu:38271",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3827",
+      "daTri": false,
+      "tap": [
+        "Chứa chlorofluorocarbons (CFCs), chứa hoặc không chứa hydrochlorofluorocarbons (HCFCs), perfluorocarbons (PFCs) hoặc hydrofluorocarbons (HFCs); chứa hydrobromofluorocarbons (HBFCs); chứa carbon tetrachloride; chứa 1,1,1-trichloroethane (methyl chloroform)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chứa chlorofluorocarbons (CFCs), chứa hoặc không chứa hydrochlorofluorocarbons (HCFCs), perfluorocarbons (PFCs) hoặc hydrofluorocarbons (HFCs); chứa hydrobromofluorocarbons (HBFCs); chứa carbon tetrachloride; chứa 1,1,1-trichloroethane (methyl chloroform)\" tại bieu:38271 không?",
+      "nguon": "bieu:38271#1",
+      "trich": "- Chứa chlorofluorocarbons (CFCs), chứa hoặc không chứa hydrochlorofluorocarbons (HCFCs), perfluorocarbons (PFCs) hoặc hydrofluorocarbons (HFCs); chứa hydrobromofluorocarbons (HBFCs); chứa carbon tetrachloride; chứa 1,1,1-trichloroethane (methyl chloroform):",
+      "vanTay": "1009899deb63e83dc198ed28f9ae86d58d72cbf7480108b17e48a22274b816a4"
+    },
+    {
+      "id": "hs:bieu:382711:8101",
+      "nut": "bieu:382711",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38271",
+      "daTri": false,
+      "tap": [
+        "Chứa chlorofluorocarbons (CFCs), chứa hoặc không chứa hydrochlorofluorocarbons (HCFCs), perfluorocarbons (PFCs) hoặc hydrofluorocarbons (HFCs)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chứa chlorofluorocarbons (CFCs), chứa hoặc không chứa hydrochlorofluorocarbons (HCFCs), perfluorocarbons (PFCs) hoặc hydrofluorocarbons (HFCs)\" tại bieu:382711 không?",
+      "nguon": "bieu:382711#1",
+      "trich": "- - Chứa chlorofluorocarbons (CFCs), chứa hoặc không chứa hydrochlorofluorocarbons (HCFCs), perfluorocarbons (PFCs) hoặc hydrofluorocarbons (HFCs):",
+      "vanTay": "42944b053d4b1ff69a908ab3a3d3bc068ec137ba1b42c578da6be0d60335593f"
+    },
+    {
+      "id": "hs:bieu:38271110:8101",
+      "nut": "bieu:38271110",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "SO",
+      "nguong": "hs:bieu:38271110:7401",
+      "mo": "NGUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện ngưỡng \"hàm lượng nhỏ hơn 70%\" tại bieu:38271110 không?",
+      "nguon": "bieu:38271110#1",
+      "trich": "hàm lượng nhỏ hơn 70%",
+      "vanTay": "828a8d7dfb3ebd0eb3e63fbbb5de8034cf6c66b67724ad5c0779beaf1c55ad79"
+    },
+    {
+      "id": "hs:bieu:38271110:8102",
+      "nut": "bieu:38271110",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382711",
+      "daTri": false,
+      "tap": [
+        "Dầu dùng cho máy biến điện (máy biến áp và máy biến dòng) và bộ phận ngắt mạch, có hàm lượng nhỏ hơn 70% tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ các khoáng bi-tum (SEN)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Dầu dùng cho máy biến điện (máy biến áp và máy biến dòng) và bộ phận ngắt mạch, có hàm lượng nhỏ hơn 70% tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ các khoáng bi-tum (SEN)\" tại bieu:38271110 không?",
+      "nguon": "bieu:38271110#1",
+      "trich": "- - - Dầu dùng cho máy biến điện (máy biến áp và máy biến dòng) và bộ phận ngắt mạch, có hàm lượng nhỏ hơn 70% tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ các khoáng bi-tum (SEN)",
+      "vanTay": "828a8d7dfb3ebd0eb3e63fbbb5de8034cf6c66b67724ad5c0779beaf1c55ad79"
+    },
+    {
+      "id": "hs:bieu:38271190:8101",
+      "nut": "bieu:38271190",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "SO",
+      "nguong": "hs:bieu:38271190:7401",
+      "mo": "NGUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện ngưỡng \"Loại khác\" tại bieu:38271190 không?",
+      "nguon": "bieu:38271190#1",
+      "trich": "Loại khác",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:38271190:8102",
+      "nut": "bieu:38271190",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382711",
+      "daTri": false,
+      "tap": [
+        "Dầu dùng cho máy biến điện (máy biến áp và máy biến dòng) và bộ phận ngắt mạch, có hàm lượng nhỏ hơn 70% tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ các khoáng bi-tum (SEN)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Dầu dùng cho máy biến điện (máy biến áp và máy biến dòng) và bộ phận ngắt mạch, có hàm lượng nhỏ hơn 70% tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ các khoáng bi-tum (SEN)\" (bị loại trừ khỏi nhánh Loại khác bieu:38271190) không?",
+      "nguon": "bieu:38271110#1",
+      "trich": "- - - Dầu dùng cho máy biến điện (máy biến áp và máy biến dòng) và bộ phận ngắt mạch, có hàm lượng nhỏ hơn 70% tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ các khoáng bi-tum (SEN)",
+      "vanTay": "828a8d7dfb3ebd0eb3e63fbbb5de8034cf6c66b67724ad5c0779beaf1c55ad79"
+    },
+    {
+      "id": "hs:bieu:382712:8101",
+      "nut": "bieu:382712",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38271",
+      "daTri": false,
+      "tap": [
+        "Chứa hydrobromofluorocarbons (HBFCs)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chứa hydrobromofluorocarbons (HBFCs)\" tại bieu:382712 không?",
+      "nguon": "bieu:382712#1",
+      "trich": "- - Chứa hydrobromofluorocarbons (HBFCs)",
+      "vanTay": "d467825bbeb3c41894beee37dc369d79c7b302766e9dd5ce513e24f63f79f783"
+    },
+    {
+      "id": "hs:bieu:38271200:8101",
+      "nut": "bieu:38271200",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382712",
+      "daTri": false,
+      "tap": [
+        "Chứa hydrobromofluorocarbons (HBFCs)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chứa hydrobromofluorocarbons (HBFCs)\" tại bieu:38271200 không?",
+      "nguon": "bieu:38271200#1",
+      "trich": "- - Chứa hydrobromofluorocarbons (HBFCs)",
+      "vanTay": "d467825bbeb3c41894beee37dc369d79c7b302766e9dd5ce513e24f63f79f783"
+    },
+    {
+      "id": "hs:bieu:382713:8101",
+      "nut": "bieu:382713",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38271",
+      "daTri": false,
+      "tap": [
+        "Chứa carbon tetrachloride"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chứa carbon tetrachloride\" tại bieu:382713 không?",
+      "nguon": "bieu:382713#1",
+      "trich": "- - Chứa carbon tetrachloride",
+      "vanTay": "bda3c8cb306d884073e41890bc4ff19fd32c405052b1a5ac73e2d2bc9866100f"
+    },
+    {
+      "id": "hs:bieu:38271300:8101",
+      "nut": "bieu:38271300",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382713",
+      "daTri": false,
+      "tap": [
+        "Chứa carbon tetrachloride"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chứa carbon tetrachloride\" tại bieu:38271300 không?",
+      "nguon": "bieu:38271300#1",
+      "trich": "- - Chứa carbon tetrachloride",
+      "vanTay": "bda3c8cb306d884073e41890bc4ff19fd32c405052b1a5ac73e2d2bc9866100f"
+    },
+    {
+      "id": "hs:bieu:382714:8101",
+      "nut": "bieu:382714",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38271",
+      "daTri": false,
+      "tap": [
+        "Chứa 1,1,1-trichloroethane (methyl chloroform)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chứa 1,1,1-trichloroethane (methyl chloroform)\" tại bieu:382714 không?",
+      "nguon": "bieu:382714#1",
+      "trich": "- - Chứa 1,1,1-trichloroethane (methyl chloroform)",
+      "vanTay": "11394c65a106857cfbf3e4e04ec30003d926eb94fadfa1d477d11c75f8f039cc"
+    },
+    {
+      "id": "hs:bieu:38271400:8101",
+      "nut": "bieu:38271400",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382714",
+      "daTri": false,
+      "tap": [
+        "Chứa 1,1,1-trichloroethane (methyl chloroform)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chứa 1,1,1-trichloroethane (methyl chloroform)\" tại bieu:38271400 không?",
+      "nguon": "bieu:38271400#1",
+      "trich": "- - Chứa 1,1,1-trichloroethane (methyl chloroform)",
+      "vanTay": "11394c65a106857cfbf3e4e04ec30003d926eb94fadfa1d477d11c75f8f039cc"
+    },
+    {
+      "id": "hs:bieu:382720:8101",
+      "nut": "bieu:382720",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3827",
+      "daTri": false,
+      "tap": [
+        "Chứa bromochlorodifluoromethane (Halon-1211), bromotrifluoromethane (Halon-1301) hoặc dibromotetrafluoroethanes (Halon-2402)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chứa bromochlorodifluoromethane (Halon-1211), bromotrifluoromethane (Halon-1301) hoặc dibromotetrafluoroethanes (Halon-2402)\" tại bieu:382720 không?",
+      "nguon": "bieu:382720#1",
+      "trich": "- Chứa bromochlorodifluoromethane (Halon-1211), bromotrifluoromethane (Halon-1301) hoặc dibromotetrafluoroethanes (Halon-2402)",
+      "vanTay": "07a2206613c9d00e13f90a864f4bedbdd70cd987cb72cc9a364f615d4ad1685b"
+    },
+    {
+      "id": "hs:bieu:38272000:8101",
+      "nut": "bieu:38272000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382720",
+      "daTri": false,
+      "tap": [
+        "Chứa bromochlorodifluoromethane (Halon-1211), bromotrifluoromethane (Halon-1301) hoặc dibromotetrafluoroethanes (Halon-2402)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chứa bromochlorodifluoromethane (Halon-1211), bromotrifluoromethane (Halon-1301) hoặc dibromotetrafluoroethanes (Halon-2402)\" tại bieu:38272000 không?",
+      "nguon": "bieu:38272000#1",
+      "trich": "- Chứa bromochlorodifluoromethane (Halon-1211), bromotrifluoromethane (Halon-1301) hoặc dibromotetrafluoroethanes (Halon-2402)",
+      "vanTay": "07a2206613c9d00e13f90a864f4bedbdd70cd987cb72cc9a364f615d4ad1685b"
+    },
+    {
+      "id": "hs:bieu:38273:8101",
+      "nut": "bieu:38273",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3827",
+      "daTri": false,
+      "tap": [
+        "Chứa hydrochlorofluorocarbons (HCFCs), chứa hoặc không chứa perfluorocarbons (PFCs) hoặc hydrofluorocarbons (HFCs), nhưng không chứa chlorofluorocarbons (CFCs)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chứa hydrochlorofluorocarbons (HCFCs), chứa hoặc không chứa perfluorocarbons (PFCs) hoặc hydrofluorocarbons (HFCs), nhưng không chứa chlorofluorocarbons (CFCs)\" tại bieu:38273 không?",
+      "nguon": "bieu:38273#1",
+      "trich": "- Chứa hydrochlorofluorocarbons (HCFCs), chứa hoặc không chứa perfluorocarbons (PFCs) hoặc hydrofluorocarbons (HFCs), nhưng không chứa chlorofluorocarbons (CFCs):",
+      "vanTay": "9464d3943d55861ba9f32784996d096f35a5d0a52745304411ebd4fb44f1511b"
+    },
+    {
+      "id": "hs:bieu:382731:8101",
+      "nut": "bieu:382731",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38273",
+      "daTri": false,
+      "tap": [
+        "Chứa các chất của các phân nhóm từ 2903.41 đến 2903.48"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chứa các chất của các phân nhóm từ 2903.41 đến 2903.48\" tại bieu:382731 không?",
+      "nguon": "bieu:382731#1",
+      "trich": "- - Chứa các chất của các phân nhóm từ 2903.41 đến 2903.48",
+      "vanTay": "e3517e22ecaa7b418e45ecf2f77af8c7f02646f722a5af73141a706ffe9d61ce"
+    },
+    {
+      "id": "hs:bieu:38273100:8101",
+      "nut": "bieu:38273100",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382731",
+      "daTri": false,
+      "tap": [
+        "Chứa các chất của các phân nhóm từ 2903.41 đến 2903.48"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chứa các chất của các phân nhóm từ 2903.41 đến 2903.48\" tại bieu:38273100 không?",
+      "nguon": "bieu:38273100#1",
+      "trich": "- - Chứa các chất của các phân nhóm từ 2903.41 đến 2903.48",
+      "vanTay": "e3517e22ecaa7b418e45ecf2f77af8c7f02646f722a5af73141a706ffe9d61ce"
+    },
+    {
+      "id": "hs:bieu:382732:8101",
+      "nut": "bieu:382732",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38273",
+      "daTri": false,
+      "tap": [
+        "Loại khác, chứa các chất của các phân nhóm từ 2903.71 đến 2903.75"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Loại khác, chứa các chất của các phân nhóm từ 2903.71 đến 2903.75\" tại bieu:382732 không?",
+      "nguon": "bieu:382732#1",
+      "trich": "- - Loại khác, chứa các chất của các phân nhóm từ 2903.71 đến 2903.75",
+      "vanTay": "0b2a10825029e94e3180ac2f39662ac9180dedb645e4c4f3c969477a6e29ebe1"
+    },
+    {
+      "id": "hs:bieu:38273200:8101",
+      "nut": "bieu:38273200",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382732",
+      "daTri": false,
+      "tap": [
+        "Loại khác, chứa các chất của các phân nhóm từ 2903.71 đến 2903.75"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Loại khác, chứa các chất của các phân nhóm từ 2903.71 đến 2903.75\" tại bieu:38273200 không?",
+      "nguon": "bieu:38273200#1",
+      "trich": "- - Loại khác, chứa các chất của các phân nhóm từ 2903.71 đến 2903.75",
+      "vanTay": "0b2a10825029e94e3180ac2f39662ac9180dedb645e4c4f3c969477a6e29ebe1"
+    },
+    {
+      "id": "hs:bieu:382739:8101",
+      "nut": "bieu:382739",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38273",
+      "daTri": false,
+      "tap": [
+        "Chứa các chất của các phân nhóm từ 2903.41 đến 2903.48"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Chứa các chất của các phân nhóm từ 2903.41 đến 2903.48\" (bị loại trừ khỏi nhánh Loại khác bieu:382739) không?",
+      "nguon": "bieu:382731#1",
+      "trich": "- - Chứa các chất của các phân nhóm từ 2903.41 đến 2903.48",
+      "vanTay": "e3517e22ecaa7b418e45ecf2f77af8c7f02646f722a5af73141a706ffe9d61ce"
+    },
+    {
+      "id": "hs:bieu:382739:8102",
+      "nut": "bieu:382739",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38273",
+      "daTri": false,
+      "tap": [
+        "Loại khác, chứa các chất của các phân nhóm từ 2903.71 đến 2903.75"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Loại khác, chứa các chất của các phân nhóm từ 2903.71 đến 2903.75\" (bị loại trừ khỏi nhánh Loại khác bieu:382739) không?",
+      "nguon": "bieu:382732#1",
+      "trich": "- - Loại khác, chứa các chất của các phân nhóm từ 2903.71 đến 2903.75",
+      "vanTay": "0b2a10825029e94e3180ac2f39662ac9180dedb645e4c4f3c969477a6e29ebe1"
+    },
+    {
+      "id": "hs:bieu:38273910:8101",
+      "nut": "bieu:38273910",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "SO",
+      "nguong": "hs:bieu:38273910:7401",
+      "mo": "NGUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện ngưỡng \"hàm lượng nhỏ hơn 70%\" tại bieu:38273910 không?",
+      "nguon": "bieu:38273910#1",
+      "trich": "hàm lượng nhỏ hơn 70%",
+      "vanTay": "828a8d7dfb3ebd0eb3e63fbbb5de8034cf6c66b67724ad5c0779beaf1c55ad79"
+    },
+    {
+      "id": "hs:bieu:38273910:8102",
+      "nut": "bieu:38273910",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382739",
+      "daTri": false,
+      "tap": [
+        "Dầu dùng cho máy biến điện (máy biến áp và máy biến dòng) và bộ phận ngắt mạch, có hàm lượng nhỏ hơn 70% tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ các khoáng bi-tum (SEN)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Dầu dùng cho máy biến điện (máy biến áp và máy biến dòng) và bộ phận ngắt mạch, có hàm lượng nhỏ hơn 70% tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ các khoáng bi-tum (SEN)\" tại bieu:38273910 không?",
+      "nguon": "bieu:38273910#1",
+      "trich": "- - - Dầu dùng cho máy biến điện (máy biến áp và máy biến dòng) và bộ phận ngắt mạch, có hàm lượng nhỏ hơn 70% tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ các khoáng bi-tum (SEN)",
+      "vanTay": "828a8d7dfb3ebd0eb3e63fbbb5de8034cf6c66b67724ad5c0779beaf1c55ad79"
+    },
+    {
+      "id": "hs:bieu:38273990:8101",
+      "nut": "bieu:38273990",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "SO",
+      "nguong": "hs:bieu:38273990:7401",
+      "mo": "NGUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện ngưỡng \"Loại khác\" tại bieu:38273990 không?",
+      "nguon": "bieu:38273990#1",
+      "trich": "Loại khác",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:38273990:8102",
+      "nut": "bieu:38273990",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382739",
+      "daTri": false,
+      "tap": [
+        "Dầu dùng cho máy biến điện (máy biến áp và máy biến dòng) và bộ phận ngắt mạch, có hàm lượng nhỏ hơn 70% tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ các khoáng bi-tum (SEN)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Dầu dùng cho máy biến điện (máy biến áp và máy biến dòng) và bộ phận ngắt mạch, có hàm lượng nhỏ hơn 70% tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ các khoáng bi-tum (SEN)\" (bị loại trừ khỏi nhánh Loại khác bieu:38273990) không?",
+      "nguon": "bieu:38273910#1",
+      "trich": "- - - Dầu dùng cho máy biến điện (máy biến áp và máy biến dòng) và bộ phận ngắt mạch, có hàm lượng nhỏ hơn 70% tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ các khoáng bi-tum (SEN)",
+      "vanTay": "828a8d7dfb3ebd0eb3e63fbbb5de8034cf6c66b67724ad5c0779beaf1c55ad79"
+    },
+    {
+      "id": "hs:bieu:382740:8101",
+      "nut": "bieu:382740",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3827",
+      "daTri": false,
+      "tap": [
+        "Chứa methyl bromide (bromomethane) hoặc bromochloromethane"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chứa methyl bromide (bromomethane) hoặc bromochloromethane\" tại bieu:382740 không?",
+      "nguon": "bieu:382740#1",
+      "trich": "- Chứa methyl bromide (bromomethane) hoặc bromochloromethane",
+      "vanTay": "9ee55e846c146e3670058bc224f247e3ce2aa8bd4cb29948c03e47286a43c016"
+    },
+    {
+      "id": "hs:bieu:38274000:8101",
+      "nut": "bieu:38274000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382740",
+      "daTri": false,
+      "tap": [
+        "Chứa methyl bromide (bromomethane) hoặc bromochloromethane"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chứa methyl bromide (bromomethane) hoặc bromochloromethane\" tại bieu:38274000 không?",
+      "nguon": "bieu:38274000#1",
+      "trich": "- Chứa methyl bromide (bromomethane) hoặc bromochloromethane",
+      "vanTay": "9ee55e846c146e3670058bc224f247e3ce2aa8bd4cb29948c03e47286a43c016"
+    },
+    {
+      "id": "hs:bieu:38275:8101",
+      "nut": "bieu:38275",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3827",
+      "daTri": false,
+      "tap": [
+        "Chứa trifluoromethane (HFC-23) hoặc perfluorocarbons (PFCs) nhưng không chứa chlorofluorocarbons (CFCs) hoặc hydrochlorofluorocarbons (HCFCs)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chứa trifluoromethane (HFC-23) hoặc perfluorocarbons (PFCs) nhưng không chứa chlorofluorocarbons (CFCs) hoặc hydrochlorofluorocarbons (HCFCs)\" tại bieu:38275 không?",
+      "nguon": "bieu:38275#1",
+      "trich": "- Chứa trifluoromethane (HFC-23) hoặc perfluorocarbons (PFCs) nhưng không chứa chlorofluorocarbons (CFCs) hoặc hydrochlorofluorocarbons (HCFCs):",
+      "vanTay": "885d514716895c296429b4d907619031c757307aedbda37bae480a217906d05c"
+    },
+    {
+      "id": "hs:bieu:382751:8101",
+      "nut": "bieu:382751",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38275",
+      "daTri": false,
+      "tap": [
+        "Chứa trifluoromethane (HFC-23)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chứa trifluoromethane (HFC-23)\" tại bieu:382751 không?",
+      "nguon": "bieu:382751#1",
+      "trich": "- - Chứa trifluoromethane (HFC-23)",
+      "vanTay": "0997e1da54d1f7a1a3222132414ae748fc549a735d0525a8e2b090c33caaec72"
+    },
+    {
+      "id": "hs:bieu:38275100:8101",
+      "nut": "bieu:38275100",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382751",
+      "daTri": false,
+      "tap": [
+        "Chứa trifluoromethane (HFC-23)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chứa trifluoromethane (HFC-23)\" tại bieu:38275100 không?",
+      "nguon": "bieu:38275100#1",
+      "trich": "- - Chứa trifluoromethane (HFC-23)",
+      "vanTay": "0997e1da54d1f7a1a3222132414ae748fc549a735d0525a8e2b090c33caaec72"
+    },
+    {
+      "id": "hs:bieu:382759:8101",
+      "nut": "bieu:382759",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38275",
+      "daTri": false,
+      "tap": [
+        "Chứa trifluoromethane (HFC-23)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Chứa trifluoromethane (HFC-23)\" (bị loại trừ khỏi nhánh Loại khác bieu:382759) không?",
+      "nguon": "bieu:382751#1",
+      "trich": "- - Chứa trifluoromethane (HFC-23)",
+      "vanTay": "0997e1da54d1f7a1a3222132414ae748fc549a735d0525a8e2b090c33caaec72"
+    },
+    {
+      "id": "hs:bieu:38275900:8101",
+      "nut": "bieu:38275900",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc phạm vi \"- - Loại khác\" tại bieu:38275900 không?",
+      "nguon": "bieu:38275900#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:38276:8101",
+      "nut": "bieu:38276",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3827",
+      "daTri": false,
+      "tap": [
+        "Chứa các hydrofluorocarbons (HFCs) khác nhưng không chứa chlorofluorocarbons (CFCs) hoặc hydrochlorofluorocarbons (HCFCs)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chứa các hydrofluorocarbons (HFCs) khác nhưng không chứa chlorofluorocarbons (CFCs) hoặc hydrochlorofluorocarbons (HCFCs)\" tại bieu:38276 không?",
+      "nguon": "bieu:38276#1",
+      "trich": "- Chứa các hydrofluorocarbons (HFCs) khác nhưng không chứa chlorofluorocarbons (CFCs) hoặc hydrochlorofluorocarbons (HCFCs):",
+      "vanTay": "ef061ddb475af5b031957dba165699bc08f3fb0177c500293a834bf6459ed3da"
+    },
+    {
+      "id": "hs:bieu:382761:8101",
+      "nut": "bieu:382761",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "SO",
+      "nguong": "hs:bieu:382761:7401",
+      "mo": "NGUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện ngưỡng \"Chứa từ 15% trở lên\" tại bieu:382761 không?",
+      "nguon": "bieu:382761#1",
+      "trich": "Chứa từ 15% trở lên",
+      "vanTay": "56c8a4630813ac2389dc6c4f5e959df110294604681c6e4ab258fc5285e3e636"
+    },
+    {
+      "id": "hs:bieu:382761:8102",
+      "nut": "bieu:382761",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38276",
+      "daTri": false,
+      "tap": [
+        "Chứa từ 15% trở lên tính theo khối lượng là 1,1,1-trifluoroethane (HFC-143a)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chứa từ 15% trở lên tính theo khối lượng là 1,1,1-trifluoroethane (HFC-143a)\" tại bieu:382761 không?",
+      "nguon": "bieu:382761#1",
+      "trich": "- - Chứa từ 15% trở lên tính theo khối lượng là 1,1,1-trifluoroethane (HFC-143a):",
+      "vanTay": "56c8a4630813ac2389dc6c4f5e959df110294604681c6e4ab258fc5285e3e636"
+    },
+    {
+      "id": "hs:bieu:38276110:8101",
+      "nut": "bieu:38276110",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382761",
+      "daTri": false,
+      "tap": [
+        "Chứa hỗn hợp của HFC-125, HFC-143a và HFC-134a (HFC-404a)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chứa hỗn hợp của HFC-125, HFC-143a và HFC-134a (HFC-404a)\" tại bieu:38276110 không?",
+      "nguon": "bieu:38276110#1",
+      "trich": "- - - Chứa hỗn hợp của HFC-125, HFC-143a và HFC-134a (HFC-404a)",
+      "vanTay": "9e1a7509eec7e23d68805eb3d751f459146eb792803835aefc321657b357c085"
+    },
+    {
+      "id": "hs:bieu:38276120:8101",
+      "nut": "bieu:38276120",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382761",
+      "daTri": false,
+      "tap": [
+        "Chứa hỗn hợp của HFC-125 và HFC-143a (HFC-507a)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chứa hỗn hợp của HFC-125 và HFC-143a (HFC-507a)\" tại bieu:38276120 không?",
+      "nguon": "bieu:38276120#1",
+      "trich": "- - - Chứa hỗn hợp của HFC-125 và HFC-143a (HFC-507a)",
+      "vanTay": "23ab72cf42d5deade9d6b2544ebe31213bed7e47aa3e2427bed664dcfe625987"
+    },
+    {
+      "id": "hs:bieu:38276190:8101",
+      "nut": "bieu:38276190",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382761",
+      "daTri": false,
+      "tap": [
+        "Chứa hỗn hợp của HFC-125, HFC-143a và HFC-134a (HFC-404a)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Chứa hỗn hợp của HFC-125, HFC-143a và HFC-134a (HFC-404a)\" (bị loại trừ khỏi nhánh Loại khác bieu:38276190) không?",
+      "nguon": "bieu:38276110#1",
+      "trich": "- - - Chứa hỗn hợp của HFC-125, HFC-143a và HFC-134a (HFC-404a)",
+      "vanTay": "9e1a7509eec7e23d68805eb3d751f459146eb792803835aefc321657b357c085"
+    },
+    {
+      "id": "hs:bieu:38276190:8102",
+      "nut": "bieu:38276190",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382761",
+      "daTri": false,
+      "tap": [
+        "Chứa hỗn hợp của HFC-125 và HFC-143a (HFC-507a)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Chứa hỗn hợp của HFC-125 và HFC-143a (HFC-507a)\" (bị loại trừ khỏi nhánh Loại khác bieu:38276190) không?",
+      "nguon": "bieu:38276120#1",
+      "trich": "- - - Chứa hỗn hợp của HFC-125 và HFC-143a (HFC-507a)",
+      "vanTay": "23ab72cf42d5deade9d6b2544ebe31213bed7e47aa3e2427bed664dcfe625987"
+    },
+    {
+      "id": "hs:bieu:382762:8101",
+      "nut": "bieu:382762",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "SO",
+      "nguong": "hs:bieu:382762:7401",
+      "mo": "NGUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện ngưỡng \"Loại khác, chưa được chi tiết tại phân nhóm trên, chứa từ 55% trở lên\" tại bieu:382762 không?",
+      "nguon": "bieu:382762#1",
+      "trich": "Loại khác, chưa được chi tiết tại phân nhóm trên, chứa từ 55% trở lên",
+      "vanTay": "8477e896b7566193512fc815a876bba0502a038ed7e51d028359ce0aaaa825ba"
+    },
+    {
+      "id": "hs:bieu:382762:8102",
+      "nut": "bieu:382762",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38276",
+      "daTri": false,
+      "tap": [
+        "Loại khác, chưa được chi tiết tại phân nhóm trên, chứa từ 55% trở lên tính theo khối lượng là pentafluoroethane (HFC-125) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Loại khác, chưa được chi tiết tại phân nhóm trên, chứa từ 55% trở lên tính theo khối lượng là pentafluoroethane (HFC-125) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)\" tại bieu:382762 không?",
+      "nguon": "bieu:382762#1",
+      "trich": "- - Loại khác, chưa được chi tiết tại phân nhóm trên, chứa từ 55% trở lên tính theo khối lượng là pentafluoroethane (HFC-125) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)",
+      "vanTay": "8477e896b7566193512fc815a876bba0502a038ed7e51d028359ce0aaaa825ba"
+    },
+    {
+      "id": "hs:bieu:38276200:8101",
+      "nut": "bieu:38276200",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "SO",
+      "nguong": "hs:bieu:38276200:7401",
+      "mo": "NGUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện ngưỡng \"Loại khác, chưa được chi tiết tại phân nhóm trên, chứa từ 55% trở lên\" tại bieu:38276200 không?",
+      "nguon": "bieu:38276200#1",
+      "trich": "Loại khác, chưa được chi tiết tại phân nhóm trên, chứa từ 55% trở lên",
+      "vanTay": "8477e896b7566193512fc815a876bba0502a038ed7e51d028359ce0aaaa825ba"
+    },
+    {
+      "id": "hs:bieu:38276200:8102",
+      "nut": "bieu:38276200",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382762",
+      "daTri": false,
+      "tap": [
+        "Loại khác, chưa được chi tiết tại phân nhóm trên, chứa từ 55% trở lên tính theo khối lượng là pentafluoroethane (HFC-125) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Loại khác, chưa được chi tiết tại phân nhóm trên, chứa từ 55% trở lên tính theo khối lượng là pentafluoroethane (HFC-125) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)\" tại bieu:38276200 không?",
+      "nguon": "bieu:38276200#1",
+      "trich": "- - Loại khác, chưa được chi tiết tại phân nhóm trên, chứa từ 55% trở lên tính theo khối lượng là pentafluoroethane (HFC-125) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)",
+      "vanTay": "8477e896b7566193512fc815a876bba0502a038ed7e51d028359ce0aaaa825ba"
+    },
+    {
+      "id": "hs:bieu:382763:8101",
+      "nut": "bieu:382763",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "SO",
+      "nguong": "hs:bieu:382763:7401",
+      "mo": "NGUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện ngưỡng \"Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 40% trở lên\" tại bieu:382763 không?",
+      "nguon": "bieu:382763#1",
+      "trich": "Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 40% trở lên",
+      "vanTay": "888ed20bcfa938f916b40040507356298a3c1c2d43645d11d1247f85274d0106"
+    },
+    {
+      "id": "hs:bieu:382763:8102",
+      "nut": "bieu:382763",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38276",
+      "daTri": false,
+      "tap": [
+        "Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 40% trở lên tính theo khối lượng là pentafluoroethane (HFC-125)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 40% trở lên tính theo khối lượng là pentafluoroethane (HFC-125)\" tại bieu:382763 không?",
+      "nguon": "bieu:382763#1",
+      "trich": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 40% trở lên tính theo khối lượng là pentafluoroethane (HFC-125):",
+      "vanTay": "888ed20bcfa938f916b40040507356298a3c1c2d43645d11d1247f85274d0106"
+    },
+    {
+      "id": "hs:bieu:38276310:8101",
+      "nut": "bieu:38276310",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382763",
+      "daTri": false,
+      "tap": [
+        "Chứa hỗn hợp của HFC-32 và HFC-125 (HFC-410a)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chứa hỗn hợp của HFC-32 và HFC-125 (HFC-410a)\" tại bieu:38276310 không?",
+      "nguon": "bieu:38276310#1",
+      "trich": "- - - Chứa hỗn hợp của HFC-32 và HFC-125 (HFC-410a)",
+      "vanTay": "1543e0a7f9ede9852bf8f34ee95a3b272d1ec5a2b3e7c86f14a96f7b22abf7c0"
+    },
+    {
+      "id": "hs:bieu:38276390:8101",
+      "nut": "bieu:38276390",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382763",
+      "daTri": false,
+      "tap": [
+        "Chứa hỗn hợp của HFC-32 và HFC-125 (HFC-410a)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Chứa hỗn hợp của HFC-32 và HFC-125 (HFC-410a)\" (bị loại trừ khỏi nhánh Loại khác bieu:38276390) không?",
+      "nguon": "bieu:38276310#1",
+      "trich": "- - - Chứa hỗn hợp của HFC-32 và HFC-125 (HFC-410a)",
+      "vanTay": "1543e0a7f9ede9852bf8f34ee95a3b272d1ec5a2b3e7c86f14a96f7b22abf7c0"
+    },
+    {
+      "id": "hs:bieu:382764:8101",
+      "nut": "bieu:382764",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "SO",
+      "nguong": "hs:bieu:382764:7401",
+      "mo": "NGUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện ngưỡng \"Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 30% trở lên\" tại bieu:382764 không?",
+      "nguon": "bieu:382764#1",
+      "trich": "Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 30% trở lên",
+      "vanTay": "fc2092292c177d5e5aaa142fccc78679e2cab07bdaf3418ceb0102f919c4cfb1"
+    },
+    {
+      "id": "hs:bieu:382764:8102",
+      "nut": "bieu:382764",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38276",
+      "daTri": false,
+      "tap": [
+        "Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 30% trở lên tính theo khối lượng là 1,1,1,2-tetrafluoroethane (HFC-134a) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 30% trở lên tính theo khối lượng là 1,1,1,2-tetrafluoroethane (HFC-134a) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)\" tại bieu:382764 không?",
+      "nguon": "bieu:382764#1",
+      "trich": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 30% trở lên tính theo khối lượng là 1,1,1,2-tetrafluoroethane (HFC-134a) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)",
+      "vanTay": "fc2092292c177d5e5aaa142fccc78679e2cab07bdaf3418ceb0102f919c4cfb1"
+    },
+    {
+      "id": "hs:bieu:38276400:8101",
+      "nut": "bieu:38276400",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "SO",
+      "nguong": "hs:bieu:38276400:7401",
+      "mo": "NGUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện ngưỡng \"Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 30% trở lên\" tại bieu:38276400 không?",
+      "nguon": "bieu:38276400#1",
+      "trich": "Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 30% trở lên",
+      "vanTay": "fc2092292c177d5e5aaa142fccc78679e2cab07bdaf3418ceb0102f919c4cfb1"
+    },
+    {
+      "id": "hs:bieu:38276400:8102",
+      "nut": "bieu:38276400",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382764",
+      "daTri": false,
+      "tap": [
+        "Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 30% trở lên tính theo khối lượng là 1,1,1,2-tetrafluoroethane (HFC-134a) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 30% trở lên tính theo khối lượng là 1,1,1,2-tetrafluoroethane (HFC-134a) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)\" tại bieu:38276400 không?",
+      "nguon": "bieu:38276400#1",
+      "trich": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 30% trở lên tính theo khối lượng là 1,1,1,2-tetrafluoroethane (HFC-134a) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)",
+      "vanTay": "fc2092292c177d5e5aaa142fccc78679e2cab07bdaf3418ceb0102f919c4cfb1"
+    },
+    {
+      "id": "hs:bieu:382765:8101",
+      "nut": "bieu:382765",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "SO",
+      "nguong": "hs:bieu:382765:7401",
+      "mo": "NGUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện ngưỡng \"khối lượng là difluoromethane (HFC-32) và từ 20% trở lên\" tại bieu:382765 không?",
+      "nguon": "bieu:382765#1",
+      "trich": "khối lượng là difluoromethane (HFC-32) và từ 20% trở lên",
+      "vanTay": "4d31e53613091af4c09e31faa5d48a16cf2aa104aaf8a134555b3ce87701773f"
+    },
+    {
+      "id": "hs:bieu:382765:8102",
+      "nut": "bieu:382765",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "SO",
+      "nguong": "hs:bieu:382765:7402",
+      "mo": "NGUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện ngưỡng \"Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 20% trở lên\" tại bieu:382765 không?",
+      "nguon": "bieu:382765#1",
+      "trich": "Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 20% trở lên",
+      "vanTay": "4d31e53613091af4c09e31faa5d48a16cf2aa104aaf8a134555b3ce87701773f"
+    },
+    {
+      "id": "hs:bieu:382765:8103",
+      "nut": "bieu:382765",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38276",
+      "daTri": false,
+      "tap": [
+        "Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 20% trở lên tính theo khối lượng là difluoromethane (HFC-32) và từ 20% trở lên tính theo khối lượng là pentafluoroethane (HFC-125)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 20% trở lên tính theo khối lượng là difluoromethane (HFC-32) và từ 20% trở lên tính theo khối lượng là pentafluoroethane (HFC-125)\" tại bieu:382765 không?",
+      "nguon": "bieu:382765#1",
+      "trich": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 20% trở lên tính theo khối lượng là difluoromethane (HFC-32) và từ 20% trở lên tính theo khối lượng là pentafluoroethane (HFC-125)",
+      "vanTay": "4d31e53613091af4c09e31faa5d48a16cf2aa104aaf8a134555b3ce87701773f"
+    },
+    {
+      "id": "hs:bieu:38276500:8101",
+      "nut": "bieu:38276500",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "SO",
+      "nguong": "hs:bieu:38276500:7401",
+      "mo": "NGUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện ngưỡng \"khối lượng là difluoromethane (HFC-32) và từ 20% trở lên\" tại bieu:38276500 không?",
+      "nguon": "bieu:38276500#1",
+      "trich": "khối lượng là difluoromethane (HFC-32) và từ 20% trở lên",
+      "vanTay": "4d31e53613091af4c09e31faa5d48a16cf2aa104aaf8a134555b3ce87701773f"
+    },
+    {
+      "id": "hs:bieu:38276500:8102",
+      "nut": "bieu:38276500",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "SO",
+      "nguong": "hs:bieu:38276500:7402",
+      "mo": "NGUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện ngưỡng \"Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 20% trở lên\" tại bieu:38276500 không?",
+      "nguon": "bieu:38276500#1",
+      "trich": "Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 20% trở lên",
+      "vanTay": "4d31e53613091af4c09e31faa5d48a16cf2aa104aaf8a134555b3ce87701773f"
+    },
+    {
+      "id": "hs:bieu:38276500:8103",
+      "nut": "bieu:38276500",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382765",
+      "daTri": false,
+      "tap": [
+        "Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 20% trở lên tính theo khối lượng là difluoromethane (HFC-32) và từ 20% trở lên tính theo khối lượng là pentafluoroethane (HFC-125)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 20% trở lên tính theo khối lượng là difluoromethane (HFC-32) và từ 20% trở lên tính theo khối lượng là pentafluoroethane (HFC-125)\" tại bieu:38276500 không?",
+      "nguon": "bieu:38276500#1",
+      "trich": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 20% trở lên tính theo khối lượng là difluoromethane (HFC-32) và từ 20% trở lên tính theo khối lượng là pentafluoroethane (HFC-125)",
+      "vanTay": "4d31e53613091af4c09e31faa5d48a16cf2aa104aaf8a134555b3ce87701773f"
+    },
+    {
+      "id": "hs:bieu:382768:8101",
+      "nut": "bieu:382768",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38276",
+      "daTri": false,
+      "tap": [
+        "Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa các chất thuộc các phân nhóm từ 2903.41 đến 2903.48"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa các chất thuộc các phân nhóm từ 2903.41 đến 2903.48\" tại bieu:382768 không?",
+      "nguon": "bieu:382768#1",
+      "trich": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa các chất thuộc các phân nhóm từ 2903.41 đến 2903.48",
+      "vanTay": "0e3406860522115651be6248c44b82d2a61cfdfacdaae04ed4aa745f2afd699b"
+    },
+    {
+      "id": "hs:bieu:38276800:8101",
+      "nut": "bieu:38276800",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382768",
+      "daTri": false,
+      "tap": [
+        "Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa các chất thuộc các phân nhóm từ 2903.41 đến 2903.48"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa các chất thuộc các phân nhóm từ 2903.41 đến 2903.48\" tại bieu:38276800 không?",
+      "nguon": "bieu:38276800#1",
+      "trich": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa các chất thuộc các phân nhóm từ 2903.41 đến 2903.48",
+      "vanTay": "0e3406860522115651be6248c44b82d2a61cfdfacdaae04ed4aa745f2afd699b"
+    },
+    {
+      "id": "hs:bieu:382769:8101",
+      "nut": "bieu:382769",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38276",
+      "daTri": false,
+      "tap": [
+        "Chứa từ 15% trở lên tính theo khối lượng là 1,1,1-trifluoroethane (HFC-143a)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Chứa từ 15% trở lên tính theo khối lượng là 1,1,1-trifluoroethane (HFC-143a)\" (bị loại trừ khỏi nhánh Loại khác bieu:382769) không?",
+      "nguon": "bieu:382761#1",
+      "trich": "- - Chứa từ 15% trở lên tính theo khối lượng là 1,1,1-trifluoroethane (HFC-143a):",
+      "vanTay": "56c8a4630813ac2389dc6c4f5e959df110294604681c6e4ab258fc5285e3e636"
+    },
+    {
+      "id": "hs:bieu:382769:8102",
+      "nut": "bieu:382769",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38276",
+      "daTri": false,
+      "tap": [
+        "Loại khác, chưa được chi tiết tại phân nhóm trên, chứa từ 55% trở lên tính theo khối lượng là pentafluoroethane (HFC-125) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Loại khác, chưa được chi tiết tại phân nhóm trên, chứa từ 55% trở lên tính theo khối lượng là pentafluoroethane (HFC-125) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)\" (bị loại trừ khỏi nhánh Loại khác bieu:382769) không?",
+      "nguon": "bieu:382762#1",
+      "trich": "- - Loại khác, chưa được chi tiết tại phân nhóm trên, chứa từ 55% trở lên tính theo khối lượng là pentafluoroethane (HFC-125) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)",
+      "vanTay": "8477e896b7566193512fc815a876bba0502a038ed7e51d028359ce0aaaa825ba"
+    },
+    {
+      "id": "hs:bieu:382769:8103",
+      "nut": "bieu:382769",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38276",
+      "daTri": false,
+      "tap": [
+        "Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 40% trở lên tính theo khối lượng là pentafluoroethane (HFC-125)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 40% trở lên tính theo khối lượng là pentafluoroethane (HFC-125)\" (bị loại trừ khỏi nhánh Loại khác bieu:382769) không?",
+      "nguon": "bieu:382763#1",
+      "trich": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 40% trở lên tính theo khối lượng là pentafluoroethane (HFC-125):",
+      "vanTay": "888ed20bcfa938f916b40040507356298a3c1c2d43645d11d1247f85274d0106"
+    },
+    {
+      "id": "hs:bieu:382769:8104",
+      "nut": "bieu:382769",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38276",
+      "daTri": false,
+      "tap": [
+        "Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 30% trở lên tính theo khối lượng là 1,1,1,2-tetrafluoroethane (HFC-134a) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 30% trở lên tính theo khối lượng là 1,1,1,2-tetrafluoroethane (HFC-134a) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)\" (bị loại trừ khỏi nhánh Loại khác bieu:382769) không?",
+      "nguon": "bieu:382764#1",
+      "trich": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 30% trở lên tính theo khối lượng là 1,1,1,2-tetrafluoroethane (HFC-134a) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)",
+      "vanTay": "fc2092292c177d5e5aaa142fccc78679e2cab07bdaf3418ceb0102f919c4cfb1"
+    },
+    {
+      "id": "hs:bieu:382769:8105",
+      "nut": "bieu:382769",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38276",
+      "daTri": false,
+      "tap": [
+        "Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 20% trở lên tính theo khối lượng là difluoromethane (HFC-32) và từ 20% trở lên tính theo khối lượng là pentafluoroethane (HFC-125)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 20% trở lên tính theo khối lượng là difluoromethane (HFC-32) và từ 20% trở lên tính theo khối lượng là pentafluoroethane (HFC-125)\" (bị loại trừ khỏi nhánh Loại khác bieu:382769) không?",
+      "nguon": "bieu:382765#1",
+      "trich": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 20% trở lên tính theo khối lượng là difluoromethane (HFC-32) và từ 20% trở lên tính theo khối lượng là pentafluoroethane (HFC-125)",
+      "vanTay": "4d31e53613091af4c09e31faa5d48a16cf2aa104aaf8a134555b3ce87701773f"
+    },
+    {
+      "id": "hs:bieu:382769:8106",
+      "nut": "bieu:382769",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38276",
+      "daTri": false,
+      "tap": [
+        "Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa các chất thuộc các phân nhóm từ 2903.41 đến 2903.48"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa các chất thuộc các phân nhóm từ 2903.41 đến 2903.48\" (bị loại trừ khỏi nhánh Loại khác bieu:382769) không?",
+      "nguon": "bieu:382768#1",
+      "trich": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa các chất thuộc các phân nhóm từ 2903.41 đến 2903.48",
+      "vanTay": "0e3406860522115651be6248c44b82d2a61cfdfacdaae04ed4aa745f2afd699b"
+    },
+    {
+      "id": "hs:bieu:38276900:8101",
+      "nut": "bieu:38276900",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc phạm vi \"- - Loại khác\" tại bieu:38276900 không?",
+      "nguon": "bieu:38276900#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:382790:8101",
+      "nut": "bieu:382790",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3827",
+      "daTri": false,
+      "tap": [
+        "Chứa chlorofluorocarbons (CFCs), chứa hoặc không chứa hydrochlorofluorocarbons (HCFCs), perfluorocarbons (PFCs) hoặc hydrofluorocarbons (HFCs); chứa hydrobromofluorocarbons (HBFCs); chứa carbon tetrachloride; chứa 1,1,1-trichloroethane (methyl chloroform)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Chứa chlorofluorocarbons (CFCs), chứa hoặc không chứa hydrochlorofluorocarbons (HCFCs), perfluorocarbons (PFCs) hoặc hydrofluorocarbons (HFCs); chứa hydrobromofluorocarbons (HBFCs); chứa carbon tetrachloride; chứa 1,1,1-trichloroethane (methyl chloroform)\" (bị loại trừ khỏi nhánh Loại khác bieu:382790) không?",
+      "nguon": "bieu:38271#1",
+      "trich": "- Chứa chlorofluorocarbons (CFCs), chứa hoặc không chứa hydrochlorofluorocarbons (HCFCs), perfluorocarbons (PFCs) hoặc hydrofluorocarbons (HFCs); chứa hydrobromofluorocarbons (HBFCs); chứa carbon tetrachloride; chứa 1,1,1-trichloroethane (methyl chloroform):",
+      "vanTay": "1009899deb63e83dc198ed28f9ae86d58d72cbf7480108b17e48a22274b816a4"
+    },
+    {
+      "id": "hs:bieu:382790:8102",
+      "nut": "bieu:382790",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3827",
+      "daTri": false,
+      "tap": [
+        "Chứa bromochlorodifluoromethane (Halon-1211), bromotrifluoromethane (Halon-1301) hoặc dibromotetrafluoroethanes (Halon-2402)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Chứa bromochlorodifluoromethane (Halon-1211), bromotrifluoromethane (Halon-1301) hoặc dibromotetrafluoroethanes (Halon-2402)\" (bị loại trừ khỏi nhánh Loại khác bieu:382790) không?",
+      "nguon": "bieu:382720#1",
+      "trich": "- Chứa bromochlorodifluoromethane (Halon-1211), bromotrifluoromethane (Halon-1301) hoặc dibromotetrafluoroethanes (Halon-2402)",
+      "vanTay": "07a2206613c9d00e13f90a864f4bedbdd70cd987cb72cc9a364f615d4ad1685b"
+    },
+    {
+      "id": "hs:bieu:382790:8103",
+      "nut": "bieu:382790",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3827",
+      "daTri": false,
+      "tap": [
+        "Chứa hydrochlorofluorocarbons (HCFCs), chứa hoặc không chứa perfluorocarbons (PFCs) hoặc hydrofluorocarbons (HFCs), nhưng không chứa chlorofluorocarbons (CFCs)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Chứa hydrochlorofluorocarbons (HCFCs), chứa hoặc không chứa perfluorocarbons (PFCs) hoặc hydrofluorocarbons (HFCs), nhưng không chứa chlorofluorocarbons (CFCs)\" (bị loại trừ khỏi nhánh Loại khác bieu:382790) không?",
+      "nguon": "bieu:38273#1",
+      "trich": "- Chứa hydrochlorofluorocarbons (HCFCs), chứa hoặc không chứa perfluorocarbons (PFCs) hoặc hydrofluorocarbons (HFCs), nhưng không chứa chlorofluorocarbons (CFCs):",
+      "vanTay": "9464d3943d55861ba9f32784996d096f35a5d0a52745304411ebd4fb44f1511b"
+    },
+    {
+      "id": "hs:bieu:382790:8104",
+      "nut": "bieu:382790",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3827",
+      "daTri": false,
+      "tap": [
+        "Chứa methyl bromide (bromomethane) hoặc bromochloromethane"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Chứa methyl bromide (bromomethane) hoặc bromochloromethane\" (bị loại trừ khỏi nhánh Loại khác bieu:382790) không?",
+      "nguon": "bieu:382740#1",
+      "trich": "- Chứa methyl bromide (bromomethane) hoặc bromochloromethane",
+      "vanTay": "9ee55e846c146e3670058bc224f247e3ce2aa8bd4cb29948c03e47286a43c016"
+    },
+    {
+      "id": "hs:bieu:382790:8105",
+      "nut": "bieu:382790",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3827",
+      "daTri": false,
+      "tap": [
+        "Chứa trifluoromethane (HFC-23) hoặc perfluorocarbons (PFCs) nhưng không chứa chlorofluorocarbons (CFCs) hoặc hydrochlorofluorocarbons (HCFCs)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Chứa trifluoromethane (HFC-23) hoặc perfluorocarbons (PFCs) nhưng không chứa chlorofluorocarbons (CFCs) hoặc hydrochlorofluorocarbons (HCFCs)\" (bị loại trừ khỏi nhánh Loại khác bieu:382790) không?",
+      "nguon": "bieu:38275#1",
+      "trich": "- Chứa trifluoromethane (HFC-23) hoặc perfluorocarbons (PFCs) nhưng không chứa chlorofluorocarbons (CFCs) hoặc hydrochlorofluorocarbons (HCFCs):",
+      "vanTay": "885d514716895c296429b4d907619031c757307aedbda37bae480a217906d05c"
+    },
+    {
+      "id": "hs:bieu:382790:8106",
+      "nut": "bieu:382790",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3827",
+      "daTri": false,
+      "tap": [
+        "Chứa các hydrofluorocarbons (HFCs) khác nhưng không chứa chlorofluorocarbons (CFCs) hoặc hydrochlorofluorocarbons (HCFCs)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Chứa các hydrofluorocarbons (HFCs) khác nhưng không chứa chlorofluorocarbons (CFCs) hoặc hydrochlorofluorocarbons (HCFCs)\" (bị loại trừ khỏi nhánh Loại khác bieu:382790) không?",
+      "nguon": "bieu:38276#1",
+      "trich": "- Chứa các hydrofluorocarbons (HFCs) khác nhưng không chứa chlorofluorocarbons (CFCs) hoặc hydrochlorofluorocarbons (HCFCs):",
+      "vanTay": "ef061ddb475af5b031957dba165699bc08f3fb0177c500293a834bf6459ed3da"
+    },
+    {
+      "id": "hs:bieu:38279000:8101",
+      "nut": "bieu:38279000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc phạm vi \"- Loại khác\" tại bieu:38279000 không?",
+      "nguon": "bieu:38279000#1",
+      "trich": "- Loại khác",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:382711",
+      "maSo": "382711",
+      "cap": 6,
+      "ten": "- - Chứa chlorofluorocarbons (CFCs), chứa hoặc không chứa hydrochlorofluorocarbons (HCFCs), perfluorocarbons (PFCs) hoặc hydrofluorocarbons (HFCs):",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3827 thỏa mãn trực tiếp mô tả của mã 382711: Chứa chlorofluorocarbons (CFCs), chứa hoặc không chứa hydrochlorofluorocarbons (HCFCs), perfluorocarbons (PFCs) hoặc hydrofluorocarbons (HFCs).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38271:8101",
+        "hs:bieu:382711:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:382711#1",
+          "trich": "- - Chứa chlorofluorocarbons (CFCs), chứa hoặc không chứa hydrochlorofluorocarbons (HCFCs), perfluorocarbons (PFCs) hoặc hydrofluorocarbons (HFCs):",
+          "vanTay": "42944b053d4b1ff69a908ab3a3d3bc068ec137ba1b42c578da6be0d60335593f"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:382712",
+      "maSo": "382712",
+      "cap": 6,
+      "ten": "- - Chứa hydrobromofluorocarbons (HBFCs)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3827 thỏa mãn trực tiếp mô tả của mã 382712: Chứa hydrobromofluorocarbons (HBFCs).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38271:8101",
+        "hs:bieu:382712:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:382712#1",
+          "trich": "- - Chứa hydrobromofluorocarbons (HBFCs)",
+          "vanTay": "d467825bbeb3c41894beee37dc369d79c7b302766e9dd5ce513e24f63f79f783"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:382713",
+      "maSo": "382713",
+      "cap": 6,
+      "ten": "- - Chứa carbon tetrachloride",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3827 thỏa mãn trực tiếp mô tả của mã 382713: Chứa carbon tetrachloride.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38271:8101",
+        "hs:bieu:382713:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:382713#1",
+          "trich": "- - Chứa carbon tetrachloride",
+          "vanTay": "bda3c8cb306d884073e41890bc4ff19fd32c405052b1a5ac73e2d2bc9866100f"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:382714",
+      "maSo": "382714",
+      "cap": 6,
+      "ten": "- - Chứa 1,1,1-trichloroethane (methyl chloroform)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3827 thỏa mãn trực tiếp mô tả của mã 382714: Chứa 1,1,1-trichloroethane (methyl chloroform).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38271:8101",
+        "hs:bieu:382714:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:382714#1",
+          "trich": "- - Chứa 1,1,1-trichloroethane (methyl chloroform)",
+          "vanTay": "11394c65a106857cfbf3e4e04ec30003d926eb94fadfa1d477d11c75f8f039cc"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:382720",
+      "maSo": "382720",
+      "cap": 6,
+      "ten": "- Chứa bromochlorodifluoromethane (Halon-1211), bromotrifluoromethane (Halon-1301) hoặc dibromotetrafluoroethanes (Halon-2402)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3827 thỏa mãn trực tiếp mô tả của mã 382720: Chứa bromochlorodifluoromethane (Halon-1211), bromotrifluoromethane (Halon-1301) hoặc dibromotetrafluoroethanes (Halon-2402).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:382720:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:382720#1",
+          "trich": "- Chứa bromochlorodifluoromethane (Halon-1211), bromotrifluoromethane (Halon-1301) hoặc dibromotetrafluoroethanes (Halon-2402)",
+          "vanTay": "07a2206613c9d00e13f90a864f4bedbdd70cd987cb72cc9a364f615d4ad1685b"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:382731",
+      "maSo": "382731",
+      "cap": 6,
+      "ten": "- - Chứa các chất của các phân nhóm từ 2903.41 đến 2903.48",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3827 thỏa mãn trực tiếp mô tả của mã 382731: Chứa các chất của các phân nhóm từ 2903.41 đến 2903.48.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38273:8101",
+        "hs:bieu:382731:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:382731#1",
+          "trich": "- - Chứa các chất của các phân nhóm từ 2903.41 đến 2903.48",
+          "vanTay": "e3517e22ecaa7b418e45ecf2f77af8c7f02646f722a5af73141a706ffe9d61ce"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:382732",
+      "maSo": "382732",
+      "cap": 6,
+      "ten": "- - Loại khác, chứa các chất của các phân nhóm từ 2903.71 đến 2903.75",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3827 thỏa mãn trực tiếp mô tả của mã 382732: Loại khác, chứa các chất của các phân nhóm từ 2903.71 đến 2903.75.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38273:8101",
+        "hs:bieu:382732:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:382731",
+          "maSo": "382731",
+          "lyDo": "Không thuộc phân nhóm đứng trước: Chứa các chất của các phân nhóm từ 2903.41 đến 2903.48",
+          "canCu": [
+            {
+              "idCau": "bieu:382731#1",
+              "trich": "- - Chứa các chất của các phân nhóm từ 2903.41 đến 2903.48",
+              "vanTay": "e3517e22ecaa7b418e45ecf2f77af8c7f02646f722a5af73141a706ffe9d61ce"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:382732#1",
+          "trich": "- - Loại khác, chứa các chất của các phân nhóm từ 2903.71 đến 2903.75",
+          "vanTay": "0b2a10825029e94e3180ac2f39662ac9180dedb645e4c4f3c969477a6e29ebe1"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:382739",
+      "maSo": "382739",
+      "cap": 6,
+      "ten": "- - Loại khác:",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (382739) cho các sản phẩm thuộc bieu:38273 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38273:8101",
+        "hs:bieu:382739:8101",
+        "hs:bieu:382739:8102"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:382731",
+          "maSo": "382731",
+          "lyDo": "Không thuộc loại: Chứa các chất của các phân nhóm từ 2903.41 đến 2903.48",
+          "canCu": [
+            {
+              "idCau": "bieu:382731#1",
+              "trich": "- - Chứa các chất của các phân nhóm từ 2903.41 đến 2903.48",
+              "vanTay": "e3517e22ecaa7b418e45ecf2f77af8c7f02646f722a5af73141a706ffe9d61ce"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:382732",
+          "maSo": "382732",
+          "lyDo": "Không thuộc loại: Loại khác, chứa các chất của các phân nhóm từ 2903.71 đến 2903.75",
+          "canCu": [
+            {
+              "idCau": "bieu:382732#1",
+              "trich": "- - Loại khác, chứa các chất của các phân nhóm từ 2903.71 đến 2903.75",
+              "vanTay": "0b2a10825029e94e3180ac2f39662ac9180dedb645e4c4f3c969477a6e29ebe1"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:382739#1",
+          "trich": "- - Loại khác:",
+          "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:382740",
+      "maSo": "382740",
+      "cap": 6,
+      "ten": "- Chứa methyl bromide (bromomethane) hoặc bromochloromethane",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3827 thỏa mãn trực tiếp mô tả của mã 382740: Chứa methyl bromide (bromomethane) hoặc bromochloromethane.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:382740:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:382740#1",
+          "trich": "- Chứa methyl bromide (bromomethane) hoặc bromochloromethane",
+          "vanTay": "9ee55e846c146e3670058bc224f247e3ce2aa8bd4cb29948c03e47286a43c016"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:382751",
+      "maSo": "382751",
+      "cap": 6,
+      "ten": "- - Chứa trifluoromethane (HFC-23)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3827 thỏa mãn trực tiếp mô tả của mã 382751: Chứa trifluoromethane (HFC-23).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38275:8101",
+        "hs:bieu:382751:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:382751#1",
+          "trich": "- - Chứa trifluoromethane (HFC-23)",
+          "vanTay": "0997e1da54d1f7a1a3222132414ae748fc549a735d0525a8e2b090c33caaec72"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:382759",
+      "maSo": "382759",
+      "cap": 6,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (382759) cho các sản phẩm thuộc bieu:38275 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38275:8101",
+        "hs:bieu:382759:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:382751",
+          "maSo": "382751",
+          "lyDo": "Không thuộc loại: Chứa trifluoromethane (HFC-23)",
+          "canCu": [
+            {
+              "idCau": "bieu:382751#1",
+              "trich": "- - Chứa trifluoromethane (HFC-23)",
+              "vanTay": "0997e1da54d1f7a1a3222132414ae748fc549a735d0525a8e2b090c33caaec72"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:382759#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:382761",
+      "maSo": "382761",
+      "cap": 6,
+      "ten": "- - Chứa từ 15% trở lên tính theo khối lượng là 1,1,1-trifluoroethane (HFC-143a):",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3827 thỏa mãn trực tiếp mô tả của mã 382761: Chứa từ 15% trở lên tính theo khối lượng là 1,1,1-trifluoroethane (HFC-143a).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38276:8101",
+        "hs:bieu:382761:8101",
+        "hs:bieu:382761:8102"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:382761#1",
+          "trich": "- - Chứa từ 15% trở lên tính theo khối lượng là 1,1,1-trifluoroethane (HFC-143a):",
+          "vanTay": "56c8a4630813ac2389dc6c4f5e959df110294604681c6e4ab258fc5285e3e636"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:382762",
+      "maSo": "382762",
+      "cap": 6,
+      "ten": "- - Loại khác, chưa được chi tiết tại phân nhóm trên, chứa từ 55% trở lên tính theo khối lượng là pentafluoroethane (HFC-125) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3827 thỏa mãn trực tiếp mô tả của mã 382762: Loại khác, chưa được chi tiết tại phân nhóm trên, chứa từ 55% trở lên tính theo khối lượng là pentafluoroethane (HFC-125) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38276:8101",
+        "hs:bieu:382762:8101",
+        "hs:bieu:382762:8102"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:382761",
+          "maSo": "382761",
+          "lyDo": "Không thuộc phân nhóm đứng trước: Chứa từ 15% trở lên tính theo khối lượng là 1,1,1-trifluoroethane (HFC-143a)",
+          "canCu": [
+            {
+              "idCau": "bieu:382761#1",
+              "trich": "- - Chứa từ 15% trở lên tính theo khối lượng là 1,1,1-trifluoroethane (HFC-143a):",
+              "vanTay": "56c8a4630813ac2389dc6c4f5e959df110294604681c6e4ab258fc5285e3e636"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:382762#1",
+          "trich": "- - Loại khác, chưa được chi tiết tại phân nhóm trên, chứa từ 55% trở lên tính theo khối lượng là pentafluoroethane (HFC-125) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)",
+          "vanTay": "8477e896b7566193512fc815a876bba0502a038ed7e51d028359ce0aaaa825ba"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:382763",
+      "maSo": "382763",
+      "cap": 6,
+      "ten": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 40% trở lên tính theo khối lượng là pentafluoroethane (HFC-125):",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3827 thỏa mãn trực tiếp mô tả của mã 382763: Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 40% trở lên tính theo khối lượng là pentafluoroethane (HFC-125).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38276:8101",
+        "hs:bieu:382763:8101",
+        "hs:bieu:382763:8102"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:382761",
+          "maSo": "382761",
+          "lyDo": "Không thuộc phân nhóm đứng trước: Chứa từ 15% trở lên tính theo khối lượng là 1,1,1-trifluoroethane (HFC-143a)",
+          "canCu": [
+            {
+              "idCau": "bieu:382761#1",
+              "trich": "- - Chứa từ 15% trở lên tính theo khối lượng là 1,1,1-trifluoroethane (HFC-143a):",
+              "vanTay": "56c8a4630813ac2389dc6c4f5e959df110294604681c6e4ab258fc5285e3e636"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:382762",
+          "maSo": "382762",
+          "lyDo": "Không thuộc phân nhóm đứng trước: Loại khác, chưa được chi tiết tại phân nhóm trên, chứa từ 55% trở lên tính theo khối lượng là pentafluoroethane (HFC-125) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)",
+          "canCu": [
+            {
+              "idCau": "bieu:382762#1",
+              "trich": "- - Loại khác, chưa được chi tiết tại phân nhóm trên, chứa từ 55% trở lên tính theo khối lượng là pentafluoroethane (HFC-125) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)",
+              "vanTay": "8477e896b7566193512fc815a876bba0502a038ed7e51d028359ce0aaaa825ba"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:382763#1",
+          "trich": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 40% trở lên tính theo khối lượng là pentafluoroethane (HFC-125):",
+          "vanTay": "888ed20bcfa938f916b40040507356298a3c1c2d43645d11d1247f85274d0106"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:382764",
+      "maSo": "382764",
+      "cap": 6,
+      "ten": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 30% trở lên tính theo khối lượng là 1,1,1,2-tetrafluoroethane (HFC-134a) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3827 thỏa mãn trực tiếp mô tả của mã 382764: Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 30% trở lên tính theo khối lượng là 1,1,1,2-tetrafluoroethane (HFC-134a) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38276:8101",
+        "hs:bieu:382764:8101",
+        "hs:bieu:382764:8102"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:382761",
+          "maSo": "382761",
+          "lyDo": "Không thuộc phân nhóm đứng trước: Chứa từ 15% trở lên tính theo khối lượng là 1,1,1-trifluoroethane (HFC-143a)",
+          "canCu": [
+            {
+              "idCau": "bieu:382761#1",
+              "trich": "- - Chứa từ 15% trở lên tính theo khối lượng là 1,1,1-trifluoroethane (HFC-143a):",
+              "vanTay": "56c8a4630813ac2389dc6c4f5e959df110294604681c6e4ab258fc5285e3e636"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:382762",
+          "maSo": "382762",
+          "lyDo": "Không thuộc phân nhóm đứng trước: Loại khác, chưa được chi tiết tại phân nhóm trên, chứa từ 55% trở lên tính theo khối lượng là pentafluoroethane (HFC-125) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)",
+          "canCu": [
+            {
+              "idCau": "bieu:382762#1",
+              "trich": "- - Loại khác, chưa được chi tiết tại phân nhóm trên, chứa từ 55% trở lên tính theo khối lượng là pentafluoroethane (HFC-125) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)",
+              "vanTay": "8477e896b7566193512fc815a876bba0502a038ed7e51d028359ce0aaaa825ba"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:382763",
+          "maSo": "382763",
+          "lyDo": "Không thuộc phân nhóm đứng trước: Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 40% trở lên tính theo khối lượng là pentafluoroethane (HFC-125)",
+          "canCu": [
+            {
+              "idCau": "bieu:382763#1",
+              "trich": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 40% trở lên tính theo khối lượng là pentafluoroethane (HFC-125):",
+              "vanTay": "888ed20bcfa938f916b40040507356298a3c1c2d43645d11d1247f85274d0106"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:382764#1",
+          "trich": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 30% trở lên tính theo khối lượng là 1,1,1,2-tetrafluoroethane (HFC-134a) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)",
+          "vanTay": "fc2092292c177d5e5aaa142fccc78679e2cab07bdaf3418ceb0102f919c4cfb1"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:382765",
+      "maSo": "382765",
+      "cap": 6,
+      "ten": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 20% trở lên tính theo khối lượng là difluoromethane (HFC-32) và từ 20% trở lên tính theo khối lượng là pentafluoroethane (HFC-125)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3827 thỏa mãn trực tiếp mô tả của mã 382765: Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 20% trở lên tính theo khối lượng là difluoromethane (HFC-32) và từ 20% trở lên tính theo khối lượng là pentafluoroethane (HFC-125).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38276:8101",
+        "hs:bieu:382765:8101",
+        "hs:bieu:382765:8102",
+        "hs:bieu:382765:8103"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:382761",
+          "maSo": "382761",
+          "lyDo": "Không thuộc phân nhóm đứng trước: Chứa từ 15% trở lên tính theo khối lượng là 1,1,1-trifluoroethane (HFC-143a)",
+          "canCu": [
+            {
+              "idCau": "bieu:382761#1",
+              "trich": "- - Chứa từ 15% trở lên tính theo khối lượng là 1,1,1-trifluoroethane (HFC-143a):",
+              "vanTay": "56c8a4630813ac2389dc6c4f5e959df110294604681c6e4ab258fc5285e3e636"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:382762",
+          "maSo": "382762",
+          "lyDo": "Không thuộc phân nhóm đứng trước: Loại khác, chưa được chi tiết tại phân nhóm trên, chứa từ 55% trở lên tính theo khối lượng là pentafluoroethane (HFC-125) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)",
+          "canCu": [
+            {
+              "idCau": "bieu:382762#1",
+              "trich": "- - Loại khác, chưa được chi tiết tại phân nhóm trên, chứa từ 55% trở lên tính theo khối lượng là pentafluoroethane (HFC-125) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)",
+              "vanTay": "8477e896b7566193512fc815a876bba0502a038ed7e51d028359ce0aaaa825ba"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:382763",
+          "maSo": "382763",
+          "lyDo": "Không thuộc phân nhóm đứng trước: Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 40% trở lên tính theo khối lượng là pentafluoroethane (HFC-125)",
+          "canCu": [
+            {
+              "idCau": "bieu:382763#1",
+              "trich": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 40% trở lên tính theo khối lượng là pentafluoroethane (HFC-125):",
+              "vanTay": "888ed20bcfa938f916b40040507356298a3c1c2d43645d11d1247f85274d0106"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:382764",
+          "maSo": "382764",
+          "lyDo": "Không thuộc phân nhóm đứng trước: Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 30% trở lên tính theo khối lượng là 1,1,1,2-tetrafluoroethane (HFC-134a) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)",
+          "canCu": [
+            {
+              "idCau": "bieu:382764#1",
+              "trich": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 30% trở lên tính theo khối lượng là 1,1,1,2-tetrafluoroethane (HFC-134a) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)",
+              "vanTay": "fc2092292c177d5e5aaa142fccc78679e2cab07bdaf3418ceb0102f919c4cfb1"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:382765#1",
+          "trich": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 20% trở lên tính theo khối lượng là difluoromethane (HFC-32) và từ 20% trở lên tính theo khối lượng là pentafluoroethane (HFC-125)",
+          "vanTay": "4d31e53613091af4c09e31faa5d48a16cf2aa104aaf8a134555b3ce87701773f"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:382768",
+      "maSo": "382768",
+      "cap": 6,
+      "ten": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa các chất thuộc các phân nhóm từ 2903.41 đến 2903.48",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3827 thỏa mãn trực tiếp mô tả của mã 382768: Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa các chất thuộc các phân nhóm từ 2903.41 đến 2903.48.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38276:8101",
+        "hs:bieu:382768:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:382761",
+          "maSo": "382761",
+          "lyDo": "Không thuộc phân nhóm đứng trước: Chứa từ 15% trở lên tính theo khối lượng là 1,1,1-trifluoroethane (HFC-143a)",
+          "canCu": [
+            {
+              "idCau": "bieu:382761#1",
+              "trich": "- - Chứa từ 15% trở lên tính theo khối lượng là 1,1,1-trifluoroethane (HFC-143a):",
+              "vanTay": "56c8a4630813ac2389dc6c4f5e959df110294604681c6e4ab258fc5285e3e636"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:382762",
+          "maSo": "382762",
+          "lyDo": "Không thuộc phân nhóm đứng trước: Loại khác, chưa được chi tiết tại phân nhóm trên, chứa từ 55% trở lên tính theo khối lượng là pentafluoroethane (HFC-125) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)",
+          "canCu": [
+            {
+              "idCau": "bieu:382762#1",
+              "trich": "- - Loại khác, chưa được chi tiết tại phân nhóm trên, chứa từ 55% trở lên tính theo khối lượng là pentafluoroethane (HFC-125) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)",
+              "vanTay": "8477e896b7566193512fc815a876bba0502a038ed7e51d028359ce0aaaa825ba"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:382763",
+          "maSo": "382763",
+          "lyDo": "Không thuộc phân nhóm đứng trước: Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 40% trở lên tính theo khối lượng là pentafluoroethane (HFC-125)",
+          "canCu": [
+            {
+              "idCau": "bieu:382763#1",
+              "trich": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 40% trở lên tính theo khối lượng là pentafluoroethane (HFC-125):",
+              "vanTay": "888ed20bcfa938f916b40040507356298a3c1c2d43645d11d1247f85274d0106"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:382764",
+          "maSo": "382764",
+          "lyDo": "Không thuộc phân nhóm đứng trước: Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 30% trở lên tính theo khối lượng là 1,1,1,2-tetrafluoroethane (HFC-134a) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)",
+          "canCu": [
+            {
+              "idCau": "bieu:382764#1",
+              "trich": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 30% trở lên tính theo khối lượng là 1,1,1,2-tetrafluoroethane (HFC-134a) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)",
+              "vanTay": "fc2092292c177d5e5aaa142fccc78679e2cab07bdaf3418ceb0102f919c4cfb1"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:382765",
+          "maSo": "382765",
+          "lyDo": "Không thuộc phân nhóm đứng trước: Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 20% trở lên tính theo khối lượng là difluoromethane (HFC-32) và từ 20% trở lên tính theo khối lượng là pentafluoroethane (HFC-125)",
+          "canCu": [
+            {
+              "idCau": "bieu:382765#1",
+              "trich": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 20% trở lên tính theo khối lượng là difluoromethane (HFC-32) và từ 20% trở lên tính theo khối lượng là pentafluoroethane (HFC-125)",
+              "vanTay": "4d31e53613091af4c09e31faa5d48a16cf2aa104aaf8a134555b3ce87701773f"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:382768#1",
+          "trich": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa các chất thuộc các phân nhóm từ 2903.41 đến 2903.48",
+          "vanTay": "0e3406860522115651be6248c44b82d2a61cfdfacdaae04ed4aa745f2afd699b"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:382769",
+      "maSo": "382769",
+      "cap": 6,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (382769) cho các sản phẩm thuộc bieu:38276 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38276:8101",
+        "hs:bieu:382769:8101",
+        "hs:bieu:382769:8102",
+        "hs:bieu:382769:8103",
+        "hs:bieu:382769:8104",
+        "hs:bieu:382769:8105",
+        "hs:bieu:382769:8106"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:382761",
+          "maSo": "382761",
+          "lyDo": "Không thuộc loại: Chứa từ 15% trở lên tính theo khối lượng là 1,1,1-trifluoroethane (HFC-143a)",
+          "canCu": [
+            {
+              "idCau": "bieu:382761#1",
+              "trich": "- - Chứa từ 15% trở lên tính theo khối lượng là 1,1,1-trifluoroethane (HFC-143a):",
+              "vanTay": "56c8a4630813ac2389dc6c4f5e959df110294604681c6e4ab258fc5285e3e636"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:382762",
+          "maSo": "382762",
+          "lyDo": "Không thuộc loại: Loại khác, chưa được chi tiết tại phân nhóm trên, chứa từ 55% trở lên tính theo khối lượng là pentafluoroethane (HFC-125) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)",
+          "canCu": [
+            {
+              "idCau": "bieu:382762#1",
+              "trich": "- - Loại khác, chưa được chi tiết tại phân nhóm trên, chứa từ 55% trở lên tính theo khối lượng là pentafluoroethane (HFC-125) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)",
+              "vanTay": "8477e896b7566193512fc815a876bba0502a038ed7e51d028359ce0aaaa825ba"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:382763",
+          "maSo": "382763",
+          "lyDo": "Không thuộc loại: Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 40% trở lên tính theo khối lượng là pentafluoroethane (HFC-125)",
+          "canCu": [
+            {
+              "idCau": "bieu:382763#1",
+              "trich": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 40% trở lên tính theo khối lượng là pentafluoroethane (HFC-125):",
+              "vanTay": "888ed20bcfa938f916b40040507356298a3c1c2d43645d11d1247f85274d0106"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:382764",
+          "maSo": "382764",
+          "lyDo": "Không thuộc loại: Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 30% trở lên tính theo khối lượng là 1,1,1,2-tetrafluoroethane (HFC-134a) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)",
+          "canCu": [
+            {
+              "idCau": "bieu:382764#1",
+              "trich": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 30% trở lên tính theo khối lượng là 1,1,1,2-tetrafluoroethane (HFC-134a) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)",
+              "vanTay": "fc2092292c177d5e5aaa142fccc78679e2cab07bdaf3418ceb0102f919c4cfb1"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:382765",
+          "maSo": "382765",
+          "lyDo": "Không thuộc loại: Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 20% trở lên tính theo khối lượng là difluoromethane (HFC-32) và từ 20% trở lên tính theo khối lượng là pentafluoroethane (HFC-125)",
+          "canCu": [
+            {
+              "idCau": "bieu:382765#1",
+              "trich": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 20% trở lên tính theo khối lượng là difluoromethane (HFC-32) và từ 20% trở lên tính theo khối lượng là pentafluoroethane (HFC-125)",
+              "vanTay": "4d31e53613091af4c09e31faa5d48a16cf2aa104aaf8a134555b3ce87701773f"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:382768",
+          "maSo": "382768",
+          "lyDo": "Không thuộc loại: Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa các chất thuộc các phân nhóm từ 2903.41 đến 2903.48",
+          "canCu": [
+            {
+              "idCau": "bieu:382768#1",
+              "trich": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa các chất thuộc các phân nhóm từ 2903.41 đến 2903.48",
+              "vanTay": "0e3406860522115651be6248c44b82d2a61cfdfacdaae04ed4aa745f2afd699b"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:382769#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:382790",
+      "maSo": "382790",
+      "cap": 6,
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (382790) cho các sản phẩm thuộc bieu:3827 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:382790:8101",
+        "hs:bieu:382790:8102",
+        "hs:bieu:382790:8103",
+        "hs:bieu:382790:8104",
+        "hs:bieu:382790:8105",
+        "hs:bieu:382790:8106"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:382720",
+          "maSo": "382720",
+          "lyDo": "Không thuộc loại: Chứa bromochlorodifluoromethane (Halon-1211), bromotrifluoromethane (Halon-1301) hoặc dibromotetrafluoroethanes (Halon-2402)",
+          "canCu": [
+            {
+              "idCau": "bieu:382720#1",
+              "trich": "- Chứa bromochlorodifluoromethane (Halon-1211), bromotrifluoromethane (Halon-1301) hoặc dibromotetrafluoroethanes (Halon-2402)",
+              "vanTay": "07a2206613c9d00e13f90a864f4bedbdd70cd987cb72cc9a364f615d4ad1685b"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:382740",
+          "maSo": "382740",
+          "lyDo": "Không thuộc loại: Chứa methyl bromide (bromomethane) hoặc bromochloromethane",
+          "canCu": [
+            {
+              "idCau": "bieu:382740#1",
+              "trich": "- Chứa methyl bromide (bromomethane) hoặc bromochloromethane",
+              "vanTay": "9ee55e846c146e3670058bc224f247e3ce2aa8bd4cb29948c03e47286a43c016"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:382790#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:38271110",
+      "maSo": "38271110",
+      "cap": 8,
+      "ten": "- - - Dầu dùng cho máy biến điện (máy biến áp và máy biến dòng) và bộ phận ngắt mạch, có hàm lượng nhỏ hơn 70% tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ các khoáng bi-tum (SEN)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3827 thỏa mãn trực tiếp mô tả của mã 38271110: Dầu dùng cho máy biến điện (máy biến áp và máy biến dòng) và bộ phận ngắt mạch, có hàm lượng nhỏ hơn 70% tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ các khoáng bi-tum (SEN).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38271110:8101",
+        "hs:bieu:38271110:8102"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38271110#1",
+          "trich": "- - - Dầu dùng cho máy biến điện (máy biến áp và máy biến dòng) và bộ phận ngắt mạch, có hàm lượng nhỏ hơn 70% tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ các khoáng bi-tum (SEN)",
+          "vanTay": "828a8d7dfb3ebd0eb3e63fbbb5de8034cf6c66b67724ad5c0779beaf1c55ad79"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38271190",
+      "maSo": "38271190",
+      "cap": 8,
+      "ten": "- - - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (38271190) cho các sản phẩm thuộc bieu:382711 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38271190:8101",
+        "hs:bieu:38271190:8102"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:38271110",
+          "maSo": "38271110",
+          "lyDo": "Không thuộc loại: Dầu dùng cho máy biến điện (máy biến áp và máy biến dòng) và bộ phận ngắt mạch, có hàm lượng nhỏ hơn 70% tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ các khoáng bi-tum (SEN)",
+          "canCu": [
+            {
+              "idCau": "bieu:38271110#1",
+              "trich": "- - - Dầu dùng cho máy biến điện (máy biến áp và máy biến dòng) và bộ phận ngắt mạch, có hàm lượng nhỏ hơn 70% tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ các khoáng bi-tum (SEN)",
+              "vanTay": "828a8d7dfb3ebd0eb3e63fbbb5de8034cf6c66b67724ad5c0779beaf1c55ad79"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:38271190#1",
+          "trich": "- - - Loại khác",
+          "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38271200",
+      "maSo": "38271200",
+      "cap": 8,
+      "ten": "- - Chứa hydrobromofluorocarbons (HBFCs)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3827 thỏa mãn trực tiếp mô tả của mã 38271200: Chứa hydrobromofluorocarbons (HBFCs).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38271200:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38271200#1",
+          "trich": "- - Chứa hydrobromofluorocarbons (HBFCs)",
+          "vanTay": "d467825bbeb3c41894beee37dc369d79c7b302766e9dd5ce513e24f63f79f783"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38271300",
+      "maSo": "38271300",
+      "cap": 8,
+      "ten": "- - Chứa carbon tetrachloride",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3827 thỏa mãn trực tiếp mô tả của mã 38271300: Chứa carbon tetrachloride.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38271300:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38271300#1",
+          "trich": "- - Chứa carbon tetrachloride",
+          "vanTay": "bda3c8cb306d884073e41890bc4ff19fd32c405052b1a5ac73e2d2bc9866100f"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38271400",
+      "maSo": "38271400",
+      "cap": 8,
+      "ten": "- - Chứa 1,1,1-trichloroethane (methyl chloroform)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3827 thỏa mãn trực tiếp mô tả của mã 38271400: Chứa 1,1,1-trichloroethane (methyl chloroform).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38271400:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38271400#1",
+          "trich": "- - Chứa 1,1,1-trichloroethane (methyl chloroform)",
+          "vanTay": "11394c65a106857cfbf3e4e04ec30003d926eb94fadfa1d477d11c75f8f039cc"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38272000",
+      "maSo": "38272000",
+      "cap": 8,
+      "ten": "- Chứa bromochlorodifluoromethane (Halon-1211), bromotrifluoromethane (Halon-1301) hoặc dibromotetrafluoroethanes (Halon-2402)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3827 thỏa mãn trực tiếp mô tả của mã 38272000: Chứa bromochlorodifluoromethane (Halon-1211), bromotrifluoromethane (Halon-1301) hoặc dibromotetrafluoroethanes (Halon-2402).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38272000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38272000#1",
+          "trich": "- Chứa bromochlorodifluoromethane (Halon-1211), bromotrifluoromethane (Halon-1301) hoặc dibromotetrafluoroethanes (Halon-2402)",
+          "vanTay": "07a2206613c9d00e13f90a864f4bedbdd70cd987cb72cc9a364f615d4ad1685b"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38273100",
+      "maSo": "38273100",
+      "cap": 8,
+      "ten": "- - Chứa các chất của các phân nhóm từ 2903.41 đến 2903.48",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3827 thỏa mãn trực tiếp mô tả của mã 38273100: Chứa các chất của các phân nhóm từ 2903.41 đến 2903.48.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38273100:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38273100#1",
+          "trich": "- - Chứa các chất của các phân nhóm từ 2903.41 đến 2903.48",
+          "vanTay": "e3517e22ecaa7b418e45ecf2f77af8c7f02646f722a5af73141a706ffe9d61ce"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38273200",
+      "maSo": "38273200",
+      "cap": 8,
+      "ten": "- - Loại khác, chứa các chất của các phân nhóm từ 2903.71 đến 2903.75",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3827 thỏa mãn trực tiếp mô tả của mã 38273200: Loại khác, chứa các chất của các phân nhóm từ 2903.71 đến 2903.75.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38273200:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38273200#1",
+          "trich": "- - Loại khác, chứa các chất của các phân nhóm từ 2903.71 đến 2903.75",
+          "vanTay": "0b2a10825029e94e3180ac2f39662ac9180dedb645e4c4f3c969477a6e29ebe1"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38273910",
+      "maSo": "38273910",
+      "cap": 8,
+      "ten": "- - - Dầu dùng cho máy biến điện (máy biến áp và máy biến dòng) và bộ phận ngắt mạch, có hàm lượng nhỏ hơn 70% tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ các khoáng bi-tum (SEN)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3827 thỏa mãn trực tiếp mô tả của mã 38273910: Dầu dùng cho máy biến điện (máy biến áp và máy biến dòng) và bộ phận ngắt mạch, có hàm lượng nhỏ hơn 70% tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ các khoáng bi-tum (SEN).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38273910:8101",
+        "hs:bieu:38273910:8102"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38273910#1",
+          "trich": "- - - Dầu dùng cho máy biến điện (máy biến áp và máy biến dòng) và bộ phận ngắt mạch, có hàm lượng nhỏ hơn 70% tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ các khoáng bi-tum (SEN)",
+          "vanTay": "828a8d7dfb3ebd0eb3e63fbbb5de8034cf6c66b67724ad5c0779beaf1c55ad79"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38273990",
+      "maSo": "38273990",
+      "cap": 8,
+      "ten": "- - - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (38273990) cho các sản phẩm thuộc bieu:382739 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38273990:8101",
+        "hs:bieu:38273990:8102"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:38273910",
+          "maSo": "38273910",
+          "lyDo": "Không thuộc loại: Dầu dùng cho máy biến điện (máy biến áp và máy biến dòng) và bộ phận ngắt mạch, có hàm lượng nhỏ hơn 70% tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ các khoáng bi-tum (SEN)",
+          "canCu": [
+            {
+              "idCau": "bieu:38273910#1",
+              "trich": "- - - Dầu dùng cho máy biến điện (máy biến áp và máy biến dòng) và bộ phận ngắt mạch, có hàm lượng nhỏ hơn 70% tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ các khoáng bi-tum (SEN)",
+              "vanTay": "828a8d7dfb3ebd0eb3e63fbbb5de8034cf6c66b67724ad5c0779beaf1c55ad79"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:38273990#1",
+          "trich": "- - - Loại khác",
+          "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38274000",
+      "maSo": "38274000",
+      "cap": 8,
+      "ten": "- Chứa methyl bromide (bromomethane) hoặc bromochloromethane",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3827 thỏa mãn trực tiếp mô tả của mã 38274000: Chứa methyl bromide (bromomethane) hoặc bromochloromethane.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38274000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38274000#1",
+          "trich": "- Chứa methyl bromide (bromomethane) hoặc bromochloromethane",
+          "vanTay": "9ee55e846c146e3670058bc224f247e3ce2aa8bd4cb29948c03e47286a43c016"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38275100",
+      "maSo": "38275100",
+      "cap": 8,
+      "ten": "- - Chứa trifluoromethane (HFC-23)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3827 thỏa mãn trực tiếp mô tả của mã 38275100: Chứa trifluoromethane (HFC-23).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38275100:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38275100#1",
+          "trich": "- - Chứa trifluoromethane (HFC-23)",
+          "vanTay": "0997e1da54d1f7a1a3222132414ae748fc549a735d0525a8e2b090c33caaec72"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38275900",
+      "maSo": "38275900",
+      "cap": 8,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (38275900) cho các sản phẩm thuộc bieu:382759 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38275900:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38275900#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38276110",
+      "maSo": "38276110",
+      "cap": 8,
+      "ten": "- - - Chứa hỗn hợp của HFC-125, HFC-143a và HFC-134a (HFC-404a)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3827 thỏa mãn trực tiếp mô tả của mã 38276110: Chứa hỗn hợp của HFC-125, HFC-143a và HFC-134a (HFC-404a).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38276110:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38276110#1",
+          "trich": "- - - Chứa hỗn hợp của HFC-125, HFC-143a và HFC-134a (HFC-404a)",
+          "vanTay": "9e1a7509eec7e23d68805eb3d751f459146eb792803835aefc321657b357c085"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38276120",
+      "maSo": "38276120",
+      "cap": 8,
+      "ten": "- - - Chứa hỗn hợp của HFC-125 và HFC-143a (HFC-507a)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3827 thỏa mãn trực tiếp mô tả của mã 38276120: Chứa hỗn hợp của HFC-125 và HFC-143a (HFC-507a).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38276120:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38276120#1",
+          "trich": "- - - Chứa hỗn hợp của HFC-125 và HFC-143a (HFC-507a)",
+          "vanTay": "23ab72cf42d5deade9d6b2544ebe31213bed7e47aa3e2427bed664dcfe625987"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38276190",
+      "maSo": "38276190",
+      "cap": 8,
+      "ten": "- - - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (38276190) cho các sản phẩm thuộc bieu:382761 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38276190:8101",
+        "hs:bieu:38276190:8102"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:38276110",
+          "maSo": "38276110",
+          "lyDo": "Không thuộc loại: Chứa hỗn hợp của HFC-125, HFC-143a và HFC-134a (HFC-404a)",
+          "canCu": [
+            {
+              "idCau": "bieu:38276110#1",
+              "trich": "- - - Chứa hỗn hợp của HFC-125, HFC-143a và HFC-134a (HFC-404a)",
+              "vanTay": "9e1a7509eec7e23d68805eb3d751f459146eb792803835aefc321657b357c085"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:38276120",
+          "maSo": "38276120",
+          "lyDo": "Không thuộc loại: Chứa hỗn hợp của HFC-125 và HFC-143a (HFC-507a)",
+          "canCu": [
+            {
+              "idCau": "bieu:38276120#1",
+              "trich": "- - - Chứa hỗn hợp của HFC-125 và HFC-143a (HFC-507a)",
+              "vanTay": "23ab72cf42d5deade9d6b2544ebe31213bed7e47aa3e2427bed664dcfe625987"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:38276190#1",
+          "trich": "- - - Loại khác",
+          "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38276200",
+      "maSo": "38276200",
+      "cap": 8,
+      "ten": "- - Loại khác, chưa được chi tiết tại phân nhóm trên, chứa từ 55% trở lên tính theo khối lượng là pentafluoroethane (HFC-125) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3827 thỏa mãn trực tiếp mô tả của mã 38276200: Loại khác, chưa được chi tiết tại phân nhóm trên, chứa từ 55% trở lên tính theo khối lượng là pentafluoroethane (HFC-125) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38276200:8101",
+        "hs:bieu:38276200:8102"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38276200#1",
+          "trich": "- - Loại khác, chưa được chi tiết tại phân nhóm trên, chứa từ 55% trở lên tính theo khối lượng là pentafluoroethane (HFC-125) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)",
+          "vanTay": "8477e896b7566193512fc815a876bba0502a038ed7e51d028359ce0aaaa825ba"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38276310",
+      "maSo": "38276310",
+      "cap": 8,
+      "ten": "- - - Chứa hỗn hợp của HFC-32 và HFC-125 (HFC-410a)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3827 thỏa mãn trực tiếp mô tả của mã 38276310: Chứa hỗn hợp của HFC-32 và HFC-125 (HFC-410a).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38276310:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38276310#1",
+          "trich": "- - - Chứa hỗn hợp của HFC-32 và HFC-125 (HFC-410a)",
+          "vanTay": "1543e0a7f9ede9852bf8f34ee95a3b272d1ec5a2b3e7c86f14a96f7b22abf7c0"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38276390",
+      "maSo": "38276390",
+      "cap": 8,
+      "ten": "- - - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (38276390) cho các sản phẩm thuộc bieu:382763 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38276390:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:38276310",
+          "maSo": "38276310",
+          "lyDo": "Không thuộc loại: Chứa hỗn hợp của HFC-32 và HFC-125 (HFC-410a)",
+          "canCu": [
+            {
+              "idCau": "bieu:38276310#1",
+              "trich": "- - - Chứa hỗn hợp của HFC-32 và HFC-125 (HFC-410a)",
+              "vanTay": "1543e0a7f9ede9852bf8f34ee95a3b272d1ec5a2b3e7c86f14a96f7b22abf7c0"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:38276390#1",
+          "trich": "- - - Loại khác",
+          "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38276400",
+      "maSo": "38276400",
+      "cap": 8,
+      "ten": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 30% trở lên tính theo khối lượng là 1,1,1,2-tetrafluoroethane (HFC-134a) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3827 thỏa mãn trực tiếp mô tả của mã 38276400: Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 30% trở lên tính theo khối lượng là 1,1,1,2-tetrafluoroethane (HFC-134a) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38276400:8101",
+        "hs:bieu:38276400:8102"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38276400#1",
+          "trich": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 30% trở lên tính theo khối lượng là 1,1,1,2-tetrafluoroethane (HFC-134a) nhưng không chứa dẫn xuất flo hóa chưa no của các hydrocarbons mạch hở (HFOs)",
+          "vanTay": "fc2092292c177d5e5aaa142fccc78679e2cab07bdaf3418ceb0102f919c4cfb1"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38276500",
+      "maSo": "38276500",
+      "cap": 8,
+      "ten": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 20% trở lên tính theo khối lượng là difluoromethane (HFC-32) và từ 20% trở lên tính theo khối lượng là pentafluoroethane (HFC-125)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3827 thỏa mãn trực tiếp mô tả của mã 38276500: Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 20% trở lên tính theo khối lượng là difluoromethane (HFC-32) và từ 20% trở lên tính theo khối lượng là pentafluoroethane (HFC-125).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38276500:8101",
+        "hs:bieu:38276500:8102",
+        "hs:bieu:38276500:8103"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38276500#1",
+          "trich": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa từ 20% trở lên tính theo khối lượng là difluoromethane (HFC-32) và từ 20% trở lên tính theo khối lượng là pentafluoroethane (HFC-125)",
+          "vanTay": "4d31e53613091af4c09e31faa5d48a16cf2aa104aaf8a134555b3ce87701773f"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38276800",
+      "maSo": "38276800",
+      "cap": 8,
+      "ten": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa các chất thuộc các phân nhóm từ 2903.41 đến 2903.48",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3827 thỏa mãn trực tiếp mô tả của mã 38276800: Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa các chất thuộc các phân nhóm từ 2903.41 đến 2903.48.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38276800:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38276800#1",
+          "trich": "- - Loại khác, chưa được chi tiết tại các phân nhóm trên, chứa các chất thuộc các phân nhóm từ 2903.41 đến 2903.48",
+          "vanTay": "0e3406860522115651be6248c44b82d2a61cfdfacdaae04ed4aa745f2afd699b"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38276900",
+      "maSo": "38276900",
+      "cap": 8,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (38276900) cho các sản phẩm thuộc bieu:382769 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38276900:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38276900#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38279000",
+      "maSo": "38279000",
+      "cap": 8,
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (38279000) cho các sản phẩm thuộc bieu:382790 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38279000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38279000#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

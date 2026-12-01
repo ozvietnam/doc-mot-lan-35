@@ -1,0 +1,793 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "3801",
+    "nut": "bieu:3801",
+    "chuong": "38",
+    "ten": "Graphit nhân tạo; graphit dạng keo hoặc dạng bán keo; các chế phẩm làm từ graphit hoặc carbon khác ở dạng bột nhão, khối, tấm hoặc ở dạng bán thành phẩm khác",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "d04eaeef694e25c0c8cf778805d437ef18a5842d86dcddb841c9c4cc505c2a53",
+    "canCu": [
+      {
+        "idCau": "bieu:3801#1",
+        "trich": "Graphit nhân tạo; graphit dạng keo hoặc dạng bán keo; các chế phẩm làm từ graphit hoặc carbon khác ở dạng bột nhão, khối, tấm hoặc ở dạng bán thành phẩm khác",
+        "vanTay": "c4d3bb58baa57bc6d91e6d26828049eef380526659dbeab3fa1b7ced3423a9fa"
+      },
+      {
+        "idCau": "chuong:38:cg:1:a:1#1",
+        "trich": "(1) Graphit nhân tạo (nhóm 38.01);",
+        "vanTay": "7cf29d3e6588318adbb12c7b7454418168cc39dca9aa7c0e1f9ce9d9f5c91a56"
+      },
+      {
+        "idCau": "nhom:3801:ct:1#1",
+        "trich": "(1) Graphite nhân tạo (điện cực Graphite) là một dạng của carbon, thường được chế tạo trong lò nung điện bằng cách đốt nóng một hỗn hợp của than cốc đã được nghiền mịn (thường là than cốc dầu mỏ, song đôi khi có than cốc anthracite, than cốc retort, than cốc hắc ín...) và chất kết dính carbon (ví dụ, hắc ín hoặc nhựa đường), tới một nhiệt độ đủ cao (2500 °c đến 3000 °C) để đảm bảo \"sự graphit hóa\" dưới tác động của các chất xúc tác có mặt trong hỗn hợp (ví dụ, silica hoặc oxit sắt).",
+        "vanTay": "30853b72cd5cb27ad5c58a02833bb658ecad3c57cde2d45568b1a6d976b5904c"
+      },
+      {
+        "idCau": "nhom:3801:ct:15#1",
+        "trich": "(2) Graphite dạng keo hoặc graphite dạng bán keo.",
+        "vanTay": "febd24507b0abfed927d5ee819a7988d98a9a3afc768c42a330c049c77bc302d"
+      },
+      {
+        "idCau": "nhom:3801:ct:19#1",
+        "trich": "(3) Các chế phẩm dựa trên graphite hoặc carbon khác ở dạng bột nhão, khối, tấm, hoặc các bán thành phẩm khác.",
+        "vanTay": "799bc3cf2d8a5f4457ec5b2c3c368623c24436f3f6bf58d2db966d6442b80aed"
+      },
+      {
+        "idCau": "nhom:3801:ct:29#1",
+        "trich": "(b) Bột nhão carbon cho các điện cực.Các sản phẩm này bao gồm chủ yếu hỗn hợp than anthracite và nhựa đường hắc ín than đá (đóng vai trò như chất kết dính).",
+        "vanTay": "cf065a74de1cb030119ff1567193ea89289a4f0455d74ed232531d1ea8540e27"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Graphit nhân tạo (kể cả cấp hạt nhân hoặc đã ngâm tẩm); graphit dạng keo hoặc bán keo; các chế phẩm làm từ graphit hoặc carbon khác ở dạng bột nhão (như bột nhão Soderberg làm điện cực, bột nhão lót lò), khối, tấm hoặc dạng bán thành phẩm khác.",
+        "canCu": [
+          {
+            "idCau": "bieu:3801#1",
+            "trich": "Graphit nhân tạo; graphit dạng keo hoặc dạng bán keo; các chế phẩm làm từ graphit hoặc carbon khác ở dạng bột nhão, khối, tấm hoặc ở dạng bán thành phẩm khác",
+            "vanTay": "c4d3bb58baa57bc6d91e6d26828049eef380526659dbeab3fa1b7ced3423a9fa"
+          },
+          {
+            "idCau": "chuong:38:cg:1:a:1#1",
+            "trich": "(1) Graphit nhân tạo (nhóm 38.01);",
+            "vanTay": "7cf29d3e6588318adbb12c7b7454418168cc39dca9aa7c0e1f9ce9d9f5c91a56"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Graphite tự nhiên.",
+        "dich": "bieu:2504",
+        "canCu": [
+          {
+            "idCau": "nhom:3801:ct:10#1",
+            "trich": "(a) Graphite tự nhiên (nhóm 25.04).",
+            "vanTay": "ff37f1649628eefccc8e00edc18aee041a664a491c45f98def43dd6c85991a8d"
+          }
+        ]
+      },
+      {
+        "moTa": "Muội bình chưng than đá (carbon dạng khí), đôi khi gọi lầm là graphite nhân tạo.",
+        "dich": "bieu:2704",
+        "canCu": [
+          {
+            "idCau": "nhom:3801:ct:11#1",
+            "trich": "(b) Muội bình chưng than đá (hoặc carbon dạng khí), đôi khi bị gọi lầm là “graphite nhân tạo” (nhóm 27.04).",
+            "vanTay": "501c0b820c25cb883e2686d09f02f63344ef5291e78595ee01789b226e23d80e"
+          }
+        ]
+      },
+      {
+        "moTa": "Graphite nhân tạo hoặc khối carbon đã xử lý bề mặt, cắt thành hình dạng đặc biệt, gia công thành vật phẩm không dùng cho điện (nhóm 68.15) hoặc dùng cho kỹ thuật điện như chổi than (nhóm 85.45).",
+        "dich": "bieu:6815",
+        "canCu": [
+          {
+            "idCau": "nhom:3801:ct:12#1",
+            "trich": "(c) Graphite nhân tạo đã được xử lý bề mặt, hoàn thiện bề mặt, cắt thành các hình dạng đặc biệt, tiện, khoan, nghiền,..., hoặc để tạo thành các vật phẩm.",
+            "vanTay": "d3c97458f907228372a54d87934e8d8e6c5914eb80e1430777ecb9ac39fcce08"
+          },
+          {
+            "idCau": "nhom:3801:ct:12#2",
+            "trich": "Nếu là loại được sử dụng không cho mục đích kỹ thuật điện thì thường thuộc nhóm 68.15 (ví dụ, bộ lọc, đĩa, vòng bi, khuôn đúc, gạch chịu axit,...);",
+            "vanTay": "6aafafa074df4dffe7aa4e014aca630875b7dcdeac8acdbd742d69a1bb712a35"
+          },
+          {
+            "idCau": "nhom:3801:ct:12#3",
+            "trich": "một số loại được sử dụng cho các mục đích kỹ thuật điện thuộc nhóm 85.45.",
+            "vanTay": "df093002330fd35209fdd98460d8261860d7158af2fe4adbdd682771d7d25a99"
+          },
+          {
+            "idCau": "nhom:3801:ct:28#2",
+            "trich": "Nhóm này cũng loại trừ các dạng khối mà đã cắt thành các hình dạng đặc biệt, được gia công bề mặt, đã được hoàn thiện bề mặt,... (thường thuộc nhóm 68.15 hoặc 85.45) và các sản phẩm chịu lửa, đã nung nhu gốm sứ, dựa trên carbon vô định hình hoặc graphit tự nhiên (nhóm 69.02 hoặc 69.03).",
+            "vanTay": "05a1350a3a8e275a8f0a2d83f41c63f2fc5b267f4e55c8440b315ee0275ce5d1"
+          }
+        ]
+      },
+      {
+        "moTa": "Các sản phẩm chịu lửa đã nung như gốm sứ dựa trên graphite nhân tạo hoặc carbon vô định hình (nhóm 69.02 hoặc 69.03); bán thành phẩm chứa bột bạc (nhóm 71.06).",
+        "dich": "bieu:6902",
+        "canCu": [
+          {
+            "idCau": "nhom:3801:ct:13#1",
+            "trich": "(d) Các sản phẩm chịu lửa, đã qua lửa như các loại đồ gốm, với thành phần cơ bản là graphite nhân tạo (nhóm 69.02 hoặc 69.03).",
+            "vanTay": "6f766900a931addd4627f996c6cddc156dc919059397bcfafff625c09dd6eacd"
+          },
+          {
+            "idCau": "nhom:3801:ct:14#1",
+            "trich": "(e) Các khối, tấm, thanh và các bán thành phẩm tương tự, từ graphite nhân tạo mà cũng chứa các bột của bạc (nhóm 71.06).",
+            "vanTay": "96238160589ad34e481acb1c63cad439765e99014377f0bb992f367c812d061d"
+          },
+          {
+            "idCau": "nhom:3801:ct:28#1",
+            "trich": "Các bán thành phẩm đã đề cập ở trên khi chúng chứa đựng bạc đã nghiền thành bột, được phân loại trong nhóm 71.06.",
+            "vanTay": "9ca782393fdcf7dc28e729d32adf2219b604d893510d3342ba745e7782c76f80"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "2504",
+        "tenNhom": "Graphit tự nhiên",
+        "phanRanh": "Nhóm 38.01 bao gồm: Graphit nhân tạo; graphit dạng keo hoặc dạng bán keo; các chế phẩm làm từ graphit hoặc carbon khác ở dạng bột nhão, khối, tấm hoặc ở dạng bán thành phẩm khác; phân biệt với nhóm 25.04 (Graphit tự nhiên) theo bản chất hóa học, mức độ chế biến/pha trộn, tỷ lệ thành phần hoặc quy tắc ưu tiên tại Chú giải Phần VI và Chú giải Chương 38.",
+        "canCu": [
+          {
+            "idCau": "bieu:3801#1",
+            "trich": "Graphit nhân tạo; graphit dạng keo hoặc dạng bán keo; các chế phẩm làm từ graphit hoặc carbon khác ở dạng bột nhão, khối, tấm hoặc ở dạng bán thành phẩm khác",
+            "vanTay": "c4d3bb58baa57bc6d91e6d26828049eef380526659dbeab3fa1b7ced3423a9fa"
+          },
+          {
+            "idCau": "bieu:2504#1",
+            "trich": "Graphit tự nhiên",
+            "vanTay": "dc1764816107312ca1bcba03741d8a52e79a48b2fb24d93bd58bc6bc9addf4a7"
+          }
+        ]
+      },
+      {
+        "nhom": "2704",
+        "tenNhom": "Than cốc và than nửa cốc luyện từ than đá, than non hoặc than bùn, đã hoặc chưa đóng bánh; muội bình chưng than đá",
+        "phanRanh": "Nhóm 38.01 bao gồm: Graphit nhân tạo; graphit dạng keo hoặc dạng bán keo; các chế phẩm làm từ graphit hoặc carbon khác ở dạng bột nhão, khối, tấm hoặc ở dạng bán thành phẩm khác; phân biệt với nhóm 27.04 (Than cốc và than nửa cốc luyện từ than đá, than non hoặc than bùn, đã hoặc chưa đóng bánh; muội bình chưng than đá) theo bản chất hóa học, mức độ chế biến/pha trộn, tỷ lệ thành phần hoặc quy tắc ưu tiên tại Chú giải Phần VI và Chú giải Chương 38.",
+        "canCu": [
+          {
+            "idCau": "bieu:3801#1",
+            "trich": "Graphit nhân tạo; graphit dạng keo hoặc dạng bán keo; các chế phẩm làm từ graphit hoặc carbon khác ở dạng bột nhão, khối, tấm hoặc ở dạng bán thành phẩm khác",
+            "vanTay": "c4d3bb58baa57bc6d91e6d26828049eef380526659dbeab3fa1b7ced3423a9fa"
+          },
+          {
+            "idCau": "bieu:2704#1",
+            "trich": "Than cốc và than nửa cốc luyện từ than đá, than non hoặc than bùn, đã hoặc chưa đóng bánh; muội bình chưng than đá",
+            "vanTay": "64a2d9cb0defc425c6d570e6e6c89aed3949797618dfda90557d2e2b2623a534"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [
+      {
+        "nhom": "2512",
+        "tenNhom": "Bột hóa thạch silic (ví dụ, đất tảo cát, tripolite và diatomite) và đất silic tương tự, đã hoặc chưa nung, có trọng lượng riêng biểu kiến không quá 1",
+        "lyDo": "Nhóm 2512 (Bột hóa thạch silic (ví dụ, đất tảo cát, tripolite và diatomite) và đất silic tương tự, đã hoặc chưa nung, có trọng lượng riêng biểu kiến không quá 1) có bản chất hàng hóa và phạm vi định danh khác biệt rõ rệt với nhóm 3801 (Graphit nhân tạo; graphit dạng keo hoặc dạng bán keo; các chế phẩm làm từ graphit hoặc carbon khác ở dạng bột nhão, khối, tấm hoặc ở dạng bán thành phẩm khác), chỉ trùng từ khóa bề mặt trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:3801#1",
+            "trich": "Graphit nhân tạo; graphit dạng keo hoặc dạng bán keo; các chế phẩm làm từ graphit hoặc carbon khác ở dạng bột nhão, khối, tấm hoặc ở dạng bán thành phẩm khác",
+            "vanTay": "c4d3bb58baa57bc6d91e6d26828049eef380526659dbeab3fa1b7ced3423a9fa"
+          },
+          {
+            "idCau": "bieu:2512#1",
+            "trich": "Bột hóa thạch silic (ví dụ, đất tảo cát, tripolite và diatomite) và đất silic tương tự, đã hoặc chưa nung, có trọng lượng riêng biểu kiến không quá 1",
+            "vanTay": "cb5217ab46a27930fac01668e797cd7c8e9a23802eec58bea180bb957ddf3b3a"
+          }
+        ]
+      },
+      {
+        "nhom": "2715",
+        "tenNhom": "Hỗn hợp chứa bi-tum dựa trên asphalt tự nhiên, bi-tum tự nhiên, bi-tum dầu mỏ, hắc ín khoáng chất hoặc nhựa hắc ín khoáng chất (ví dụ, matít có chứa bi-tum, cut-backs (*))",
+        "lyDo": "Nhóm 2715 (Hỗn hợp chứa bi-tum dựa trên asphalt tự nhiên, bi-tum tự nhiên, bi-tum dầu mỏ, hắc ín khoáng chất hoặc nhựa hắc ín khoáng chất (ví dụ, matít có chứa bi-tum, cut-backs (*))) có bản chất hàng hóa và phạm vi định danh khác biệt rõ rệt với nhóm 3801 (Graphit nhân tạo; graphit dạng keo hoặc dạng bán keo; các chế phẩm làm từ graphit hoặc carbon khác ở dạng bột nhão, khối, tấm hoặc ở dạng bán thành phẩm khác), chỉ trùng từ khóa bề mặt trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:3801#1",
+            "trich": "Graphit nhân tạo; graphit dạng keo hoặc dạng bán keo; các chế phẩm làm từ graphit hoặc carbon khác ở dạng bột nhão, khối, tấm hoặc ở dạng bán thành phẩm khác",
+            "vanTay": "c4d3bb58baa57bc6d91e6d26828049eef380526659dbeab3fa1b7ced3423a9fa"
+          },
+          {
+            "idCau": "bieu:2715#1",
+            "trich": "Hỗn hợp chứa bi-tum dựa trên asphalt tự nhiên, bi-tum tự nhiên, bi-tum dầu mỏ, hắc ín khoáng chất hoặc nhựa hắc ín khoáng chất (ví dụ, matít có chứa bi-tum, cut-backs (*))",
+            "vanTay": "68b78b89a69b08a08cf788896f7bb38921ef28afd2f35ec4dfea40491b927183"
+          }
+        ]
+      },
+      {
+        "nhom": "7112",
+        "tenNhom": "Phế liệu và mảnh vụn của kim loại quý hoặc kim loại dát phủ kim loại quý; phế liệu và mảnh vụn khác chứa kim loại quý hoặc các hợp chất kim loại quý, loại sử dụng chủ yếu cho việc thu hồi kim loại quý trừ hàng hóa thuộc nhóm 85.49",
+        "lyDo": "Nhóm 7112 (Phế liệu và mảnh vụn của kim loại quý hoặc kim loại dát phủ kim loại quý; phế liệu và mảnh vụn khác chứa kim loại quý hoặc các hợp chất kim loại quý, loại sử dụng chủ yếu cho việc thu hồi kim loại quý trừ hàng hóa thuộc nhóm 85.49) có bản chất hàng hóa và phạm vi định danh khác biệt rõ rệt với nhóm 3801 (Graphit nhân tạo; graphit dạng keo hoặc dạng bán keo; các chế phẩm làm từ graphit hoặc carbon khác ở dạng bột nhão, khối, tấm hoặc ở dạng bán thành phẩm khác), chỉ trùng từ khóa bề mặt trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:3801#1",
+            "trich": "Graphit nhân tạo; graphit dạng keo hoặc dạng bán keo; các chế phẩm làm từ graphit hoặc carbon khác ở dạng bột nhão, khối, tấm hoặc ở dạng bán thành phẩm khác",
+            "vanTay": "c4d3bb58baa57bc6d91e6d26828049eef380526659dbeab3fa1b7ced3423a9fa"
+          },
+          {
+            "idCau": "bieu:7112#1",
+            "trich": "Phế liệu và mảnh vụn của kim loại quý hoặc kim loại dát phủ kim loại quý; phế liệu và mảnh vụn khác chứa kim loại quý hoặc các hợp chất kim loại quý, loại sử dụng chủ yếu cho việc thu hồi kim loại quý trừ hàng hóa thuộc nhóm 85.49",
+            "vanTay": "14da0dc50331f5266961c638f9ea1e85620387a9c9c553fc09aec0cc2993c884"
+          }
+        ]
+      },
+      {
+        "nhom": "7305",
+        "tenNhom": "Các loại ống và ống dẫn khác bằng sắt hoặc thép (ví dụ, được hàn, tán bằng đinh hoặc ghép với nhau bằng cách tương tự), có mặt cắt ngang hình tròn, đường kính ngoài trên 406,4 mm",
+        "lyDo": "Nhóm 7305 (Các loại ống và ống dẫn khác bằng sắt hoặc thép (ví dụ, được hàn, tán bằng đinh hoặc ghép với nhau bằng cách tương tự), có mặt cắt ngang hình tròn, đường kính ngoài trên 406,4 mm) có bản chất hàng hóa và phạm vi định danh khác biệt rõ rệt với nhóm 3801 (Graphit nhân tạo; graphit dạng keo hoặc dạng bán keo; các chế phẩm làm từ graphit hoặc carbon khác ở dạng bột nhão, khối, tấm hoặc ở dạng bán thành phẩm khác), chỉ trùng từ khóa bề mặt trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:3801#1",
+            "trich": "Graphit nhân tạo; graphit dạng keo hoặc dạng bán keo; các chế phẩm làm từ graphit hoặc carbon khác ở dạng bột nhão, khối, tấm hoặc ở dạng bán thành phẩm khác",
+            "vanTay": "c4d3bb58baa57bc6d91e6d26828049eef380526659dbeab3fa1b7ced3423a9fa"
+          },
+          {
+            "idCau": "bieu:7305#1",
+            "trich": "Các loại ống và ống dẫn khác bằng sắt hoặc thép (ví dụ, được hàn, tán bằng đinh hoặc ghép với nhau bằng cách tương tự), có mặt cắt ngang hình tròn, đường kính ngoài trên 406,4 mm",
+            "vanTay": "d24db58fa479dde05d80c022a5d3cd16131a823a1f49410336f92686cc4ceebd"
+          }
+        ]
+      },
+      {
+        "nhom": "8401",
+        "tenNhom": "Lò phản ứng hạt nhân; các bộ phận chứa nhiên liệu (cartridges), không bị bức xạ, dùng cho các lò phản ứng hạt nhân; máy và thiết bị để tách chất đồng vị",
+        "lyDo": "Nhóm 8401 (Lò phản ứng hạt nhân; các bộ phận chứa nhiên liệu (cartridges), không bị bức xạ, dùng cho các lò phản ứng hạt nhân; máy và thiết bị để tách chất đồng vị) có bản chất hàng hóa và phạm vi định danh khác biệt rõ rệt với nhóm 3801 (Graphit nhân tạo; graphit dạng keo hoặc dạng bán keo; các chế phẩm làm từ graphit hoặc carbon khác ở dạng bột nhão, khối, tấm hoặc ở dạng bán thành phẩm khác), chỉ trùng từ khóa bề mặt trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:3801#1",
+            "trich": "Graphit nhân tạo; graphit dạng keo hoặc dạng bán keo; các chế phẩm làm từ graphit hoặc carbon khác ở dạng bột nhão, khối, tấm hoặc ở dạng bán thành phẩm khác",
+            "vanTay": "c4d3bb58baa57bc6d91e6d26828049eef380526659dbeab3fa1b7ced3423a9fa"
+          },
+          {
+            "idCau": "bieu:8401#1",
+            "trich": "Lò phản ứng hạt nhân; các bộ phận chứa nhiên liệu (cartridges), không bị bức xạ, dùng cho các lò phản ứng hạt nhân; máy và thiết bị để tách chất đồng vị",
+            "vanTay": "e48b91024115cc0323b4adb7068d2b7bd84b621a3bc1f47aed97d58e2c61ec60"
+          }
+        ]
+      },
+      {
+        "nhom": "2708",
+        "tenNhom": "Nhựa chưng (hắc ín) và than cốc nhựa chưng, thu được từ hắc ín than đá hoặc hắc ín khoáng chất khác",
+        "lyDo": "Nhóm 2708 (Nhựa chưng (hắc ín) và than cốc nhựa chưng, thu được từ hắc ín than đá hoặc hắc ín khoáng chất khác) có bản chất hàng hóa và phạm vi định danh khác biệt rõ rệt với nhóm 3801 (Graphit nhân tạo; graphit dạng keo hoặc dạng bán keo; các chế phẩm làm từ graphit hoặc carbon khác ở dạng bột nhão, khối, tấm hoặc ở dạng bán thành phẩm khác), chỉ trùng từ khóa bề mặt trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:3801#1",
+            "trich": "Graphit nhân tạo; graphit dạng keo hoặc dạng bán keo; các chế phẩm làm từ graphit hoặc carbon khác ở dạng bột nhão, khối, tấm hoặc ở dạng bán thành phẩm khác",
+            "vanTay": "c4d3bb58baa57bc6d91e6d26828049eef380526659dbeab3fa1b7ced3423a9fa"
+          },
+          {
+            "idCau": "bieu:2708#1",
+            "trich": "Nhựa chưng (hắc ín) và than cốc nhựa chưng, thu được từ hắc ín than đá hoặc hắc ín khoáng chất khác",
+            "vanTay": "5f82a78a2a1d40433d433c491073ff92247c26627ca2b38f9c495959344f38a1"
+          }
+        ]
+      },
+      {
+        "nhom": "2707",
+        "tenNhom": "Dầu và các sản phẩm khác từ chưng cất hắc ín than đá ở nhiệt độ cao; các sản phẩm tương tự có khối lượng cấu tử thơm lớn hơn cấu tử không thơm",
+        "lyDo": "Nhóm 2707 (Dầu và các sản phẩm khác từ chưng cất hắc ín than đá ở nhiệt độ cao; các sản phẩm tương tự có khối lượng cấu tử thơm lớn hơn cấu tử không thơm) có bản chất hàng hóa và phạm vi định danh khác biệt rõ rệt với nhóm 3801 (Graphit nhân tạo; graphit dạng keo hoặc dạng bán keo; các chế phẩm làm từ graphit hoặc carbon khác ở dạng bột nhão, khối, tấm hoặc ở dạng bán thành phẩm khác), chỉ trùng từ khóa bề mặt trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:3801#1",
+            "trich": "Graphit nhân tạo; graphit dạng keo hoặc dạng bán keo; các chế phẩm làm từ graphit hoặc carbon khác ở dạng bột nhão, khối, tấm hoặc ở dạng bán thành phẩm khác",
+            "vanTay": "c4d3bb58baa57bc6d91e6d26828049eef380526659dbeab3fa1b7ced3423a9fa"
+          },
+          {
+            "idCau": "bieu:2707#1",
+            "trich": "Dầu và các sản phẩm khác từ chưng cất hắc ín than đá ở nhiệt độ cao; các sản phẩm tương tự có khối lượng cấu tử thơm lớn hơn cấu tử không thơm",
+            "vanTay": "bac3fd021526071c8c557469ed9abc630e7e6f2806b6fbbbf681f6d8818224c1"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:3801",
+        "truc": "Phân nhánh cấp dưới của bieu:3801 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:380110",
+          "bieu:380120",
+          "bieu:380130",
+          "bieu:380190"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:380110#1",
+            "trich": "- Graphit nhân tạo",
+            "vanTay": "969e10e38727cce8030d75f672eb3573af04d7820b9c08ac703a53c4b4d48257"
+          },
+          {
+            "idCau": "bieu:380120#1",
+            "trich": "- Graphit dạng keo hoặc dạng bán keo",
+            "vanTay": "6cd78d02d251ee570bc3874751a2755b9ebdca021530507f8f0b9e3304f72be2"
+          },
+          {
+            "idCau": "bieu:380130#1",
+            "trich": "- Bột nhão carbon làm điện cực và các dạng bột nhão tương tự dùng để lót lò nung",
+            "vanTay": "ae26a0ee782eb1baba3f5dce70f55f3232376fc17369e619f837698860c63143"
+          },
+          {
+            "idCau": "bieu:380190#1",
+            "trich": "- Loại khác",
+            "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:380110",
+        "truc": "Phân nhánh cấp dưới của bieu:380110 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38011000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38011000#1",
+            "trich": "- Graphit nhân tạo",
+            "vanTay": "969e10e38727cce8030d75f672eb3573af04d7820b9c08ac703a53c4b4d48257"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:380120",
+        "truc": "Phân nhánh cấp dưới của bieu:380120 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38012000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38012000#1",
+            "trich": "- Graphit dạng keo hoặc dạng bán keo",
+            "vanTay": "6cd78d02d251ee570bc3874751a2755b9ebdca021530507f8f0b9e3304f72be2"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:380130",
+        "truc": "Phân nhánh cấp dưới của bieu:380130 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38013000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38013000#1",
+            "trich": "- Bột nhão carbon làm điện cực và các dạng bột nhão tương tự dùng để lót lò nung",
+            "vanTay": "ae26a0ee782eb1baba3f5dce70f55f3232376fc17369e619f837698860c63143"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:380190",
+        "truc": "Phân nhánh cấp dưới của bieu:380190 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38019000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38019000#1",
+            "trich": "- Loại khác",
+            "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:3801:8101",
+      "nut": "bieu:3801",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38",
+      "daTri": false,
+      "tap": [
+        "Graphit nhân tạo; graphit dạng keo hoặc dạng bán keo; các chế phẩm làm từ graphit hoặc carbon khác ở dạng bột nhão, khối, tấm hoặc ở dạng bán thành phẩm khác"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Graphit nhân tạo; graphit dạng keo hoặc dạng bán keo; các chế phẩm làm từ graphit hoặc carbon khác ở dạng bột nhão, khối, tấm hoặc ở dạng bán thành phẩm khác\" tại bieu:3801 không?",
+      "nguon": "bieu:3801#1",
+      "trich": "Graphit nhân tạo; graphit dạng keo hoặc dạng bán keo; các chế phẩm làm từ graphit hoặc carbon khác ở dạng bột nhão, khối, tấm hoặc ở dạng bán thành phẩm khác",
+      "vanTay": "c4d3bb58baa57bc6d91e6d26828049eef380526659dbeab3fa1b7ced3423a9fa"
+    },
+    {
+      "id": "hs:bieu:380110:8101",
+      "nut": "bieu:380110",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3801",
+      "daTri": false,
+      "tap": [
+        "Graphit nhân tạo"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Graphit nhân tạo\" tại bieu:380110 không?",
+      "nguon": "bieu:380110#1",
+      "trich": "- Graphit nhân tạo",
+      "vanTay": "969e10e38727cce8030d75f672eb3573af04d7820b9c08ac703a53c4b4d48257"
+    },
+    {
+      "id": "hs:bieu:38011000:8101",
+      "nut": "bieu:38011000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_380110",
+      "daTri": false,
+      "tap": [
+        "Graphit nhân tạo"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Graphit nhân tạo\" tại bieu:38011000 không?",
+      "nguon": "bieu:38011000#1",
+      "trich": "- Graphit nhân tạo",
+      "vanTay": "969e10e38727cce8030d75f672eb3573af04d7820b9c08ac703a53c4b4d48257"
+    },
+    {
+      "id": "hs:bieu:380120:8101",
+      "nut": "bieu:380120",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3801",
+      "daTri": false,
+      "tap": [
+        "Graphit dạng keo hoặc dạng bán keo"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Graphit dạng keo hoặc dạng bán keo\" tại bieu:380120 không?",
+      "nguon": "bieu:380120#1",
+      "trich": "- Graphit dạng keo hoặc dạng bán keo",
+      "vanTay": "6cd78d02d251ee570bc3874751a2755b9ebdca021530507f8f0b9e3304f72be2"
+    },
+    {
+      "id": "hs:bieu:38012000:8101",
+      "nut": "bieu:38012000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_380120",
+      "daTri": false,
+      "tap": [
+        "Graphit dạng keo hoặc dạng bán keo"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Graphit dạng keo hoặc dạng bán keo\" tại bieu:38012000 không?",
+      "nguon": "bieu:38012000#1",
+      "trich": "- Graphit dạng keo hoặc dạng bán keo",
+      "vanTay": "6cd78d02d251ee570bc3874751a2755b9ebdca021530507f8f0b9e3304f72be2"
+    },
+    {
+      "id": "hs:bieu:380130:8101",
+      "nut": "bieu:380130",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3801",
+      "daTri": false,
+      "tap": [
+        "Bột nhão carbon làm điện cực và các dạng bột nhão tương tự dùng để lót lò nung"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Bột nhão carbon làm điện cực và các dạng bột nhão tương tự dùng để lót lò nung\" tại bieu:380130 không?",
+      "nguon": "bieu:380130#1",
+      "trich": "- Bột nhão carbon làm điện cực và các dạng bột nhão tương tự dùng để lót lò nung",
+      "vanTay": "ae26a0ee782eb1baba3f5dce70f55f3232376fc17369e619f837698860c63143"
+    },
+    {
+      "id": "hs:bieu:38013000:8101",
+      "nut": "bieu:38013000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_380130",
+      "daTri": false,
+      "tap": [
+        "Bột nhão carbon làm điện cực và các dạng bột nhão tương tự dùng để lót lò nung"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Bột nhão carbon làm điện cực và các dạng bột nhão tương tự dùng để lót lò nung\" tại bieu:38013000 không?",
+      "nguon": "bieu:38013000#1",
+      "trich": "- Bột nhão carbon làm điện cực và các dạng bột nhão tương tự dùng để lót lò nung",
+      "vanTay": "ae26a0ee782eb1baba3f5dce70f55f3232376fc17369e619f837698860c63143"
+    },
+    {
+      "id": "hs:bieu:380190:8101",
+      "nut": "bieu:380190",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3801",
+      "daTri": false,
+      "tap": [
+        "Graphit nhân tạo"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Graphit nhân tạo\" (bị loại trừ khỏi nhánh Loại khác bieu:380190) không?",
+      "nguon": "bieu:380110#1",
+      "trich": "- Graphit nhân tạo",
+      "vanTay": "969e10e38727cce8030d75f672eb3573af04d7820b9c08ac703a53c4b4d48257"
+    },
+    {
+      "id": "hs:bieu:380190:8102",
+      "nut": "bieu:380190",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3801",
+      "daTri": false,
+      "tap": [
+        "Graphit dạng keo hoặc dạng bán keo"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Graphit dạng keo hoặc dạng bán keo\" (bị loại trừ khỏi nhánh Loại khác bieu:380190) không?",
+      "nguon": "bieu:380120#1",
+      "trich": "- Graphit dạng keo hoặc dạng bán keo",
+      "vanTay": "6cd78d02d251ee570bc3874751a2755b9ebdca021530507f8f0b9e3304f72be2"
+    },
+    {
+      "id": "hs:bieu:380190:8103",
+      "nut": "bieu:380190",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3801",
+      "daTri": false,
+      "tap": [
+        "Bột nhão carbon làm điện cực và các dạng bột nhão tương tự dùng để lót lò nung"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Bột nhão carbon làm điện cực và các dạng bột nhão tương tự dùng để lót lò nung\" (bị loại trừ khỏi nhánh Loại khác bieu:380190) không?",
+      "nguon": "bieu:380130#1",
+      "trich": "- Bột nhão carbon làm điện cực và các dạng bột nhão tương tự dùng để lót lò nung",
+      "vanTay": "ae26a0ee782eb1baba3f5dce70f55f3232376fc17369e619f837698860c63143"
+    },
+    {
+      "id": "hs:bieu:38019000:8101",
+      "nut": "bieu:38019000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc phạm vi \"- Loại khác\" tại bieu:38019000 không?",
+      "nguon": "bieu:38019000#1",
+      "trich": "- Loại khác",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:380110",
+      "maSo": "380110",
+      "cap": 6,
+      "ten": "- Graphit nhân tạo",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3801 thỏa mãn trực tiếp mô tả của mã 380110: Graphit nhân tạo.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:380110:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:380110#1",
+          "trich": "- Graphit nhân tạo",
+          "vanTay": "969e10e38727cce8030d75f672eb3573af04d7820b9c08ac703a53c4b4d48257"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:380120",
+      "maSo": "380120",
+      "cap": 6,
+      "ten": "- Graphit dạng keo hoặc dạng bán keo",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3801 thỏa mãn trực tiếp mô tả của mã 380120: Graphit dạng keo hoặc dạng bán keo.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:380120:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:380120#1",
+          "trich": "- Graphit dạng keo hoặc dạng bán keo",
+          "vanTay": "6cd78d02d251ee570bc3874751a2755b9ebdca021530507f8f0b9e3304f72be2"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:380130",
+      "maSo": "380130",
+      "cap": 6,
+      "ten": "- Bột nhão carbon làm điện cực và các dạng bột nhão tương tự dùng để lót lò nung",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3801 thỏa mãn trực tiếp mô tả của mã 380130: Bột nhão carbon làm điện cực và các dạng bột nhão tương tự dùng để lót lò nung.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:380130:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:380130#1",
+          "trich": "- Bột nhão carbon làm điện cực và các dạng bột nhão tương tự dùng để lót lò nung",
+          "vanTay": "ae26a0ee782eb1baba3f5dce70f55f3232376fc17369e619f837698860c63143"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:380190",
+      "maSo": "380190",
+      "cap": 6,
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (380190) cho các sản phẩm thuộc bieu:3801 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:380190:8101",
+        "hs:bieu:380190:8102",
+        "hs:bieu:380190:8103"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:380110",
+          "maSo": "380110",
+          "lyDo": "Không thuộc loại: Graphit nhân tạo",
+          "canCu": [
+            {
+              "idCau": "bieu:380110#1",
+              "trich": "- Graphit nhân tạo",
+              "vanTay": "969e10e38727cce8030d75f672eb3573af04d7820b9c08ac703a53c4b4d48257"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:380120",
+          "maSo": "380120",
+          "lyDo": "Không thuộc loại: Graphit dạng keo hoặc dạng bán keo",
+          "canCu": [
+            {
+              "idCau": "bieu:380120#1",
+              "trich": "- Graphit dạng keo hoặc dạng bán keo",
+              "vanTay": "6cd78d02d251ee570bc3874751a2755b9ebdca021530507f8f0b9e3304f72be2"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:380130",
+          "maSo": "380130",
+          "lyDo": "Không thuộc loại: Bột nhão carbon làm điện cực và các dạng bột nhão tương tự dùng để lót lò nung",
+          "canCu": [
+            {
+              "idCau": "bieu:380130#1",
+              "trich": "- Bột nhão carbon làm điện cực và các dạng bột nhão tương tự dùng để lót lò nung",
+              "vanTay": "ae26a0ee782eb1baba3f5dce70f55f3232376fc17369e619f837698860c63143"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:380190#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:38011000",
+      "maSo": "38011000",
+      "cap": 8,
+      "ten": "- Graphit nhân tạo",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3801 thỏa mãn trực tiếp mô tả của mã 38011000: Graphit nhân tạo.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38011000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38011000#1",
+          "trich": "- Graphit nhân tạo",
+          "vanTay": "969e10e38727cce8030d75f672eb3573af04d7820b9c08ac703a53c4b4d48257"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38012000",
+      "maSo": "38012000",
+      "cap": 8,
+      "ten": "- Graphit dạng keo hoặc dạng bán keo",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3801 thỏa mãn trực tiếp mô tả của mã 38012000: Graphit dạng keo hoặc dạng bán keo.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38012000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38012000#1",
+          "trich": "- Graphit dạng keo hoặc dạng bán keo",
+          "vanTay": "6cd78d02d251ee570bc3874751a2755b9ebdca021530507f8f0b9e3304f72be2"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38013000",
+      "maSo": "38013000",
+      "cap": 8,
+      "ten": "- Bột nhão carbon làm điện cực và các dạng bột nhão tương tự dùng để lót lò nung",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3801 thỏa mãn trực tiếp mô tả của mã 38013000: Bột nhão carbon làm điện cực và các dạng bột nhão tương tự dùng để lót lò nung.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38013000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38013000#1",
+          "trich": "- Bột nhão carbon làm điện cực và các dạng bột nhão tương tự dùng để lót lò nung",
+          "vanTay": "ae26a0ee782eb1baba3f5dce70f55f3232376fc17369e619f837698860c63143"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38019000",
+      "maSo": "38019000",
+      "cap": 8,
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (38019000) cho các sản phẩm thuộc bieu:380190 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38019000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38019000#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

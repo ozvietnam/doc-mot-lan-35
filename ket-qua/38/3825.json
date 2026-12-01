@@ -1,0 +1,1530 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "3825",
+    "nut": "bieu:3825",
+    "chuong": "38",
+    "ten": "Các sản phẩm còn lại của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan, chưa được chi tiết hoặc ghi ở nơi khác; rác thải đô thị; bùn cặn của nước thải; các chất thải khác được nêu ở Chú giải 6 của Chương này",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "79eb172222a0ed23235f7d4e85c80eccc4cf10ce7a37bd57284991526dbd2b94",
+    "canCu": [
+      {
+        "idCau": "bieu:3825#1",
+        "trich": "Các sản phẩm còn lại của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan, chưa được chi tiết hoặc ghi ở nơi khác; rác thải đô thị; bùn cặn của nước thải; các chất thải khác được nêu ở Chú giải 6 của Chương này",
+        "vanTay": "b43b435edb0081dca2ddcc9b7b72ec03f0f2157d2f8db610d730dbd4241df739"
+      },
+      {
+        "idCau": "chuong:38:cg:4#1",
+        "trich": "4- Trong toàn bộ Danh mục, “rác thải đô thị” có nghĩa là rác thải được thu hồi từ các hộ gia đình, khách sạn, nhà hàng, bệnh viện, cửa hàng, văn phòng,... rác thải thu được do quét vỉa hè và đường phố, cũng như rác thải thu được do phá huỷ và xây dựng.",
+        "vanTay": "713c2e7f307c20cfc4747bd677de75424b7cf7ac60ab52c8c4e656aed6ac5f49"
+      },
+      {
+        "idCau": "chuong:38:cg:5#1",
+        "trich": "5. Theo mục đích của nhóm 38.25, “bùn cặn của nước thải” có nghĩa là bùn cặn thu được từ nhà máy xử lý nước thải đô thị và kể cả phế thải trước khi xử lý, các chất phát sinh do cọ rửa và bùn cặn chưa làm ổn định.",
+        "vanTay": "17215dc6c961e94d9e74fcb8244cd72ee71f1c6ba98c5a659ec13e8e83f023e1"
+      },
+      {
+        "idCau": "chuong:38:cg:6#1",
+        "trich": "6. Theo mục đích của nhóm 38.25, khái niệm “chất thải khác” áp dụng đối với:",
+        "vanTay": "1c80f878ef87f11373a9e1044f2e40c7371899af3c89df088912c67b2542fb80"
+      },
+      {
+        "idCau": "chuong:38:cgpn:4#1",
+        "trich": "4. Theo mục đích của các phân nhóm 3825.41 và 3825.49, “dung môi hữu cơ thải” là các chất thải có chứa chủ yếu dung môi hữu cơ, không còn phù hợp để sử dụng tiếp như các sản phẩm ban đầu, được hoặc không được sử dụng chomục đích thu hồi dung môi.",
+        "vanTay": "fa53b7507010ff3846b733a815f45f163a7192e832c5025ee13573cfaf823cdf"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Các sản phẩm còn lại của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan, chưa được chi tiết hoặc ghi ở nơi khác; rác thải đô thị; bùn cặn của nước thải; các chất thải khác được nêu trong Chú giải 6 của Chương 38.",
+        "canCu": [
+          {
+            "idCau": "bieu:3825#1",
+            "trich": "Các sản phẩm còn lại của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan, chưa được chi tiết hoặc ghi ở nơi khác; rác thải đô thị; bùn cặn của nước thải; các chất thải khác được nêu ở Chú giải 6 của Chương này",
+            "vanTay": "b43b435edb0081dca2ddcc9b7b72ec03f0f2157d2f8db610d730dbd4241df739"
+          },
+          {
+            "idCau": "chuong:38:cg:4#1",
+            "trich": "4- Trong toàn bộ Danh mục, “rác thải đô thị” có nghĩa là rác thải được thu hồi từ các hộ gia đình, khách sạn, nhà hàng, bệnh viện, cửa hàng, văn phòng,... rác thải thu được do quét vỉa hè và đường phố, cũng như rác thải thu được do phá huỷ và xây dựng.",
+            "vanTay": "713c2e7f307c20cfc4747bd677de75424b7cf7ac60ab52c8c4e656aed6ac5f49"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Chất thải chứa chủ yếu dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ các khoáng bitum (nhóm 27.10).",
+        "dich": "bieu:2710",
+        "canCu": [
+          {
+            "idCau": "chuong:38:cg:6:ket#1",
+            "trich": "Tuy nhiên, khái niệm “chất thải khác” không bao gồm chất thải chứa chủ yếu dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ các khoáng bitum (nhóm 27.10).",
+            "vanTay": "02588e18abffe81dc838afaf1c2b6ba3fe3ab6fa4e5f449cf48b23a2d6e20a73"
+          },
+          {
+            "idCau": "nhom:3825:ct:18#1",
+            "trich": "Chất thải chứa chủ yếu dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ khoáng bitum bị loại trừ (nhóm 27.10).",
+            "vanTay": "c62c26d0c637c52c71d39e88c883b76266029185b9a6841a44bd5f7b01605a36"
+          }
+        ]
+      },
+      {
+        "moTa": "Xỉ, tro và bã chứa kim loại, arsen hoặc hỗn hợp của chúng thuộc nhóm 26.20; tro và cặn từ quá trình đốt rác thải thuộc nhóm 26.21.",
+        "dich": "bieu:2620",
+        "canCu": [
+          {
+            "idCau": "chuong:38:cg:1:d#1",
+            "trich": "(d) Xỉ, tro và cặn (kể cả bùn cặn, trừ bùn cặn của nước thải), chứa kim loại, arsen hoặc hỗn hợp của chúng và thoả mãn các yêu cầu của Chú giải 3(a) hoặc 3(b) thuộc Chương 26 (nhóm 26.20);",
+            "vanTay": "9a75544f4ae30b1053fba72497b2d227fd4b21bd59ae7040683d7774e03ab4e8"
+          },
+          {
+            "idCau": "nhom:3825:ct:24#1",
+            "trich": "(a) Xỉ, tro và bã chứa kim loại, thạch tín (arsen) hoặc hỗn hợp của chúng, loại dùng trong công nghiệp để thu hồi thạch tín (arsen) hoặc kim loại hoặc để sản xuất hợp chất của chúng (nhóm 26.20).",
+            "vanTay": "daa04b452a53a1bfb7032b4ef1cd5ccea770c3b75e2449b17d23bb4a45bd9684"
+          },
+          {
+            "idCau": "nhom:3825:ct:25#1",
+            "trich": "(b) Tro và cặn từ quá trình đốt rác thải (nhóm 26.21).",
+            "vanTay": "1bfa0f733483dc2022f38615c109185852e5dc001454d5400743f699aff4a476"
+          }
+        ]
+      },
+      {
+        "moTa": "Bùn cặn đã làm ổn định thích hợp dùng làm phân bón (Chương 31); sản phẩm phụ terpenic từ khử terpen tinh dầu (33.01); dung dịch kiềm thải sản xuất bột giấy từ gỗ (38.04); vật liệu/vật phẩm riêng biệt đã phân loại từ rác thải (Chương 39, 40, 47, 72, 85.49...).",
+        "dich": "bieu:3804",
+        "canCu": [
+          {
+            "idCau": "chuong:38:cg:4:a#1",
+            "trich": "(a) Vật liệu hoặc vật phẩm riêng biệt đã được phân loại từ rác thải, như phế thải nhựa, cao su, gỗ, giấy, vật liệu dệt, thủy tinh hoặc kim loại, phế liệu và phế thải điện và điện tử (kể cả pin đã qua sử dụng), được đưa vào các nhóm phù hợp của chúng trong Danh mục;",
+            "vanTay": "0822f0c99721982035c3d88fb5f20e7314985038aaa1ad82c7c098a09edb9cf8"
+          },
+          {
+            "idCau": "chuong:38:cg:5#2",
+            "trich": "Bùn cặn đã làm ổn định khi thích hợp để sử dụng như phân bón bị loại trừ (Chương 31).",
+            "vanTay": "a56b2c7d5636f492d40a0c972e0593e57dd81b3f11fa5aeac62b3e95a8aa174f"
+          },
+          {
+            "idCau": "nhom:3825:ct:26#1",
+            "trich": "(c) Sản phẩm phụ terpenic từ quá trình khử terpen của các loại tinh dầu (nhóm 33.01).",
+            "vanTay": "7b7a066d3ef5fb7e3810f33cbd20c8c5d6960b89ee830a2be814bcc934cdf668"
+          },
+          {
+            "idCau": "nhom:3825:ct:27#1",
+            "trich": "(d) Dung dịch kiềm còn lại từ quá trình sản xuất bột giấy từ gỗ (nhóm 38.04).",
+            "vanTay": "952ffe52b9c81817d2e3c31403c75792c4af9becc941e13ab1db996d25c7ec6e"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "2710",
+        "tenNhom": "Dầu có nguồn gốc từ dầu mỏ và các loại dầu thu được từ các khoáng bi-tum, trừ dầu thô; các chế phẩm chưa được chi tiết hoặc ghi ở nơi khác, có chứa hàm lượng từ 70% trở lên là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ các khoáng bi-tum, những loại dầu này là thành phần cơ bản của các chế phẩm đó; dầu thải. (SEN)",
+        "phanRanh": "Nhóm 38.25 bao gồm: Các sản phẩm còn lại của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan, chưa được chi tiết hoặc ghi ở nơi khác; rác thải đô thị; bùn cặn của nước thải; các chất thải khác được nêu ở Chú giải 6 của Chương này; phân biệt với nhóm 27.10 (Dầu có nguồn gốc từ dầu mỏ và các loại dầu thu được từ các khoáng bi-tum, trừ dầu thô; các chế phẩm chưa được chi tiết hoặc ghi ở nơi khác, có chứa hàm lượng từ 70% trở lên là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ các khoáng bi-tum, những loại dầu này là thành phần cơ bản của các chế phẩm đó; dầu thải. (SEN)) theo bản chất hóa học, mức độ chế biến/pha trộn, tỷ lệ thành phần hoặc quy tắc ưu tiên tại Chú giải Phần VI và Chú giải Chương 38.",
+        "canCu": [
+          {
+            "idCau": "bieu:3825#1",
+            "trich": "Các sản phẩm còn lại của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan, chưa được chi tiết hoặc ghi ở nơi khác; rác thải đô thị; bùn cặn của nước thải; các chất thải khác được nêu ở Chú giải 6 của Chương này",
+            "vanTay": "b43b435edb0081dca2ddcc9b7b72ec03f0f2157d2f8db610d730dbd4241df739"
+          },
+          {
+            "idCau": "bieu:2710#1",
+            "trich": "Dầu có nguồn gốc từ dầu mỏ và các loại dầu thu được từ các khoáng bi-tum, trừ dầu thô; các chế phẩm chưa được chi tiết hoặc ghi ở nơi khác, có chứa hàm lượng từ 70% trở lên là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ các khoáng bi-tum, những loại dầu này là thành phần cơ bản của các chế phẩm đó; dầu thải. (SEN)",
+            "vanTay": "752cab2783c64f0e5a5cacd57007cecdc5ca12b6d80de614e088c8d3c95c7c55"
+          }
+        ]
+      },
+      {
+        "nhom": "2621",
+        "tenNhom": "Xỉ và tro khác, kể cả tro tảo biển (tảo bẹ); tro và cặn từ quá trình đốt rác thải đô thị",
+        "phanRanh": "Nhóm 38.25 bao gồm: Các sản phẩm còn lại của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan, chưa được chi tiết hoặc ghi ở nơi khác; rác thải đô thị; bùn cặn của nước thải; các chất thải khác được nêu ở Chú giải 6 của Chương này; phân biệt với nhóm 26.21 (Xỉ và tro khác, kể cả tro tảo biển (tảo bẹ); tro và cặn từ quá trình đốt rác thải đô thị) theo bản chất hóa học, mức độ chế biến/pha trộn, tỷ lệ thành phần hoặc quy tắc ưu tiên tại Chú giải Phần VI và Chú giải Chương 38.",
+        "canCu": [
+          {
+            "idCau": "bieu:3825#1",
+            "trich": "Các sản phẩm còn lại của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan, chưa được chi tiết hoặc ghi ở nơi khác; rác thải đô thị; bùn cặn của nước thải; các chất thải khác được nêu ở Chú giải 6 của Chương này",
+            "vanTay": "b43b435edb0081dca2ddcc9b7b72ec03f0f2157d2f8db610d730dbd4241df739"
+          },
+          {
+            "idCau": "bieu:2621#1",
+            "trich": "Xỉ và tro khác, kể cả tro tảo biển (tảo bẹ); tro và cặn từ quá trình đốt rác thải đô thị",
+            "vanTay": "fd0b9bf7eeeefbd4f06bc7c86f439b9c84da3ff12e1659f72783a4fcdc1a43db"
+          }
+        ]
+      },
+      {
+        "nhom": "3301",
+        "tenNhom": "Tinh dầu (đã hoặc chưa khử terpen), kể cả tinh dầu sáp và tinh dầu nguyên chất; chất tựa nhựa; nhựa dầu đã chiết; tinh dầu cô đặc trong chất béo, trong các loại dầu không bay hơi, trong các loại sáp hoặc các chất tương tự, thu được bằng phương pháp tách hương liệu hoặc ngâm tẩm; sản phẩm phụ terpen từ quá trình khử terpen các loại tinh dầu; nước cất tinh dầu và dung dịch nước của các loại tinh dầu",
+        "phanRanh": "Nhóm 38.25 bao gồm: Các sản phẩm còn lại của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan, chưa được chi tiết hoặc ghi ở nơi khác; rác thải đô thị; bùn cặn của nước thải; các chất thải khác được nêu ở Chú giải 6 của Chương này; phân biệt với nhóm 33.01 (Tinh dầu (đã hoặc chưa khử terpen), kể cả tinh dầu sáp và tinh dầu nguyên chất; chất tựa nhựa; nhựa dầu đã chiết; tinh dầu cô đặc trong chất béo, trong các loại dầu không bay hơi, trong các loại sáp hoặc các chất tương tự, thu được bằng phương pháp tách hương liệu hoặc ngâm tẩm; sản phẩm phụ terpen từ quá trình khử terpen các loại tinh dầu; nước cất tinh dầu và dung dịch nước của các loại tinh dầu) theo bản chất hóa học, mức độ chế biến/pha trộn, tỷ lệ thành phần hoặc quy tắc ưu tiên tại Chú giải Phần VI và Chú giải Chương 38.",
+        "canCu": [
+          {
+            "idCau": "bieu:3825#1",
+            "trich": "Các sản phẩm còn lại của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan, chưa được chi tiết hoặc ghi ở nơi khác; rác thải đô thị; bùn cặn của nước thải; các chất thải khác được nêu ở Chú giải 6 của Chương này",
+            "vanTay": "b43b435edb0081dca2ddcc9b7b72ec03f0f2157d2f8db610d730dbd4241df739"
+          },
+          {
+            "idCau": "bieu:3301#1",
+            "trich": "Tinh dầu (đã hoặc chưa khử terpen), kể cả tinh dầu sáp và tinh dầu nguyên chất; chất tựa nhựa; nhựa dầu đã chiết; tinh dầu cô đặc trong chất béo, trong các loại dầu không bay hơi, trong các loại sáp hoặc các chất tương tự, thu được bằng phương pháp tách hương liệu hoặc ngâm tẩm; sản phẩm phụ terpen từ quá trình khử terpen các loại tinh dầu; nước cất tinh dầu và dung dịch nước của các loại tinh dầu",
+            "vanTay": "76b4041d682522b2318a95ced91ef9c8ac7d64184cd18d253435a44cb0bf7101"
+          }
+        ]
+      },
+      {
+        "nhom": "3804",
+        "tenNhom": "Dung dịch kiềm thải ra trong quá trình sản xuất bột giấy từ gỗ, đã hoặc chưa cô đặc, khử đường hoặc xử lý hóa học, kể cả lignin sulphonates, nhưng trừ dầu tall thuộc nhóm 38.03",
+        "phanRanh": "Nhóm 38.25 bao gồm: Các sản phẩm còn lại của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan, chưa được chi tiết hoặc ghi ở nơi khác; rác thải đô thị; bùn cặn của nước thải; các chất thải khác được nêu ở Chú giải 6 của Chương này; phân biệt với nhóm 38.04 (Dung dịch kiềm thải ra trong quá trình sản xuất bột giấy từ gỗ, đã hoặc chưa cô đặc, khử đường hoặc xử lý hóa học, kể cả lignin sulphonates, nhưng trừ dầu tall thuộc nhóm 38.03) theo bản chất hóa học, mức độ chế biến/pha trộn, tỷ lệ thành phần hoặc quy tắc ưu tiên tại Chú giải Phần VI và Chú giải Chương 38.",
+        "canCu": [
+          {
+            "idCau": "bieu:3825#1",
+            "trich": "Các sản phẩm còn lại của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan, chưa được chi tiết hoặc ghi ở nơi khác; rác thải đô thị; bùn cặn của nước thải; các chất thải khác được nêu ở Chú giải 6 của Chương này",
+            "vanTay": "b43b435edb0081dca2ddcc9b7b72ec03f0f2157d2f8db610d730dbd4241df739"
+          },
+          {
+            "idCau": "bieu:3804#1",
+            "trich": "Dung dịch kiềm thải ra trong quá trình sản xuất bột giấy từ gỗ, đã hoặc chưa cô đặc, khử đường hoặc xử lý hóa học, kể cả lignin sulphonates, nhưng trừ dầu tall thuộc nhóm 38.03",
+            "vanTay": "77b4d8a95fd747f64641f85ec0fbdbb21aa141d7af108c37d24611de0da931d3"
+          }
+        ]
+      },
+      {
+        "nhom": "3814",
+        "tenNhom": "Hỗn hợp dung môi hữu cơ và các chất pha loãng, chưa được chi tiết hoặc ghi ở nơi khác; các chất tẩy sơn hoặc tẩy vecni đã pha chế",
+        "phanRanh": "Nhóm 38.25 bao gồm: Các sản phẩm còn lại của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan, chưa được chi tiết hoặc ghi ở nơi khác; rác thải đô thị; bùn cặn của nước thải; các chất thải khác được nêu ở Chú giải 6 của Chương này; phân biệt với nhóm 38.14 (Hỗn hợp dung môi hữu cơ và các chất pha loãng, chưa được chi tiết hoặc ghi ở nơi khác; các chất tẩy sơn hoặc tẩy vecni đã pha chế) theo bản chất hóa học, mức độ chế biến/pha trộn, tỷ lệ thành phần hoặc quy tắc ưu tiên tại Chú giải Phần VI và Chú giải Chương 38.",
+        "canCu": [
+          {
+            "idCau": "bieu:3825#1",
+            "trich": "Các sản phẩm còn lại của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan, chưa được chi tiết hoặc ghi ở nơi khác; rác thải đô thị; bùn cặn của nước thải; các chất thải khác được nêu ở Chú giải 6 của Chương này",
+            "vanTay": "b43b435edb0081dca2ddcc9b7b72ec03f0f2157d2f8db610d730dbd4241df739"
+          },
+          {
+            "idCau": "bieu:3814#1",
+            "trich": "Hỗn hợp dung môi hữu cơ và các chất pha loãng, chưa được chi tiết hoặc ghi ở nơi khác; các chất tẩy sơn hoặc tẩy vecni đã pha chế",
+            "vanTay": "cd8d21d81010bb15ad21e6e8c0e1c161478127b46da07759e770312702faf57b"
+          }
+        ]
+      },
+      {
+        "nhom": "2620",
+        "tenNhom": "Xỉ, tro và cặn (trừ loại thu được từ quá trình sản xuất sắt hoặc thép), có chứa kim loại, arsen hoặc các hợp chất của chúng",
+        "phanRanh": "Nhóm 38.25 bao gồm: Các sản phẩm còn lại của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan, chưa được chi tiết hoặc ghi ở nơi khác; rác thải đô thị; bùn cặn của nước thải; các chất thải khác được nêu ở Chú giải 6 của Chương này; phân biệt với nhóm 26.20 (Xỉ, tro và cặn (trừ loại thu được từ quá trình sản xuất sắt hoặc thép), có chứa kim loại, arsen hoặc các hợp chất của chúng) theo bản chất hóa học, mức độ chế biến/pha trộn, tỷ lệ thành phần hoặc quy tắc ưu tiên tại Chú giải Phần VI và Chú giải Chương 38.",
+        "canCu": [
+          {
+            "idCau": "bieu:3825#1",
+            "trich": "Các sản phẩm còn lại của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan, chưa được chi tiết hoặc ghi ở nơi khác; rác thải đô thị; bùn cặn của nước thải; các chất thải khác được nêu ở Chú giải 6 của Chương này",
+            "vanTay": "b43b435edb0081dca2ddcc9b7b72ec03f0f2157d2f8db610d730dbd4241df739"
+          },
+          {
+            "idCau": "bieu:2620#1",
+            "trich": "Xỉ, tro và cặn (trừ loại thu được từ quá trình sản xuất sắt hoặc thép), có chứa kim loại, arsen hoặc các hợp chất của chúng",
+            "vanTay": "699d2c0663824e0f61f734b1d86b233b04fe41b9893b1be033f6c39f3266b878"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [
+      {
+        "nhom": "2903",
+        "tenNhom": "Dẫn xuất halogen hóa của hydrocarbon",
+        "lyDo": "Nhóm 2903 (Dẫn xuất halogen hóa của hydrocarbon) có bản chất hàng hóa và phạm vi định danh khác biệt rõ rệt với nhóm 3825 (Các sản phẩm còn lại của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan, chưa được chi tiết hoặc ghi ở nơi khác; rác thải đô thị; bùn cặn của nước thải; các chất thải khác được nêu ở Chú giải 6 của Chương này), chỉ trùng từ khóa bề mặt trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:3825#1",
+            "trich": "Các sản phẩm còn lại của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan, chưa được chi tiết hoặc ghi ở nơi khác; rác thải đô thị; bùn cặn của nước thải; các chất thải khác được nêu ở Chú giải 6 của Chương này",
+            "vanTay": "b43b435edb0081dca2ddcc9b7b72ec03f0f2157d2f8db610d730dbd4241df739"
+          },
+          {
+            "idCau": "bieu:2903#1",
+            "trich": "Dẫn xuất halogen hóa của hydrocarbon",
+            "vanTay": "35499520d361fd1113067925722852cfe21dd4f2d4bc6f350f3133888d7bf738"
+          }
+        ]
+      },
+      {
+        "nhom": "3212",
+        "tenNhom": "Thuốc màu (pigments) (kể cả bột và vẩy kim loại) được phân tán trong môi trường không có nước, ở dạng lỏng hoặc dạng nhão, dùng để sản xuất sơn (kể cả men tráng); lá phôi dập; thuốc nhuộm và các chất màu khác đã làm thành dạng nhất định hoặc đã đóng gói để bán lẻ",
+        "lyDo": "Nhóm 3212 (Thuốc màu (pigments) (kể cả bột và vẩy kim loại) được phân tán trong môi trường không có nước, ở dạng lỏng hoặc dạng nhão, dùng để sản xuất sơn (kể cả men tráng); lá phôi dập; thuốc nhuộm và các chất màu khác đã làm thành dạng nhất định hoặc đã đóng gói để bán lẻ) có bản chất hàng hóa và phạm vi định danh khác biệt rõ rệt với nhóm 3825 (Các sản phẩm còn lại của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan, chưa được chi tiết hoặc ghi ở nơi khác; rác thải đô thị; bùn cặn của nước thải; các chất thải khác được nêu ở Chú giải 6 của Chương này), chỉ trùng từ khóa bề mặt trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:3825#1",
+            "trich": "Các sản phẩm còn lại của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan, chưa được chi tiết hoặc ghi ở nơi khác; rác thải đô thị; bùn cặn của nước thải; các chất thải khác được nêu ở Chú giải 6 của Chương này",
+            "vanTay": "b43b435edb0081dca2ddcc9b7b72ec03f0f2157d2f8db610d730dbd4241df739"
+          },
+          {
+            "idCau": "bieu:3212#1",
+            "trich": "Thuốc màu (pigments) (kể cả bột và vẩy kim loại) được phân tán trong môi trường không có nước, ở dạng lỏng hoặc dạng nhão, dùng để sản xuất sơn (kể cả men tráng); lá phôi dập; thuốc nhuộm và các chất màu khác đã làm thành dạng nhất định hoặc đã đóng gói để bán lẻ",
+            "vanTay": "3cdb573df2c557f08db3dafe048fbfccc8892c3574c86a654b680414a1f6dc5d"
+          }
+        ]
+      },
+      {
+        "nhom": "2713",
+        "tenNhom": "Cốc dầu mỏ, bi-tum dầu mỏ và các cặn khác từ dầu có nguồn gốc từ dầu mỏ hoặc từ các loại dầu thu được từ các khoáng bi-tum",
+        "lyDo": "Nhóm 2713 (Cốc dầu mỏ, bi-tum dầu mỏ và các cặn khác từ dầu có nguồn gốc từ dầu mỏ hoặc từ các loại dầu thu được từ các khoáng bi-tum) có bản chất hàng hóa và phạm vi định danh khác biệt rõ rệt với nhóm 3825 (Các sản phẩm còn lại của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan, chưa được chi tiết hoặc ghi ở nơi khác; rác thải đô thị; bùn cặn của nước thải; các chất thải khác được nêu ở Chú giải 6 của Chương này), chỉ trùng từ khóa bề mặt trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:3825#1",
+            "trich": "Các sản phẩm còn lại của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan, chưa được chi tiết hoặc ghi ở nơi khác; rác thải đô thị; bùn cặn của nước thải; các chất thải khác được nêu ở Chú giải 6 của Chương này",
+            "vanTay": "b43b435edb0081dca2ddcc9b7b72ec03f0f2157d2f8db610d730dbd4241df739"
+          },
+          {
+            "idCau": "bieu:2713#1",
+            "trich": "Cốc dầu mỏ, bi-tum dầu mỏ và các cặn khác từ dầu có nguồn gốc từ dầu mỏ hoặc từ các loại dầu thu được từ các khoáng bi-tum",
+            "vanTay": "7af0c316e46c460041bb449df664462bc07886edb9e8f0f078b98d635338d991"
+          }
+        ]
+      },
+      {
+        "nhom": "3826",
+        "tenNhom": "Diesel sinh học và hỗn hợp của chúng, không chứa hoặc chứa dưới 70% trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ các khoáng bi-tum",
+        "lyDo": "Nhóm 3826 (Diesel sinh học và hỗn hợp của chúng, không chứa hoặc chứa dưới 70% trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ các khoáng bi-tum) có bản chất hàng hóa và phạm vi định danh khác biệt rõ rệt với nhóm 3825 (Các sản phẩm còn lại của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan, chưa được chi tiết hoặc ghi ở nơi khác; rác thải đô thị; bùn cặn của nước thải; các chất thải khác được nêu ở Chú giải 6 của Chương này), chỉ trùng từ khóa bề mặt trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:3825#1",
+            "trich": "Các sản phẩm còn lại của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan, chưa được chi tiết hoặc ghi ở nơi khác; rác thải đô thị; bùn cặn của nước thải; các chất thải khác được nêu ở Chú giải 6 của Chương này",
+            "vanTay": "b43b435edb0081dca2ddcc9b7b72ec03f0f2157d2f8db610d730dbd4241df739"
+          },
+          {
+            "idCau": "bieu:3826#1",
+            "trich": "Diesel sinh học và hỗn hợp của chúng, không chứa hoặc chứa dưới 70% trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ các khoáng bi-tum",
+            "vanTay": "6edb93b521fe2c39bdb5137844519d932ad852614a436aa0f6c06b483306043e"
+          }
+        ]
+      },
+      {
+        "nhom": "3403",
+        "tenNhom": "Các chế phẩm bôi trơn (kể cả các chế phẩm dầu cắt, các chế phẩm dùng cho việc tháo bu lông hoặc đai ốc, các chế phẩm chống gỉ hoặc chống mài mòn và các chế phẩm dùng cho việc tách khuôn đúc, có thành phần cơ bản là dầu bôi trơn) và các chế phẩm dùng để xử lý bằng dầu hoặc mỡ cho các vật liệu dệt, da thuộc, da lông hoặc các vật liệu khác, nhưng trừ các chế phẩm có thành phần cơ bản chứa từ 70% trở lên tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum",
+        "lyDo": "Nhóm 3403 (Các chế phẩm bôi trơn (kể cả các chế phẩm dầu cắt, các chế phẩm dùng cho việc tháo bu lông hoặc đai ốc, các chế phẩm chống gỉ hoặc chống mài mòn và các chế phẩm dùng cho việc tách khuôn đúc, có thành phần cơ bản là dầu bôi trơn) và các chế phẩm dùng để xử lý bằng dầu hoặc mỡ cho các vật liệu dệt, da thuộc, da lông hoặc các vật liệu khác, nhưng trừ các chế phẩm có thành phần cơ bản chứa từ 70% trở lên tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum) có bản chất hàng hóa và phạm vi định danh khác biệt rõ rệt với nhóm 3825 (Các sản phẩm còn lại của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan, chưa được chi tiết hoặc ghi ở nơi khác; rác thải đô thị; bùn cặn của nước thải; các chất thải khác được nêu ở Chú giải 6 của Chương này), chỉ trùng từ khóa bề mặt trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:3825#1",
+            "trich": "Các sản phẩm còn lại của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan, chưa được chi tiết hoặc ghi ở nơi khác; rác thải đô thị; bùn cặn của nước thải; các chất thải khác được nêu ở Chú giải 6 của Chương này",
+            "vanTay": "b43b435edb0081dca2ddcc9b7b72ec03f0f2157d2f8db610d730dbd4241df739"
+          },
+          {
+            "idCau": "bieu:3403#1",
+            "trich": "Các chế phẩm bôi trơn (kể cả các chế phẩm dầu cắt, các chế phẩm dùng cho việc tháo bu lông hoặc đai ốc, các chế phẩm chống gỉ hoặc chống mài mòn và các chế phẩm dùng cho việc tách khuôn đúc, có thành phần cơ bản là dầu bôi trơn) và các chế phẩm dùng để xử lý bằng dầu hoặc mỡ cho các vật liệu dệt, da thuộc, da lông hoặc các vật liệu khác, nhưng trừ các chế phẩm có thành phần cơ bản chứa từ 70% trở lên tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum",
+            "vanTay": "8063479d747cf70f38eb7ff48f01542d83f11ad06564e70f5f36bf9ba2bb0b90"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:3825",
+        "truc": "Phân nhánh cấp dưới của bieu:3825 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:382510",
+          "bieu:382520",
+          "bieu:382530",
+          "bieu:38254",
+          "bieu:382550",
+          "bieu:38256",
+          "bieu:382590"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:382510#1",
+            "trich": "- Rác thải đô thị",
+            "vanTay": "a098321a8f6933d6a5fbb36460b1822d25634a9dd5844325e4aaf62022062af4"
+          },
+          {
+            "idCau": "bieu:382520#1",
+            "trich": "- Bùn cặn của nước thải",
+            "vanTay": "8655c530b1d7d164c5165d100ab7c55bd4731c9a97e1d45ba78f2f0c3de80827"
+          },
+          {
+            "idCau": "bieu:382530#1",
+            "trich": "- Rác thải bệnh viện:",
+            "vanTay": "b3e3db59aab081c2bd4156984aed56cef245523d4efc8c6bb7db4ebf130e34b5"
+          },
+          {
+            "idCau": "bieu:38254#1",
+            "trich": "- Dung môi hữu cơ thải:",
+            "vanTay": "78dee95f20e9d2e6c8ff73f96129082dd8f27141a77094d317f83b1d1cf423b9"
+          },
+          {
+            "idCau": "bieu:382550#1",
+            "trich": "- Chất thải từ dung dịch tẩy kim loại, chất lỏng thủy lực, chất lỏng dùng cho phanh và chất lỏng chống đông",
+            "vanTay": "b1996ad809b6114f8c00dde47bb32df6aad90d307db5f6bb37582af4bccd7d56"
+          },
+          {
+            "idCau": "bieu:38256#1",
+            "trich": "- Chất thải khác từ ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan:",
+            "vanTay": "c8cff94cb5785d428df05689d52acc41a57f5aa22f6dd9586015aa264d2260dd"
+          },
+          {
+            "idCau": "bieu:382590#1",
+            "trich": "- Loại khác",
+            "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:382510",
+        "truc": "Phân nhánh cấp dưới của bieu:382510 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38251000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38251000#1",
+            "trich": "- Rác thải đô thị",
+            "vanTay": "a098321a8f6933d6a5fbb36460b1822d25634a9dd5844325e4aaf62022062af4"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:382520",
+        "truc": "Phân nhánh cấp dưới của bieu:382520 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38252000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38252000#1",
+            "trich": "- Bùn cặn của nước thải",
+            "vanTay": "8655c530b1d7d164c5165d100ab7c55bd4731c9a97e1d45ba78f2f0c3de80827"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:382530",
+        "truc": "Phân nhánh cấp dưới của bieu:382530 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38253010",
+          "bieu:38253090"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38253010#1",
+            "trich": "- - Bơm tiêm, kim tiêm, ống dẫn lưu và các loại tương tự",
+            "vanTay": "6ea98d9ac0fc39b7c2b6248b0328baca85d6ed577c0e0d6a2a3f1941c3e3be6f"
+          },
+          {
+            "idCau": "bieu:38253090#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:38254",
+        "truc": "Phân nhánh cấp dưới của bieu:38254 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:382541",
+          "bieu:382549"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:382541#1",
+            "trich": "- - Đã halogen hóa",
+            "vanTay": "6251b4179933fbceda3a4e21f889562b0818f7c2ba51e0aeff86e55f574f316e"
+          },
+          {
+            "idCau": "bieu:382549#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:382541",
+        "truc": "Phân nhánh cấp dưới của bieu:382541 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38254100"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38254100#1",
+            "trich": "- - Đã halogen hóa",
+            "vanTay": "6251b4179933fbceda3a4e21f889562b0818f7c2ba51e0aeff86e55f574f316e"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:382549",
+        "truc": "Phân nhánh cấp dưới của bieu:382549 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38254900"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38254900#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:382550",
+        "truc": "Phân nhánh cấp dưới của bieu:382550 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38255000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38255000#1",
+            "trich": "- Chất thải từ dung dịch tẩy kim loại, chất lỏng thủy lực, chất lỏng dùng cho phanh và chất lỏng chống đông",
+            "vanTay": "b1996ad809b6114f8c00dde47bb32df6aad90d307db5f6bb37582af4bccd7d56"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:38256",
+        "truc": "Phân nhánh cấp dưới của bieu:38256 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:382561",
+          "bieu:382569"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:382561#1",
+            "trich": "- - Chủ yếu chứa các hợp chất hữu cơ",
+            "vanTay": "206eae9f04a4c48590b1a6882c7c46fe1efd7a39dcf63ae7e6d4c18465451704"
+          },
+          {
+            "idCau": "bieu:382569#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:382561",
+        "truc": "Phân nhánh cấp dưới của bieu:382561 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38256100"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38256100#1",
+            "trich": "- - Chủ yếu chứa các hợp chất hữu cơ",
+            "vanTay": "206eae9f04a4c48590b1a6882c7c46fe1efd7a39dcf63ae7e6d4c18465451704"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:382569",
+        "truc": "Phân nhánh cấp dưới của bieu:382569 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38256900"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38256900#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:382590",
+        "truc": "Phân nhánh cấp dưới của bieu:382590 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38259000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38259000#1",
+            "trich": "- Loại khác",
+            "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:3825:8101",
+      "nut": "bieu:3825",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38",
+      "daTri": false,
+      "tap": [
+        "Các sản phẩm còn lại của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan, chưa được chi tiết hoặc ghi ở nơi khác; rác thải đô thị; bùn cặn của nước thải; các chất thải khác được nêu ở Chú giải 6 của Chương này"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Các sản phẩm còn lại của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan, chưa được chi tiết hoặc ghi ở nơi khác; rác thải đô thị; bùn cặn của nước thải; các chất thải khác được nêu ở Chú giải 6 của Chương này\" tại bieu:3825 không?",
+      "nguon": "bieu:3825#1",
+      "trich": "Các sản phẩm còn lại của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan, chưa được chi tiết hoặc ghi ở nơi khác; rác thải đô thị; bùn cặn của nước thải; các chất thải khác được nêu ở Chú giải 6 của Chương này",
+      "vanTay": "b43b435edb0081dca2ddcc9b7b72ec03f0f2157d2f8db610d730dbd4241df739"
+    },
+    {
+      "id": "hs:bieu:382510:8101",
+      "nut": "bieu:382510",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3825",
+      "daTri": false,
+      "tap": [
+        "Rác thải đô thị"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Rác thải đô thị\" tại bieu:382510 không?",
+      "nguon": "bieu:382510#1",
+      "trich": "- Rác thải đô thị",
+      "vanTay": "a098321a8f6933d6a5fbb36460b1822d25634a9dd5844325e4aaf62022062af4"
+    },
+    {
+      "id": "hs:bieu:38251000:8101",
+      "nut": "bieu:38251000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382510",
+      "daTri": false,
+      "tap": [
+        "Rác thải đô thị"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Rác thải đô thị\" tại bieu:38251000 không?",
+      "nguon": "bieu:38251000#1",
+      "trich": "- Rác thải đô thị",
+      "vanTay": "a098321a8f6933d6a5fbb36460b1822d25634a9dd5844325e4aaf62022062af4"
+    },
+    {
+      "id": "hs:bieu:382520:8101",
+      "nut": "bieu:382520",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3825",
+      "daTri": false,
+      "tap": [
+        "Bùn cặn của nước thải"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Bùn cặn của nước thải\" tại bieu:382520 không?",
+      "nguon": "bieu:382520#1",
+      "trich": "- Bùn cặn của nước thải",
+      "vanTay": "8655c530b1d7d164c5165d100ab7c55bd4731c9a97e1d45ba78f2f0c3de80827"
+    },
+    {
+      "id": "hs:bieu:38252000:8101",
+      "nut": "bieu:38252000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382520",
+      "daTri": false,
+      "tap": [
+        "Bùn cặn của nước thải"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Bùn cặn của nước thải\" tại bieu:38252000 không?",
+      "nguon": "bieu:38252000#1",
+      "trich": "- Bùn cặn của nước thải",
+      "vanTay": "8655c530b1d7d164c5165d100ab7c55bd4731c9a97e1d45ba78f2f0c3de80827"
+    },
+    {
+      "id": "hs:bieu:382530:8101",
+      "nut": "bieu:382530",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3825",
+      "daTri": false,
+      "tap": [
+        "Rác thải bệnh viện"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Rác thải bệnh viện\" tại bieu:382530 không?",
+      "nguon": "bieu:382530#1",
+      "trich": "- Rác thải bệnh viện:",
+      "vanTay": "b3e3db59aab081c2bd4156984aed56cef245523d4efc8c6bb7db4ebf130e34b5"
+    },
+    {
+      "id": "hs:bieu:38253010:8101",
+      "nut": "bieu:38253010",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382530",
+      "daTri": false,
+      "tap": [
+        "Bơm tiêm, kim tiêm, ống dẫn lưu và các loại tương tự"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Bơm tiêm, kim tiêm, ống dẫn lưu và các loại tương tự\" tại bieu:38253010 không?",
+      "nguon": "bieu:38253010#1",
+      "trich": "- - Bơm tiêm, kim tiêm, ống dẫn lưu và các loại tương tự",
+      "vanTay": "6ea98d9ac0fc39b7c2b6248b0328baca85d6ed577c0e0d6a2a3f1941c3e3be6f"
+    },
+    {
+      "id": "hs:bieu:38253090:8101",
+      "nut": "bieu:38253090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382530",
+      "daTri": false,
+      "tap": [
+        "Bơm tiêm, kim tiêm, ống dẫn lưu và các loại tương tự"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Bơm tiêm, kim tiêm, ống dẫn lưu và các loại tương tự\" (bị loại trừ khỏi nhánh Loại khác bieu:38253090) không?",
+      "nguon": "bieu:38253010#1",
+      "trich": "- - Bơm tiêm, kim tiêm, ống dẫn lưu và các loại tương tự",
+      "vanTay": "6ea98d9ac0fc39b7c2b6248b0328baca85d6ed577c0e0d6a2a3f1941c3e3be6f"
+    },
+    {
+      "id": "hs:bieu:38254:8101",
+      "nut": "bieu:38254",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3825",
+      "daTri": false,
+      "tap": [
+        "Dung môi hữu cơ thải"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Dung môi hữu cơ thải\" tại bieu:38254 không?",
+      "nguon": "bieu:38254#1",
+      "trich": "- Dung môi hữu cơ thải:",
+      "vanTay": "78dee95f20e9d2e6c8ff73f96129082dd8f27141a77094d317f83b1d1cf423b9",
+      "moNguon": "chuong:38:cgpn:4#1",
+      "moNguonVanTay": "fa53b7507010ff3846b733a815f45f163a7192e832c5025ee13573cfaf823cdf"
+    },
+    {
+      "id": "hs:bieu:382541:8101",
+      "nut": "bieu:382541",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38254",
+      "daTri": false,
+      "tap": [
+        "Đã halogen hóa"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Đã halogen hóa\" tại bieu:382541 không?",
+      "nguon": "bieu:382541#1",
+      "trich": "- - Đã halogen hóa",
+      "vanTay": "6251b4179933fbceda3a4e21f889562b0818f7c2ba51e0aeff86e55f574f316e"
+    },
+    {
+      "id": "hs:bieu:38254100:8101",
+      "nut": "bieu:38254100",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382541",
+      "daTri": false,
+      "tap": [
+        "Đã halogen hóa"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Đã halogen hóa\" tại bieu:38254100 không?",
+      "nguon": "bieu:38254100#1",
+      "trich": "- - Đã halogen hóa",
+      "vanTay": "6251b4179933fbceda3a4e21f889562b0818f7c2ba51e0aeff86e55f574f316e"
+    },
+    {
+      "id": "hs:bieu:382549:8101",
+      "nut": "bieu:382549",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38254",
+      "daTri": false,
+      "tap": [
+        "Đã halogen hóa"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Đã halogen hóa\" (bị loại trừ khỏi nhánh Loại khác bieu:382549) không?",
+      "nguon": "bieu:382541#1",
+      "trich": "- - Đã halogen hóa",
+      "vanTay": "6251b4179933fbceda3a4e21f889562b0818f7c2ba51e0aeff86e55f574f316e"
+    },
+    {
+      "id": "hs:bieu:38254900:8101",
+      "nut": "bieu:38254900",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc phạm vi \"- - Loại khác\" tại bieu:38254900 không?",
+      "nguon": "bieu:38254900#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:382550:8101",
+      "nut": "bieu:382550",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3825",
+      "daTri": false,
+      "tap": [
+        "Chất thải từ dung dịch tẩy kim loại, chất lỏng thủy lực, chất lỏng dùng cho phanh và chất lỏng chống đông"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chất thải từ dung dịch tẩy kim loại, chất lỏng thủy lực, chất lỏng dùng cho phanh và chất lỏng chống đông\" tại bieu:382550 không?",
+      "nguon": "bieu:382550#1",
+      "trich": "- Chất thải từ dung dịch tẩy kim loại, chất lỏng thủy lực, chất lỏng dùng cho phanh và chất lỏng chống đông",
+      "vanTay": "b1996ad809b6114f8c00dde47bb32df6aad90d307db5f6bb37582af4bccd7d56"
+    },
+    {
+      "id": "hs:bieu:38255000:8101",
+      "nut": "bieu:38255000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382550",
+      "daTri": false,
+      "tap": [
+        "Chất thải từ dung dịch tẩy kim loại, chất lỏng thủy lực, chất lỏng dùng cho phanh và chất lỏng chống đông"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chất thải từ dung dịch tẩy kim loại, chất lỏng thủy lực, chất lỏng dùng cho phanh và chất lỏng chống đông\" tại bieu:38255000 không?",
+      "nguon": "bieu:38255000#1",
+      "trich": "- Chất thải từ dung dịch tẩy kim loại, chất lỏng thủy lực, chất lỏng dùng cho phanh và chất lỏng chống đông",
+      "vanTay": "b1996ad809b6114f8c00dde47bb32df6aad90d307db5f6bb37582af4bccd7d56"
+    },
+    {
+      "id": "hs:bieu:38256:8101",
+      "nut": "bieu:38256",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3825",
+      "daTri": false,
+      "tap": [
+        "Chất thải khác từ ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chất thải khác từ ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan\" tại bieu:38256 không?",
+      "nguon": "bieu:38256#1",
+      "trich": "- Chất thải khác từ ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan:",
+      "vanTay": "c8cff94cb5785d428df05689d52acc41a57f5aa22f6dd9586015aa264d2260dd"
+    },
+    {
+      "id": "hs:bieu:382561:8101",
+      "nut": "bieu:382561",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38256",
+      "daTri": false,
+      "tap": [
+        "Chủ yếu chứa các hợp chất hữu cơ"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chủ yếu chứa các hợp chất hữu cơ\" tại bieu:382561 không?",
+      "nguon": "bieu:382561#1",
+      "trich": "- - Chủ yếu chứa các hợp chất hữu cơ",
+      "vanTay": "206eae9f04a4c48590b1a6882c7c46fe1efd7a39dcf63ae7e6d4c18465451704"
+    },
+    {
+      "id": "hs:bieu:38256100:8101",
+      "nut": "bieu:38256100",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382561",
+      "daTri": false,
+      "tap": [
+        "Chủ yếu chứa các hợp chất hữu cơ"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chủ yếu chứa các hợp chất hữu cơ\" tại bieu:38256100 không?",
+      "nguon": "bieu:38256100#1",
+      "trich": "- - Chủ yếu chứa các hợp chất hữu cơ",
+      "vanTay": "206eae9f04a4c48590b1a6882c7c46fe1efd7a39dcf63ae7e6d4c18465451704"
+    },
+    {
+      "id": "hs:bieu:382569:8101",
+      "nut": "bieu:382569",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38256",
+      "daTri": false,
+      "tap": [
+        "Chủ yếu chứa các hợp chất hữu cơ"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Chủ yếu chứa các hợp chất hữu cơ\" (bị loại trừ khỏi nhánh Loại khác bieu:382569) không?",
+      "nguon": "bieu:382561#1",
+      "trich": "- - Chủ yếu chứa các hợp chất hữu cơ",
+      "vanTay": "206eae9f04a4c48590b1a6882c7c46fe1efd7a39dcf63ae7e6d4c18465451704"
+    },
+    {
+      "id": "hs:bieu:38256900:8101",
+      "nut": "bieu:38256900",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc phạm vi \"- - Loại khác\" tại bieu:38256900 không?",
+      "nguon": "bieu:38256900#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:382590:8101",
+      "nut": "bieu:382590",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3825",
+      "daTri": false,
+      "tap": [
+        "Rác thải đô thị"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Rác thải đô thị\" (bị loại trừ khỏi nhánh Loại khác bieu:382590) không?",
+      "nguon": "bieu:382510#1",
+      "trich": "- Rác thải đô thị",
+      "vanTay": "a098321a8f6933d6a5fbb36460b1822d25634a9dd5844325e4aaf62022062af4"
+    },
+    {
+      "id": "hs:bieu:382590:8102",
+      "nut": "bieu:382590",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3825",
+      "daTri": false,
+      "tap": [
+        "Bùn cặn của nước thải"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Bùn cặn của nước thải\" (bị loại trừ khỏi nhánh Loại khác bieu:382590) không?",
+      "nguon": "bieu:382520#1",
+      "trich": "- Bùn cặn của nước thải",
+      "vanTay": "8655c530b1d7d164c5165d100ab7c55bd4731c9a97e1d45ba78f2f0c3de80827"
+    },
+    {
+      "id": "hs:bieu:382590:8103",
+      "nut": "bieu:382590",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3825",
+      "daTri": false,
+      "tap": [
+        "Rác thải bệnh viện"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Rác thải bệnh viện\" (bị loại trừ khỏi nhánh Loại khác bieu:382590) không?",
+      "nguon": "bieu:382530#1",
+      "trich": "- Rác thải bệnh viện:",
+      "vanTay": "b3e3db59aab081c2bd4156984aed56cef245523d4efc8c6bb7db4ebf130e34b5"
+    },
+    {
+      "id": "hs:bieu:382590:8104",
+      "nut": "bieu:382590",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3825",
+      "daTri": false,
+      "tap": [
+        "Dung môi hữu cơ thải"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Dung môi hữu cơ thải\" (bị loại trừ khỏi nhánh Loại khác bieu:382590) không?",
+      "nguon": "bieu:38254#1",
+      "trich": "- Dung môi hữu cơ thải:",
+      "vanTay": "78dee95f20e9d2e6c8ff73f96129082dd8f27141a77094d317f83b1d1cf423b9"
+    },
+    {
+      "id": "hs:bieu:382590:8105",
+      "nut": "bieu:382590",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3825",
+      "daTri": false,
+      "tap": [
+        "Chất thải từ dung dịch tẩy kim loại, chất lỏng thủy lực, chất lỏng dùng cho phanh và chất lỏng chống đông"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Chất thải từ dung dịch tẩy kim loại, chất lỏng thủy lực, chất lỏng dùng cho phanh và chất lỏng chống đông\" (bị loại trừ khỏi nhánh Loại khác bieu:382590) không?",
+      "nguon": "bieu:382550#1",
+      "trich": "- Chất thải từ dung dịch tẩy kim loại, chất lỏng thủy lực, chất lỏng dùng cho phanh và chất lỏng chống đông",
+      "vanTay": "b1996ad809b6114f8c00dde47bb32df6aad90d307db5f6bb37582af4bccd7d56"
+    },
+    {
+      "id": "hs:bieu:382590:8106",
+      "nut": "bieu:382590",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3825",
+      "daTri": false,
+      "tap": [
+        "Chất thải khác từ ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Chất thải khác từ ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan\" (bị loại trừ khỏi nhánh Loại khác bieu:382590) không?",
+      "nguon": "bieu:38256#1",
+      "trich": "- Chất thải khác từ ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan:",
+      "vanTay": "c8cff94cb5785d428df05689d52acc41a57f5aa22f6dd9586015aa264d2260dd"
+    },
+    {
+      "id": "hs:bieu:38259000:8101",
+      "nut": "bieu:38259000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc phạm vi \"- Loại khác\" tại bieu:38259000 không?",
+      "nguon": "bieu:38259000#1",
+      "trich": "- Loại khác",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:382510",
+      "maSo": "382510",
+      "cap": 6,
+      "ten": "- Rác thải đô thị",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3825 thỏa mãn trực tiếp mô tả của mã 382510: Rác thải đô thị.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:382510:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:382510#1",
+          "trich": "- Rác thải đô thị",
+          "vanTay": "a098321a8f6933d6a5fbb36460b1822d25634a9dd5844325e4aaf62022062af4"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:382520",
+      "maSo": "382520",
+      "cap": 6,
+      "ten": "- Bùn cặn của nước thải",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3825 thỏa mãn trực tiếp mô tả của mã 382520: Bùn cặn của nước thải.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:382520:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:382520#1",
+          "trich": "- Bùn cặn của nước thải",
+          "vanTay": "8655c530b1d7d164c5165d100ab7c55bd4731c9a97e1d45ba78f2f0c3de80827"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:382530",
+      "maSo": "382530",
+      "cap": 6,
+      "ten": "- Rác thải bệnh viện:",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3825 thỏa mãn trực tiếp mô tả của mã 382530: Rác thải bệnh viện.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:382530:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:382530#1",
+          "trich": "- Rác thải bệnh viện:",
+          "vanTay": "b3e3db59aab081c2bd4156984aed56cef245523d4efc8c6bb7db4ebf130e34b5"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:382541",
+      "maSo": "382541",
+      "cap": 6,
+      "ten": "- - Đã halogen hóa",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3825 thỏa mãn trực tiếp mô tả của mã 382541: Đã halogen hóa.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38254:8101",
+        "hs:bieu:382541:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:382541#1",
+          "trich": "- - Đã halogen hóa",
+          "vanTay": "6251b4179933fbceda3a4e21f889562b0818f7c2ba51e0aeff86e55f574f316e"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:382549",
+      "maSo": "382549",
+      "cap": 6,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (382549) cho các sản phẩm thuộc bieu:38254 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38254:8101",
+        "hs:bieu:382549:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:382541",
+          "maSo": "382541",
+          "lyDo": "Không thuộc loại: Đã halogen hóa",
+          "canCu": [
+            {
+              "idCau": "bieu:382541#1",
+              "trich": "- - Đã halogen hóa",
+              "vanTay": "6251b4179933fbceda3a4e21f889562b0818f7c2ba51e0aeff86e55f574f316e"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:382549#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:382550",
+      "maSo": "382550",
+      "cap": 6,
+      "ten": "- Chất thải từ dung dịch tẩy kim loại, chất lỏng thủy lực, chất lỏng dùng cho phanh và chất lỏng chống đông",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3825 thỏa mãn trực tiếp mô tả của mã 382550: Chất thải từ dung dịch tẩy kim loại, chất lỏng thủy lực, chất lỏng dùng cho phanh và chất lỏng chống đông.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:382550:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:382550#1",
+          "trich": "- Chất thải từ dung dịch tẩy kim loại, chất lỏng thủy lực, chất lỏng dùng cho phanh và chất lỏng chống đông",
+          "vanTay": "b1996ad809b6114f8c00dde47bb32df6aad90d307db5f6bb37582af4bccd7d56"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:382561",
+      "maSo": "382561",
+      "cap": 6,
+      "ten": "- - Chủ yếu chứa các hợp chất hữu cơ",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3825 thỏa mãn trực tiếp mô tả của mã 382561: Chủ yếu chứa các hợp chất hữu cơ.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38256:8101",
+        "hs:bieu:382561:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:382561#1",
+          "trich": "- - Chủ yếu chứa các hợp chất hữu cơ",
+          "vanTay": "206eae9f04a4c48590b1a6882c7c46fe1efd7a39dcf63ae7e6d4c18465451704"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:382569",
+      "maSo": "382569",
+      "cap": 6,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (382569) cho các sản phẩm thuộc bieu:38256 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38256:8101",
+        "hs:bieu:382569:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:382561",
+          "maSo": "382561",
+          "lyDo": "Không thuộc loại: Chủ yếu chứa các hợp chất hữu cơ",
+          "canCu": [
+            {
+              "idCau": "bieu:382561#1",
+              "trich": "- - Chủ yếu chứa các hợp chất hữu cơ",
+              "vanTay": "206eae9f04a4c48590b1a6882c7c46fe1efd7a39dcf63ae7e6d4c18465451704"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:382569#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:382590",
+      "maSo": "382590",
+      "cap": 6,
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (382590) cho các sản phẩm thuộc bieu:3825 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:382590:8101",
+        "hs:bieu:382590:8102",
+        "hs:bieu:382590:8103",
+        "hs:bieu:382590:8104",
+        "hs:bieu:382590:8105",
+        "hs:bieu:382590:8106"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:382510",
+          "maSo": "382510",
+          "lyDo": "Không thuộc loại: Rác thải đô thị",
+          "canCu": [
+            {
+              "idCau": "bieu:382510#1",
+              "trich": "- Rác thải đô thị",
+              "vanTay": "a098321a8f6933d6a5fbb36460b1822d25634a9dd5844325e4aaf62022062af4"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:382520",
+          "maSo": "382520",
+          "lyDo": "Không thuộc loại: Bùn cặn của nước thải",
+          "canCu": [
+            {
+              "idCau": "bieu:382520#1",
+              "trich": "- Bùn cặn của nước thải",
+              "vanTay": "8655c530b1d7d164c5165d100ab7c55bd4731c9a97e1d45ba78f2f0c3de80827"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:382530",
+          "maSo": "382530",
+          "lyDo": "Không thuộc loại: Rác thải bệnh viện",
+          "canCu": [
+            {
+              "idCau": "bieu:382530#1",
+              "trich": "- Rác thải bệnh viện:",
+              "vanTay": "b3e3db59aab081c2bd4156984aed56cef245523d4efc8c6bb7db4ebf130e34b5"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:382550",
+          "maSo": "382550",
+          "lyDo": "Không thuộc loại: Chất thải từ dung dịch tẩy kim loại, chất lỏng thủy lực, chất lỏng dùng cho phanh và chất lỏng chống đông",
+          "canCu": [
+            {
+              "idCau": "bieu:382550#1",
+              "trich": "- Chất thải từ dung dịch tẩy kim loại, chất lỏng thủy lực, chất lỏng dùng cho phanh và chất lỏng chống đông",
+              "vanTay": "b1996ad809b6114f8c00dde47bb32df6aad90d307db5f6bb37582af4bccd7d56"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:382590#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:38251000",
+      "maSo": "38251000",
+      "cap": 8,
+      "ten": "- Rác thải đô thị",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3825 thỏa mãn trực tiếp mô tả của mã 38251000: Rác thải đô thị.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38251000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38251000#1",
+          "trich": "- Rác thải đô thị",
+          "vanTay": "a098321a8f6933d6a5fbb36460b1822d25634a9dd5844325e4aaf62022062af4"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38252000",
+      "maSo": "38252000",
+      "cap": 8,
+      "ten": "- Bùn cặn của nước thải",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3825 thỏa mãn trực tiếp mô tả của mã 38252000: Bùn cặn của nước thải.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38252000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38252000#1",
+          "trich": "- Bùn cặn của nước thải",
+          "vanTay": "8655c530b1d7d164c5165d100ab7c55bd4731c9a97e1d45ba78f2f0c3de80827"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38253010",
+      "maSo": "38253010",
+      "cap": 8,
+      "ten": "- - Bơm tiêm, kim tiêm, ống dẫn lưu và các loại tương tự",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3825 thỏa mãn trực tiếp mô tả của mã 38253010: Bơm tiêm, kim tiêm, ống dẫn lưu và các loại tương tự.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38253010:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38253010#1",
+          "trich": "- - Bơm tiêm, kim tiêm, ống dẫn lưu và các loại tương tự",
+          "vanTay": "6ea98d9ac0fc39b7c2b6248b0328baca85d6ed577c0e0d6a2a3f1941c3e3be6f"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38253090",
+      "maSo": "38253090",
+      "cap": 8,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (38253090) cho các sản phẩm thuộc bieu:382530 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38253090:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:38253010",
+          "maSo": "38253010",
+          "lyDo": "Không thuộc loại: Bơm tiêm, kim tiêm, ống dẫn lưu và các loại tương tự",
+          "canCu": [
+            {
+              "idCau": "bieu:38253010#1",
+              "trich": "- - Bơm tiêm, kim tiêm, ống dẫn lưu và các loại tương tự",
+              "vanTay": "6ea98d9ac0fc39b7c2b6248b0328baca85d6ed577c0e0d6a2a3f1941c3e3be6f"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:38253090#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38254100",
+      "maSo": "38254100",
+      "cap": 8,
+      "ten": "- - Đã halogen hóa",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3825 thỏa mãn trực tiếp mô tả của mã 38254100: Đã halogen hóa.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38254100:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38254100#1",
+          "trich": "- - Đã halogen hóa",
+          "vanTay": "6251b4179933fbceda3a4e21f889562b0818f7c2ba51e0aeff86e55f574f316e"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38254900",
+      "maSo": "38254900",
+      "cap": 8,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (38254900) cho các sản phẩm thuộc bieu:382549 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38254900:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38254900#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38255000",
+      "maSo": "38255000",
+      "cap": 8,
+      "ten": "- Chất thải từ dung dịch tẩy kim loại, chất lỏng thủy lực, chất lỏng dùng cho phanh và chất lỏng chống đông",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3825 thỏa mãn trực tiếp mô tả của mã 38255000: Chất thải từ dung dịch tẩy kim loại, chất lỏng thủy lực, chất lỏng dùng cho phanh và chất lỏng chống đông.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38255000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38255000#1",
+          "trich": "- Chất thải từ dung dịch tẩy kim loại, chất lỏng thủy lực, chất lỏng dùng cho phanh và chất lỏng chống đông",
+          "vanTay": "b1996ad809b6114f8c00dde47bb32df6aad90d307db5f6bb37582af4bccd7d56"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38256100",
+      "maSo": "38256100",
+      "cap": 8,
+      "ten": "- - Chủ yếu chứa các hợp chất hữu cơ",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3825 thỏa mãn trực tiếp mô tả của mã 38256100: Chủ yếu chứa các hợp chất hữu cơ.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38256100:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38256100#1",
+          "trich": "- - Chủ yếu chứa các hợp chất hữu cơ",
+          "vanTay": "206eae9f04a4c48590b1a6882c7c46fe1efd7a39dcf63ae7e6d4c18465451704"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38256900",
+      "maSo": "38256900",
+      "cap": 8,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (38256900) cho các sản phẩm thuộc bieu:382569 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38256900:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38256900#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38259000",
+      "maSo": "38259000",
+      "cap": 8,
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (38259000) cho các sản phẩm thuộc bieu:382590 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38259000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38259000#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

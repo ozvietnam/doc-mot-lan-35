@@ -1,0 +1,336 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "3821",
+    "nut": "bieu:3821",
+    "chuong": "38",
+    "ten": "Môi trường nuôi cấy đã điều chế để phát triển hoặc nuôi các vi sinh vật (kể cả các virút và các loại tương tự) hoặc tế bào của thực vật, người hoặc động vật",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "37b5334d60abe153bbcc05bff19f26cb3103d22450c4a269ee2e1b8c192e43d0",
+    "canCu": [
+      {
+        "idCau": "bieu:3821#1",
+        "trich": "Môi trường nuôi cấy đã điều chế để phát triển hoặc nuôi các vi sinh vật (kể cả các virút và các loại tương tự) hoặc tế bào của thực vật, người hoặc động vật",
+        "vanTay": "9df23fa3ad0add9dd37b7238375291a898afc8830bc4adebe2fc3fea7bf3b81b"
+      },
+      {
+        "idCau": "nhom:3821:ct:1#1",
+        "trich": "Nhóm này bao gồm các chế phẩm khác nhau nơi các vi khuẩn, nấm mốc, vi trùng, vi rút, các vi sinh vật khác và các tế bào của thực vật, người hoặc động vật dùng cho mục đích y học (ví dụ, sản xuất kháng sinh) hoặc các mục đích khoa học khác hoặc trong công nghiệp (ví dụ, trong sản xuất dấm, axit lactic, rượu butyl) có thể được nuôi dưỡng và nhân lên hoặc có thể được duy trì.",
+        "vanTay": "69eb2b70acf911033f976094dcd3417ffc527b05051584cfcd44496346a7b8c8"
+      },
+      {
+        "idCau": "nhom:3821:ct:2#1",
+        "trich": "Thông thường chúng được điều chế từ các chiết xuất từ thịt, máu tươi hoặc huyết thanh, trứng, khoai tây, alginate, thạch aga, pepton, gelatin,... và thông thường chứa các thành phần bổ sung chẳng hạn như glucose, glycerol, NaCl, natri citrat hoặc thuốc nhuộm.",
+        "vanTay": "10c32ae36073f8dd03e912d18e828a1e781cc86f624e4878b3b30b3a60f367bb"
+      },
+      {
+        "idCau": "nhom:3821:ct:3#1",
+        "trich": "Cũng còn có các môi trường khác, ví dụ, hỗn hợp NaCl, canxi clorua, magie sulphate, kali hydrogensulphate, kali aspartate và amoni lactate trong nuớc cất.",
+        "vanTay": "7a31fa3ea0bb4b880d2a8bb299f4e4d1a0cdddd48f903eab136145485b12850b"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Môi trường nuôi cấy đã điều chế để phát triển hoặc nuôi các vi sinh vật (kể cả các virút và các loại tương tự) hoặc tế bào của thực vật, người hoặc động vật.",
+        "canCu": [
+          {
+            "idCau": "bieu:3821#1",
+            "trich": "Môi trường nuôi cấy đã điều chế để phát triển hoặc nuôi các vi sinh vật (kể cả các virút và các loại tương tự) hoặc tế bào của thực vật, người hoặc động vật",
+            "vanTay": "9df23fa3ad0add9dd37b7238375291a898afc8830bc4adebe2fc3fea7bf3b81b"
+          },
+          {
+            "idCau": "nhom:3821:ct:1#1",
+            "trich": "Nhóm này bao gồm các chế phẩm khác nhau nơi các vi khuẩn, nấm mốc, vi trùng, vi rút, các vi sinh vật khác và các tế bào của thực vật, người hoặc động vật dùng cho mục đích y học (ví dụ, sản xuất kháng sinh) hoặc các mục đích khoa học khác hoặc trong công nghiệp (ví dụ, trong sản xuất dấm, axit lactic, rượu butyl) có thể được nuôi dưỡng và nhân lên hoặc có thể được duy trì.",
+            "vanTay": "69eb2b70acf911033f976094dcd3417ffc527b05051584cfcd44496346a7b8c8"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Các sản phẩm chưa được điều chế làm môi trường nuôi cấy như thạch aga (13.02), albumin máu/trứng (35.02), gelatin (35.03), pepton (35.04), alginate (39.13).",
+        "dich": "bieu:1302",
+        "canCu": [
+          {
+            "idCau": "nhom:3821:ct:6#1",
+            "trich": "Nhóm này không bao gồm các sản phẩm không được điều chế làm môi trường nuôi cấy...",
+            "vanTay": "e7b334f0ed2e5220905839ce1c0fb35c5849e247aad963071852a900d64dcc1d"
+          },
+          {
+            "idCau": "nhom:3821:ct:7#1",
+            "trich": "(a) Thạch aga (nhóm 13.02).",
+            "vanTay": "a01ae3510a0c0ca58f933ccc5100a51f4af60d89d4c208bcb4ceff0787be300d"
+          },
+          {
+            "idCau": "nhom:3821:ct:8#1",
+            "trich": "(b) Albumin máu hoặc albumin trứng (nhóm 35.02).",
+            "vanTay": "a2594f4cca19c0d781ee3faf430c1c3a786b7f790b9e302698ed47eb5bb748b1"
+          },
+          {
+            "idCau": "nhom:3821:ct:9#1",
+            "trich": "(c) Gelatin (nhóm 35.03).",
+            "vanTay": "d2b36d54251f1d89cf960b5b09273c2e840ecdd646e9dbc21499cac3832eb3ac"
+          },
+          {
+            "idCau": "nhom:3821:ct:10#1",
+            "trich": "(d) Pepton (nhóm 35.04).",
+            "vanTay": "0bafda6ffbce4e074663daf744ac343818d4829aca3597a9d78a98d9a5e26db0"
+          },
+          {
+            "idCau": "nhom:3821:ct:11#1",
+            "trich": "(e) Alginate (nhóm 39.13).",
+            "vanTay": "9bfb5a243bcddd6cd9f43c7c99f6a42d761412d5fa2d7324c165891bff075d5a"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [],
+    "khongCanhTranh": [
+      {
+        "nhom": "3914",
+        "tenNhom": "Chất trao đổi ion làm từ các polyme thuộc các nhóm từ 39.01 đến 39.13, dạng nguyên sinh",
+        "lyDo": "Nhóm 3914 (Chất trao đổi ion làm từ các polyme thuộc các nhóm từ 39.01 đến 39.13, dạng nguyên sinh) có bản chất hàng hóa và phạm vi định danh khác biệt rõ rệt với nhóm 3821 (Môi trường nuôi cấy đã điều chế để phát triển hoặc nuôi các vi sinh vật (kể cả các virút và các loại tương tự) hoặc tế bào của thực vật, người hoặc động vật), chỉ trùng từ khóa bề mặt trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:3821#1",
+            "trich": "Môi trường nuôi cấy đã điều chế để phát triển hoặc nuôi các vi sinh vật (kể cả các virút và các loại tương tự) hoặc tế bào của thực vật, người hoặc động vật",
+            "vanTay": "9df23fa3ad0add9dd37b7238375291a898afc8830bc4adebe2fc3fea7bf3b81b"
+          },
+          {
+            "idCau": "bieu:3914#1",
+            "trich": "Chất trao đổi ion làm từ các polyme thuộc các nhóm từ 39.01 đến 39.13, dạng nguyên sinh",
+            "vanTay": "37982532c2d6508f5823f378de7afc08bfe26d21a8c7de120c73803b1ca05ca5"
+          }
+        ]
+      },
+      {
+        "nhom": "9602",
+        "tenNhom": "Vật liệu khảm có nguồn gốc thực vật hoặc khoáng đã được gia công và các sản phẩm làm từ các loại vật liệu này; các vật liệu đúc hoặc chạm khắc bằng sáp, bằng stearin, bằng gôm tự nhiên hoặc nhựa tự nhiên hoặc bằng bột nhão làm mô hình, và sản phẩm được đúc hoặc chạm khắc khác, chưa được chi tiết hoặc ghi ở nơi khác; gelatin đã chế biến nhưng chưa đóng cứng (trừ gelatin thuộc nhóm 35.03) và các sản phẩm làm bằng gelatin chưa đóng cứng",
+        "lyDo": "Nhóm 9602 (Vật liệu khảm có nguồn gốc thực vật hoặc khoáng đã được gia công và các sản phẩm làm từ các loại vật liệu này; các vật liệu đúc hoặc chạm khắc bằng sáp, bằng stearin, bằng gôm tự nhiên hoặc nhựa tự nhiên hoặc bằng bột nhão làm mô hình, và sản phẩm được đúc hoặc chạm khắc khác, chưa được chi tiết hoặc ghi ở nơi khác; gelatin đã chế biến nhưng chưa đóng cứng (trừ gelatin thuộc nhóm 35.03) và các sản phẩm làm bằng gelatin chưa đóng cứng) có bản chất hàng hóa và phạm vi định danh khác biệt rõ rệt với nhóm 3821 (Môi trường nuôi cấy đã điều chế để phát triển hoặc nuôi các vi sinh vật (kể cả các virút và các loại tương tự) hoặc tế bào của thực vật, người hoặc động vật), chỉ trùng từ khóa bề mặt trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:3821#1",
+            "trich": "Môi trường nuôi cấy đã điều chế để phát triển hoặc nuôi các vi sinh vật (kể cả các virút và các loại tương tự) hoặc tế bào của thực vật, người hoặc động vật",
+            "vanTay": "9df23fa3ad0add9dd37b7238375291a898afc8830bc4adebe2fc3fea7bf3b81b"
+          },
+          {
+            "idCau": "bieu:9602#1",
+            "trich": "Vật liệu khảm có nguồn gốc thực vật hoặc khoáng đã được gia công và các sản phẩm làm từ các loại vật liệu này; các vật liệu đúc hoặc chạm khắc bằng sáp, bằng stearin, bằng gôm tự nhiên hoặc nhựa tự nhiên hoặc bằng bột nhão làm mô hình, và sản phẩm được đúc hoặc chạm khắc khác, chưa được chi tiết hoặc ghi ở nơi khác; gelatin đã chế biến nhưng chưa đóng cứng (trừ gelatin thuộc nhóm 35.03) và các sản phẩm làm bằng gelatin chưa đóng cứng",
+            "vanTay": "c5fb9f72ffb212cebbc72ee279a6e4612aacce49d7b535f7771e7d1b0cdc88df"
+          }
+        ]
+      },
+      {
+        "nhom": "3201",
+        "tenNhom": "Chất chiết xuất để thuộc da có nguồn gốc từ thực vật; ta nanh và các muối, ete, este và các dẫn xuất khác của chúng",
+        "lyDo": "Nhóm 3201 (Chất chiết xuất để thuộc da có nguồn gốc từ thực vật; ta nanh và các muối, ete, este và các dẫn xuất khác của chúng) có bản chất hàng hóa và phạm vi định danh khác biệt rõ rệt với nhóm 3821 (Môi trường nuôi cấy đã điều chế để phát triển hoặc nuôi các vi sinh vật (kể cả các virút và các loại tương tự) hoặc tế bào của thực vật, người hoặc động vật), chỉ trùng từ khóa bề mặt trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:3821#1",
+            "trich": "Môi trường nuôi cấy đã điều chế để phát triển hoặc nuôi các vi sinh vật (kể cả các virút và các loại tương tự) hoặc tế bào của thực vật, người hoặc động vật",
+            "vanTay": "9df23fa3ad0add9dd37b7238375291a898afc8830bc4adebe2fc3fea7bf3b81b"
+          },
+          {
+            "idCau": "bieu:3201#1",
+            "trich": "Chất chiết xuất để thuộc da có nguồn gốc từ thực vật; ta nanh và các muối, ete, este và các dẫn xuất khác của chúng",
+            "vanTay": "3e4304add9582102db50217b59ebc91a3d22fd469c5dec3ad97a87f718272144"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:3821",
+        "truc": "Phân nhánh cấp dưới của bieu:3821 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:382100"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:382100#1",
+            "trich": "Môi trường nuôi cấy đã điều chế để phát triển hoặc nuôi các vi sinh vật (kể cả các virút và các loại tương tự) hoặc tế bào của thực vật, người hoặc động vật",
+            "vanTay": "9df23fa3ad0add9dd37b7238375291a898afc8830bc4adebe2fc3fea7bf3b81b"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:382100",
+        "truc": "Phân nhánh cấp dưới của bieu:382100 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38210010",
+          "bieu:38210090"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38210010#1",
+            "trich": "- Môi trường nuôi cấy đã điều chế để phát triển các vi sinh vật",
+            "vanTay": "a05680cbb169a682bb04103c68c2e3aa6727d5f7ba669a9e5b563eaedb7da924"
+          },
+          {
+            "idCau": "bieu:38210090#1",
+            "trich": "- Loại khác",
+            "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:3821:8101",
+      "nut": "bieu:3821",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38",
+      "daTri": false,
+      "tap": [
+        "Môi trường nuôi cấy đã điều chế để phát triển hoặc nuôi các vi sinh vật (kể cả các virút và các loại tương tự) hoặc tế bào của thực vật, người hoặc động vật"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Môi trường nuôi cấy đã điều chế để phát triển hoặc nuôi các vi sinh vật (kể cả các virút và các loại tương tự) hoặc tế bào của thực vật, người hoặc động vật\" tại bieu:3821 không?",
+      "nguon": "bieu:3821#1",
+      "trich": "Môi trường nuôi cấy đã điều chế để phát triển hoặc nuôi các vi sinh vật (kể cả các virút và các loại tương tự) hoặc tế bào của thực vật, người hoặc động vật",
+      "vanTay": "9df23fa3ad0add9dd37b7238375291a898afc8830bc4adebe2fc3fea7bf3b81b"
+    },
+    {
+      "id": "hs:bieu:382100:8101",
+      "nut": "bieu:382100",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3821",
+      "daTri": false,
+      "tap": [
+        "Môi trường nuôi cấy đã điều chế để phát triển hoặc nuôi các vi sinh vật (kể cả các virút và các loại tương tự) hoặc tế bào của thực vật, người hoặc động vật"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Môi trường nuôi cấy đã điều chế để phát triển hoặc nuôi các vi sinh vật (kể cả các virút và các loại tương tự) hoặc tế bào của thực vật, người hoặc động vật\" tại bieu:382100 không?",
+      "nguon": "bieu:382100#1",
+      "trich": "Môi trường nuôi cấy đã điều chế để phát triển hoặc nuôi các vi sinh vật (kể cả các virút và các loại tương tự) hoặc tế bào của thực vật, người hoặc động vật",
+      "vanTay": "9df23fa3ad0add9dd37b7238375291a898afc8830bc4adebe2fc3fea7bf3b81b"
+    },
+    {
+      "id": "hs:bieu:38210010:8101",
+      "nut": "bieu:38210010",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382100",
+      "daTri": false,
+      "tap": [
+        "Môi trường nuôi cấy đã điều chế để phát triển các vi sinh vật"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Môi trường nuôi cấy đã điều chế để phát triển các vi sinh vật\" tại bieu:38210010 không?",
+      "nguon": "bieu:38210010#1",
+      "trich": "- Môi trường nuôi cấy đã điều chế để phát triển các vi sinh vật",
+      "vanTay": "a05680cbb169a682bb04103c68c2e3aa6727d5f7ba669a9e5b563eaedb7da924"
+    },
+    {
+      "id": "hs:bieu:38210090:8101",
+      "nut": "bieu:38210090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382100",
+      "daTri": false,
+      "tap": [
+        "Môi trường nuôi cấy đã điều chế để phát triển các vi sinh vật"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Môi trường nuôi cấy đã điều chế để phát triển các vi sinh vật\" (bị loại trừ khỏi nhánh Loại khác bieu:38210090) không?",
+      "nguon": "bieu:38210010#1",
+      "trich": "- Môi trường nuôi cấy đã điều chế để phát triển các vi sinh vật",
+      "vanTay": "a05680cbb169a682bb04103c68c2e3aa6727d5f7ba669a9e5b563eaedb7da924"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:382100",
+      "maSo": "382100",
+      "cap": 6,
+      "ten": "Môi trường nuôi cấy đã điều chế để phát triển hoặc nuôi các vi sinh vật (kể cả các virút và các loại tương tự) hoặc tế bào của thực vật, người hoặc động vật",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3821 thỏa mãn trực tiếp mô tả của mã 382100: Môi trường nuôi cấy đã điều chế để phát triển hoặc nuôi các vi sinh vật (kể cả các virút và các loại tương tự) hoặc tế bào của thực vật, người hoặc động vật.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:382100:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:382100#1",
+          "trich": "Môi trường nuôi cấy đã điều chế để phát triển hoặc nuôi các vi sinh vật (kể cả các virút và các loại tương tự) hoặc tế bào của thực vật, người hoặc động vật",
+          "vanTay": "9df23fa3ad0add9dd37b7238375291a898afc8830bc4adebe2fc3fea7bf3b81b"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:38210010",
+      "maSo": "38210010",
+      "cap": 8,
+      "ten": "- Môi trường nuôi cấy đã điều chế để phát triển các vi sinh vật",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3821 thỏa mãn trực tiếp mô tả của mã 38210010: Môi trường nuôi cấy đã điều chế để phát triển các vi sinh vật.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38210010:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38210010#1",
+          "trich": "- Môi trường nuôi cấy đã điều chế để phát triển các vi sinh vật",
+          "vanTay": "a05680cbb169a682bb04103c68c2e3aa6727d5f7ba669a9e5b563eaedb7da924"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38210090",
+      "maSo": "38210090",
+      "cap": 8,
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (38210090) cho các sản phẩm thuộc bieu:382100 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38210090:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:38210010",
+          "maSo": "38210010",
+          "lyDo": "Không thuộc loại: Môi trường nuôi cấy đã điều chế để phát triển các vi sinh vật",
+          "canCu": [
+            {
+              "idCau": "bieu:38210010#1",
+              "trich": "- Môi trường nuôi cấy đã điều chế để phát triển các vi sinh vật",
+              "vanTay": "a05680cbb169a682bb04103c68c2e3aa6727d5f7ba669a9e5b563eaedb7da924"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:38210090#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

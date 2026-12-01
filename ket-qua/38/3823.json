@@ -1,0 +1,1150 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "3823",
+    "nut": "bieu:3823",
+    "chuong": "38",
+    "ten": "Axit béo monocarboxylic công nghiệp; dầu axit từ quá trình tinh lọc; cồn béo công nghiệp",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "4757c94fb53a2448857e6058691be09f30f08c093379b090371d1888bc5864fa",
+    "canCu": [
+      {
+        "idCau": "bieu:3823#1",
+        "trich": "Axit béo monocarboxylic công nghiệp; dầu axit từ quá trình tinh lọc; cồn béo công nghiệp",
+        "vanTay": "03f3d1af98fe4120a4c6d91e3cca02f85f619eefe4004cb1c032ee534ec8e3e1"
+      },
+      {
+        "idCau": "nhom:3823:ct:1#1",
+        "trich": "(A) AXIT BÉO MONOCARBOXYLIC CÔNG NGHIỆP;",
+        "vanTay": "ee44fc81cb8d546650e22ff624164f5ef16b985125bc6c755666f6844edcd780"
+      },
+      {
+        "idCau": "nhom:3823:ct:1#2",
+        "trich": "DẦU AXIT TỪ QUÁ TRÌNH TINH LỌC",
+        "vanTay": "5891c0162c5e883665a3415fdf329c4433241e03fbadf7b8095d140416efce70"
+      },
+      {
+        "idCau": "nhom:3823:ct:10#1",
+        "trich": "(7) Các dầu axit từ quá trình lọc, có hàm lượng axit béo tự do tương đối cao, được điều chế bởi việc phân tách bằng axit khoáng cặn dầu thu được trong quá trình tinh luyện dầu thô.",
+        "vanTay": "b835a25f604bf565f64ed68b8e7403c8ab2d3842612a0ed1539e573e035cb950"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Axit béo monocarboxylic công nghiệp (hỗn hợp các axit béo, chưa đạt ngưỡng độ tinh khiết của Chương 29); dầu axit từ quá trình tinh lọc; cồn béo công nghiệp (hỗn hợp các cồn béo mạch hở, độ tinh khiết dưới 90%).",
+        "canCu": [
+          {
+            "idCau": "bieu:3823#1",
+            "trich": "Axit béo monocarboxylic công nghiệp; dầu axit từ quá trình tinh lọc; cồn béo công nghiệp",
+            "vanTay": "03f3d1af98fe4120a4c6d91e3cca02f85f619eefe4004cb1c032ee534ec8e3e1"
+          },
+          {
+            "idCau": "nhom:3823:ct:1#1",
+            "trich": "(A) AXIT BÉO MONOCARBOXYLIC CÔNG NGHIỆP;",
+            "vanTay": "ee44fc81cb8d546650e22ff624164f5ef16b985125bc6c755666f6844edcd780"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Axit oleic có độ tinh khiết từ 85% trở lên tính theo trọng lượng sản phẩm khô (nhóm 29.16) và các axit béo xác định về mặt hóa học khác có độ tinh khiết từ 90% trở lên (nhóm 29.15, 29.16 hoặc 29.18).",
+        "dich": "bieu:2915",
+        "canCu": [
+          {
+            "idCau": "nhom:3823:ct:12#1",
+            "trich": "(a) Axit oleic, có độ tinh khiết từ 85% trở lên (tính theo trọng lượng của sản phẩm khô) (nhóm 29.16)",
+            "vanTay": "198b35e6916834dc0deefdb55fef7f17b59abb7f58fa7de078cf9cc8ddcb01c1"
+          },
+          {
+            "idCau": "nhom:3823:ct:13#1",
+            "trich": "(b) Các axit béo khác có độ tinh khiết từ 90% trở lên (tính theo trọng lượng của sản phẩm khô) (thường thuộc nhóm 29.15, 29.16 hoặc 29.18)",
+            "vanTay": "4b5438291b1ab6c3a8ab07226425b67cbe5dff09a011914a915d769eaeecb319"
+          }
+        ]
+      },
+      {
+        "moTa": "Các cồn béo đã xác định về mặt hóa học có độ tinh khiết từ 90% trở lên tính theo trọng lượng sản phẩm khô (thường thuộc nhóm 29.05).",
+        "dich": "bieu:2905",
+        "canCu": [
+          {
+            "idCau": "nhom:3823:ct:25#1",
+            "trich": "Nhóm này không bao gồm các cồn béo đã xác định về mặt hóa học, có độ tinh khiết từ 90% trở lên (tính theo trọng lượng của các sản phẩm khô) (thường thuộc nhóm 29.05).",
+            "vanTay": "15c0b04bb733804b00ef3cb52eaeb181bb2939a6bf55e119bc7dd13d4fd27f68"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "2915",
+        "tenNhom": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+        "phanRanh": "Nhóm 38.23 bao gồm: Axit béo monocarboxylic công nghiệp; dầu axit từ quá trình tinh lọc; cồn béo công nghiệp; phân biệt với nhóm 29.15 (Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên) theo bản chất hóa học, mức độ chế biến/pha trộn, tỷ lệ thành phần hoặc quy tắc ưu tiên tại Chú giải Phần VI và Chú giải Chương 38.",
+        "canCu": [
+          {
+            "idCau": "bieu:3823#1",
+            "trich": "Axit béo monocarboxylic công nghiệp; dầu axit từ quá trình tinh lọc; cồn béo công nghiệp",
+            "vanTay": "03f3d1af98fe4120a4c6d91e3cca02f85f619eefe4004cb1c032ee534ec8e3e1"
+          },
+          {
+            "idCau": "bieu:2915#1",
+            "trich": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+            "vanTay": "6ead780e63c2d44eab514bf675549c1f6a538f7c26d0eaa643c04a4dc66da910"
+          }
+        ]
+      },
+      {
+        "nhom": "3812",
+        "tenNhom": "Hỗn hợp xúc tiến lưu hóa cao su đã điều chế; các hợp chất hóa dẻo cao su hoặc plastic, chưa được chi tiết hoặc ghi ở nơi khác; các chế phẩm chống oxy hóa và các hợp chất khác làm ổn định cao su hoặc plastic",
+        "phanRanh": "Nhóm 38.23 bao gồm: Axit béo monocarboxylic công nghiệp; dầu axit từ quá trình tinh lọc; cồn béo công nghiệp; phân biệt với nhóm 38.12 (Hỗn hợp xúc tiến lưu hóa cao su đã điều chế; các hợp chất hóa dẻo cao su hoặc plastic, chưa được chi tiết hoặc ghi ở nơi khác; các chế phẩm chống oxy hóa và các hợp chất khác làm ổn định cao su hoặc plastic) theo bản chất hóa học, mức độ chế biến/pha trộn, tỷ lệ thành phần hoặc quy tắc ưu tiên tại Chú giải Phần VI và Chú giải Chương 38.",
+        "canCu": [
+          {
+            "idCau": "bieu:3823#1",
+            "trich": "Axit béo monocarboxylic công nghiệp; dầu axit từ quá trình tinh lọc; cồn béo công nghiệp",
+            "vanTay": "03f3d1af98fe4120a4c6d91e3cca02f85f619eefe4004cb1c032ee534ec8e3e1"
+          },
+          {
+            "idCau": "bieu:3812#1",
+            "trich": "Hỗn hợp xúc tiến lưu hóa cao su đã điều chế; các hợp chất hóa dẻo cao su hoặc plastic, chưa được chi tiết hoặc ghi ở nơi khác; các chế phẩm chống oxy hóa và các hợp chất khác làm ổn định cao su hoặc plastic",
+            "vanTay": "c0914aa5a2c1d16c49f691673492f92dbb9f1777e6ebded4bd4d0732b64e9cad"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [
+      {
+        "nhom": "3904",
+        "tenNhom": "Các polyme từ vinyl clorua hoặc từ các olefin đã halogen hóa khác, dạng nguyên sinh",
+        "lyDo": "Nhóm 3904 (Các polyme từ vinyl clorua hoặc từ các olefin đã halogen hóa khác, dạng nguyên sinh) có bản chất hàng hóa và phạm vi định danh khác biệt rõ rệt với nhóm 3823 (Axit béo monocarboxylic công nghiệp; dầu axit từ quá trình tinh lọc; cồn béo công nghiệp), chỉ trùng từ khóa bề mặt trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:3823#1",
+            "trich": "Axit béo monocarboxylic công nghiệp; dầu axit từ quá trình tinh lọc; cồn béo công nghiệp",
+            "vanTay": "03f3d1af98fe4120a4c6d91e3cca02f85f619eefe4004cb1c032ee534ec8e3e1"
+          },
+          {
+            "idCau": "bieu:3904#1",
+            "trich": "Các polyme từ vinyl clorua hoặc từ các olefin đã halogen hóa khác, dạng nguyên sinh",
+            "vanTay": "3669f39fd8356becea4562b425e02b1da705773d6de3bb85b51fa40989b9590c"
+          }
+        ]
+      },
+      {
+        "nhom": "8477",
+        "tenNhom": "Máy dùng để gia công cao su hoặc plastic hoặc dùng trong việc sản xuất các sản phẩm từ những vật liệu trên, chưa được chi tiết hoặc ghi ở nơi khác trong Chương này",
+        "lyDo": "Nhóm 8477 (Máy dùng để gia công cao su hoặc plastic hoặc dùng trong việc sản xuất các sản phẩm từ những vật liệu trên, chưa được chi tiết hoặc ghi ở nơi khác trong Chương này) có bản chất hàng hóa và phạm vi định danh khác biệt rõ rệt với nhóm 3823 (Axit béo monocarboxylic công nghiệp; dầu axit từ quá trình tinh lọc; cồn béo công nghiệp), chỉ trùng từ khóa bề mặt trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:3823#1",
+            "trich": "Axit béo monocarboxylic công nghiệp; dầu axit từ quá trình tinh lọc; cồn béo công nghiệp",
+            "vanTay": "03f3d1af98fe4120a4c6d91e3cca02f85f619eefe4004cb1c032ee534ec8e3e1"
+          },
+          {
+            "idCau": "bieu:8477#1",
+            "trich": "Máy dùng để gia công cao su hoặc plastic hoặc dùng trong việc sản xuất các sản phẩm từ những vật liệu trên, chưa được chi tiết hoặc ghi ở nơi khác trong Chương này",
+            "vanTay": "07275354ef9ff1f85f01d47b65b503996201e0600bc30a60cda9a2b21d90d9b9"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:3823",
+        "truc": "Phân nhánh cấp dưới của bieu:3823 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38231",
+          "bieu:382370"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38231#1",
+            "trich": "- Axit béo monocarboxylic công nghiệp; dầu axit từ quá trình tinh lọc:",
+            "vanTay": "007cf5e5d761a30c71c900aeb7997d5a2172796ee4b224add4df84544ad9c00b"
+          },
+          {
+            "idCau": "bieu:382370#1",
+            "trich": "- Cồn béo công nghiệp:",
+            "vanTay": "77470015c2b5b2d312600ccb7edff2c836c19e49da76255c9f254a4e39622e47"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:38231",
+        "truc": "Phân nhánh cấp dưới của bieu:38231 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:382311",
+          "bieu:382312",
+          "bieu:382313",
+          "bieu:382319"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:382311#1",
+            "trich": "- - Axit stearic",
+            "vanTay": "b97c0fb7fa069ea074de5c4adebce4e8956f8c9f089eabb1499f9fd3998e3b60"
+          },
+          {
+            "idCau": "bieu:382312#1",
+            "trich": "- - Axit oleic",
+            "vanTay": "190d4259e64d17437146971081e1f40df881607ccd627e9d7e38f58194fcea46"
+          },
+          {
+            "idCau": "bieu:382313#1",
+            "trich": "- - Axit béo dầu tall",
+            "vanTay": "a3c870af7bf671878c7a6da0d417363eb26596a1d3e54d4ce8282e1edc5838fc"
+          },
+          {
+            "idCau": "bieu:382319#1",
+            "trich": "- - Loại khác:",
+            "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:382311",
+        "truc": "Phân nhánh cấp dưới của bieu:382311 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38231100"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38231100#1",
+            "trich": "- - Axit stearic",
+            "vanTay": "b97c0fb7fa069ea074de5c4adebce4e8956f8c9f089eabb1499f9fd3998e3b60"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:382312",
+        "truc": "Phân nhánh cấp dưới của bieu:382312 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38231200"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38231200#1",
+            "trich": "- - Axit oleic",
+            "vanTay": "190d4259e64d17437146971081e1f40df881607ccd627e9d7e38f58194fcea46"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:382313",
+        "truc": "Phân nhánh cấp dưới của bieu:382313 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38231300"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38231300#1",
+            "trich": "- - Axit béo dầu tall",
+            "vanTay": "a3c870af7bf671878c7a6da0d417363eb26596a1d3e54d4ce8282e1edc5838fc"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:382319",
+        "truc": "Phân nhánh cấp dưới của bieu:382319 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:3823191",
+          "bieu:38231920",
+          "bieu:38231930",
+          "bieu:38231990"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:3823191#1",
+            "trich": "- - - Dầu axit từ quá trình tinh lọc:",
+            "vanTay": "d2c39d8b5700bbbb346e9b5d62d8ce8623f67dfd95ac1d4788f8cccc86a6016e"
+          },
+          {
+            "idCau": "bieu:38231920#1",
+            "trich": "- - - Axit béo chưng cất từ cọ (SEN)",
+            "vanTay": "3c41e2b5fc486baf483ad6bff13901ef40267ab6cd09b0624d3084c02aef872e"
+          },
+          {
+            "idCau": "bieu:38231930#1",
+            "trich": "- - - Axit béo chưng cất từ nhân hạt cọ (SEN)",
+            "vanTay": "198091bb20f6655cb6edf482bc6c1439eae20d20a51eb97f50121833656cbb25"
+          },
+          {
+            "idCau": "bieu:38231990#1",
+            "trich": "- - - Loại khác",
+            "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:3823191",
+        "truc": "Phân nhánh cấp dưới của bieu:3823191 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38231911",
+          "bieu:38231919"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38231911#1",
+            "trich": "- - - - Dầu axit dừa (SEN)",
+            "vanTay": "3c2960fcb49a25676a23248f8079ac3cb0a3fef5c7a7f7d4b84f520f64f71f80"
+          },
+          {
+            "idCau": "bieu:38231919#1",
+            "trich": "- - - - Loại khác (SEN)",
+            "vanTay": "c74f19ed65aa4ff569c1040b1da5a77f4e9c165957c22e47c84d521bcb8024e6"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:382370",
+        "truc": "Phân nhánh cấp dưới của bieu:382370 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38237010",
+          "bieu:38237090"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38237010#1",
+            "trich": "- - Dạng sáp",
+            "vanTay": "aa24f2beeea0e28e0f0ed9cb290bc26c433ebdd0478c7a84ccfeedad315143f6"
+          },
+          {
+            "idCau": "bieu:38237090#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:3823:8101",
+      "nut": "bieu:3823",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38",
+      "daTri": false,
+      "tap": [
+        "Axit béo monocarboxylic công nghiệp; dầu axit từ quá trình tinh lọc; cồn béo công nghiệp"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Axit béo monocarboxylic công nghiệp; dầu axit từ quá trình tinh lọc; cồn béo công nghiệp\" tại bieu:3823 không?",
+      "nguon": "bieu:3823#1",
+      "trich": "Axit béo monocarboxylic công nghiệp; dầu axit từ quá trình tinh lọc; cồn béo công nghiệp",
+      "vanTay": "03f3d1af98fe4120a4c6d91e3cca02f85f619eefe4004cb1c032ee534ec8e3e1"
+    },
+    {
+      "id": "hs:bieu:38231:8101",
+      "nut": "bieu:38231",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3823",
+      "daTri": false,
+      "tap": [
+        "Axit béo monocarboxylic công nghiệp; dầu axit từ quá trình tinh lọc"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Axit béo monocarboxylic công nghiệp; dầu axit từ quá trình tinh lọc\" tại bieu:38231 không?",
+      "nguon": "bieu:38231#1",
+      "trich": "- Axit béo monocarboxylic công nghiệp; dầu axit từ quá trình tinh lọc:",
+      "vanTay": "007cf5e5d761a30c71c900aeb7997d5a2172796ee4b224add4df84544ad9c00b"
+    },
+    {
+      "id": "hs:bieu:382311:8101",
+      "nut": "bieu:382311",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38231",
+      "daTri": false,
+      "tap": [
+        "Axit stearic"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Axit stearic\" tại bieu:382311 không?",
+      "nguon": "bieu:382311#1",
+      "trich": "- - Axit stearic",
+      "vanTay": "b97c0fb7fa069ea074de5c4adebce4e8956f8c9f089eabb1499f9fd3998e3b60"
+    },
+    {
+      "id": "hs:bieu:38231100:8101",
+      "nut": "bieu:38231100",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382311",
+      "daTri": false,
+      "tap": [
+        "Axit stearic"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Axit stearic\" tại bieu:38231100 không?",
+      "nguon": "bieu:38231100#1",
+      "trich": "- - Axit stearic",
+      "vanTay": "b97c0fb7fa069ea074de5c4adebce4e8956f8c9f089eabb1499f9fd3998e3b60"
+    },
+    {
+      "id": "hs:bieu:382312:8101",
+      "nut": "bieu:382312",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38231",
+      "daTri": false,
+      "tap": [
+        "Axit oleic"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Axit oleic\" tại bieu:382312 không?",
+      "nguon": "bieu:382312#1",
+      "trich": "- - Axit oleic",
+      "vanTay": "190d4259e64d17437146971081e1f40df881607ccd627e9d7e38f58194fcea46"
+    },
+    {
+      "id": "hs:bieu:38231200:8101",
+      "nut": "bieu:38231200",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382312",
+      "daTri": false,
+      "tap": [
+        "Axit oleic"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Axit oleic\" tại bieu:38231200 không?",
+      "nguon": "bieu:38231200#1",
+      "trich": "- - Axit oleic",
+      "vanTay": "190d4259e64d17437146971081e1f40df881607ccd627e9d7e38f58194fcea46"
+    },
+    {
+      "id": "hs:bieu:382313:8101",
+      "nut": "bieu:382313",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38231",
+      "daTri": false,
+      "tap": [
+        "Axit béo dầu tall"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Axit béo dầu tall\" tại bieu:382313 không?",
+      "nguon": "bieu:382313#1",
+      "trich": "- - Axit béo dầu tall",
+      "vanTay": "a3c870af7bf671878c7a6da0d417363eb26596a1d3e54d4ce8282e1edc5838fc"
+    },
+    {
+      "id": "hs:bieu:38231300:8101",
+      "nut": "bieu:38231300",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382313",
+      "daTri": false,
+      "tap": [
+        "Axit béo dầu tall"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Axit béo dầu tall\" tại bieu:38231300 không?",
+      "nguon": "bieu:38231300#1",
+      "trich": "- - Axit béo dầu tall",
+      "vanTay": "a3c870af7bf671878c7a6da0d417363eb26596a1d3e54d4ce8282e1edc5838fc"
+    },
+    {
+      "id": "hs:bieu:382319:8101",
+      "nut": "bieu:382319",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38231",
+      "daTri": false,
+      "tap": [
+        "Axit stearic"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Axit stearic\" (bị loại trừ khỏi nhánh Loại khác bieu:382319) không?",
+      "nguon": "bieu:382311#1",
+      "trich": "- - Axit stearic",
+      "vanTay": "b97c0fb7fa069ea074de5c4adebce4e8956f8c9f089eabb1499f9fd3998e3b60"
+    },
+    {
+      "id": "hs:bieu:382319:8102",
+      "nut": "bieu:382319",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38231",
+      "daTri": false,
+      "tap": [
+        "Axit oleic"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Axit oleic\" (bị loại trừ khỏi nhánh Loại khác bieu:382319) không?",
+      "nguon": "bieu:382312#1",
+      "trich": "- - Axit oleic",
+      "vanTay": "190d4259e64d17437146971081e1f40df881607ccd627e9d7e38f58194fcea46"
+    },
+    {
+      "id": "hs:bieu:382319:8103",
+      "nut": "bieu:382319",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38231",
+      "daTri": false,
+      "tap": [
+        "Axit béo dầu tall"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Axit béo dầu tall\" (bị loại trừ khỏi nhánh Loại khác bieu:382319) không?",
+      "nguon": "bieu:382313#1",
+      "trich": "- - Axit béo dầu tall",
+      "vanTay": "a3c870af7bf671878c7a6da0d417363eb26596a1d3e54d4ce8282e1edc5838fc"
+    },
+    {
+      "id": "hs:bieu:3823191:8101",
+      "nut": "bieu:3823191",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382319",
+      "daTri": false,
+      "tap": [
+        "Dầu axit từ quá trình tinh lọc"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Dầu axit từ quá trình tinh lọc\" tại bieu:3823191 không?",
+      "nguon": "bieu:3823191#1",
+      "trich": "- - - Dầu axit từ quá trình tinh lọc:",
+      "vanTay": "d2c39d8b5700bbbb346e9b5d62d8ce8623f67dfd95ac1d4788f8cccc86a6016e"
+    },
+    {
+      "id": "hs:bieu:38231911:8101",
+      "nut": "bieu:38231911",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3823191",
+      "daTri": false,
+      "tap": [
+        "Dầu axit dừa (SEN)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Dầu axit dừa (SEN)\" tại bieu:38231911 không?",
+      "nguon": "bieu:38231911#1",
+      "trich": "- - - - Dầu axit dừa (SEN)",
+      "vanTay": "3c2960fcb49a25676a23248f8079ac3cb0a3fef5c7a7f7d4b84f520f64f71f80"
+    },
+    {
+      "id": "hs:bieu:38231919:8101",
+      "nut": "bieu:38231919",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3823191",
+      "daTri": false,
+      "tap": [
+        "Dầu axit dừa (SEN)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Dầu axit dừa (SEN)\" (bị loại trừ khỏi nhánh Loại khác bieu:38231919) không?",
+      "nguon": "bieu:38231911#1",
+      "trich": "- - - - Dầu axit dừa (SEN)",
+      "vanTay": "3c2960fcb49a25676a23248f8079ac3cb0a3fef5c7a7f7d4b84f520f64f71f80"
+    },
+    {
+      "id": "hs:bieu:38231920:8101",
+      "nut": "bieu:38231920",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382319",
+      "daTri": false,
+      "tap": [
+        "Axit béo chưng cất từ cọ (SEN)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Axit béo chưng cất từ cọ (SEN)\" tại bieu:38231920 không?",
+      "nguon": "bieu:38231920#1",
+      "trich": "- - - Axit béo chưng cất từ cọ (SEN)",
+      "vanTay": "3c41e2b5fc486baf483ad6bff13901ef40267ab6cd09b0624d3084c02aef872e"
+    },
+    {
+      "id": "hs:bieu:38231930:8101",
+      "nut": "bieu:38231930",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382319",
+      "daTri": false,
+      "tap": [
+        "Axit béo chưng cất từ nhân hạt cọ (SEN)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Axit béo chưng cất từ nhân hạt cọ (SEN)\" tại bieu:38231930 không?",
+      "nguon": "bieu:38231930#1",
+      "trich": "- - - Axit béo chưng cất từ nhân hạt cọ (SEN)",
+      "vanTay": "198091bb20f6655cb6edf482bc6c1439eae20d20a51eb97f50121833656cbb25"
+    },
+    {
+      "id": "hs:bieu:38231990:8101",
+      "nut": "bieu:38231990",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382319",
+      "daTri": false,
+      "tap": [
+        "Dầu axit từ quá trình tinh lọc"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Dầu axit từ quá trình tinh lọc\" (bị loại trừ khỏi nhánh Loại khác bieu:38231990) không?",
+      "nguon": "bieu:3823191#1",
+      "trich": "- - - Dầu axit từ quá trình tinh lọc:",
+      "vanTay": "d2c39d8b5700bbbb346e9b5d62d8ce8623f67dfd95ac1d4788f8cccc86a6016e"
+    },
+    {
+      "id": "hs:bieu:38231990:8102",
+      "nut": "bieu:38231990",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382319",
+      "daTri": false,
+      "tap": [
+        "Axit béo chưng cất từ cọ (SEN)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Axit béo chưng cất từ cọ (SEN)\" (bị loại trừ khỏi nhánh Loại khác bieu:38231990) không?",
+      "nguon": "bieu:38231920#1",
+      "trich": "- - - Axit béo chưng cất từ cọ (SEN)",
+      "vanTay": "3c41e2b5fc486baf483ad6bff13901ef40267ab6cd09b0624d3084c02aef872e"
+    },
+    {
+      "id": "hs:bieu:38231990:8103",
+      "nut": "bieu:38231990",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382319",
+      "daTri": false,
+      "tap": [
+        "Axit béo chưng cất từ nhân hạt cọ (SEN)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Axit béo chưng cất từ nhân hạt cọ (SEN)\" (bị loại trừ khỏi nhánh Loại khác bieu:38231990) không?",
+      "nguon": "bieu:38231930#1",
+      "trich": "- - - Axit béo chưng cất từ nhân hạt cọ (SEN)",
+      "vanTay": "198091bb20f6655cb6edf482bc6c1439eae20d20a51eb97f50121833656cbb25"
+    },
+    {
+      "id": "hs:bieu:382370:8101",
+      "nut": "bieu:382370",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3823",
+      "daTri": false,
+      "tap": [
+        "Cồn béo công nghiệp"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Cồn béo công nghiệp\" tại bieu:382370 không?",
+      "nguon": "bieu:382370#1",
+      "trich": "- Cồn béo công nghiệp:",
+      "vanTay": "77470015c2b5b2d312600ccb7edff2c836c19e49da76255c9f254a4e39622e47"
+    },
+    {
+      "id": "hs:bieu:38237010:8101",
+      "nut": "bieu:38237010",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382370",
+      "daTri": false,
+      "tap": [
+        "Dạng sáp"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Dạng sáp\" tại bieu:38237010 không?",
+      "nguon": "bieu:38237010#1",
+      "trich": "- - Dạng sáp",
+      "vanTay": "aa24f2beeea0e28e0f0ed9cb290bc26c433ebdd0478c7a84ccfeedad315143f6"
+    },
+    {
+      "id": "hs:bieu:38237090:8101",
+      "nut": "bieu:38237090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382370",
+      "daTri": false,
+      "tap": [
+        "Dạng sáp"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Dạng sáp\" (bị loại trừ khỏi nhánh Loại khác bieu:38237090) không?",
+      "nguon": "bieu:38237010#1",
+      "trich": "- - Dạng sáp",
+      "vanTay": "aa24f2beeea0e28e0f0ed9cb290bc26c433ebdd0478c7a84ccfeedad315143f6"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:382311",
+      "maSo": "382311",
+      "cap": 6,
+      "ten": "- - Axit stearic",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3823 thỏa mãn trực tiếp mô tả của mã 382311: Axit stearic.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38231:8101",
+        "hs:bieu:382311:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:382311#1",
+          "trich": "- - Axit stearic",
+          "vanTay": "b97c0fb7fa069ea074de5c4adebce4e8956f8c9f089eabb1499f9fd3998e3b60"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:382312",
+      "maSo": "382312",
+      "cap": 6,
+      "ten": "- - Axit oleic",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3823 thỏa mãn trực tiếp mô tả của mã 382312: Axit oleic.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38231:8101",
+        "hs:bieu:382312:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:382312#1",
+          "trich": "- - Axit oleic",
+          "vanTay": "190d4259e64d17437146971081e1f40df881607ccd627e9d7e38f58194fcea46"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:382313",
+      "maSo": "382313",
+      "cap": 6,
+      "ten": "- - Axit béo dầu tall",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3823 thỏa mãn trực tiếp mô tả của mã 382313: Axit béo dầu tall.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38231:8101",
+        "hs:bieu:382313:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:382313#1",
+          "trich": "- - Axit béo dầu tall",
+          "vanTay": "a3c870af7bf671878c7a6da0d417363eb26596a1d3e54d4ce8282e1edc5838fc"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:382319",
+      "maSo": "382319",
+      "cap": 6,
+      "ten": "- - Loại khác:",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (382319) cho các sản phẩm thuộc bieu:38231 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38231:8101",
+        "hs:bieu:382319:8101",
+        "hs:bieu:382319:8102",
+        "hs:bieu:382319:8103"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:382311",
+          "maSo": "382311",
+          "lyDo": "Không thuộc loại: Axit stearic",
+          "canCu": [
+            {
+              "idCau": "bieu:382311#1",
+              "trich": "- - Axit stearic",
+              "vanTay": "b97c0fb7fa069ea074de5c4adebce4e8956f8c9f089eabb1499f9fd3998e3b60"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:382312",
+          "maSo": "382312",
+          "lyDo": "Không thuộc loại: Axit oleic",
+          "canCu": [
+            {
+              "idCau": "bieu:382312#1",
+              "trich": "- - Axit oleic",
+              "vanTay": "190d4259e64d17437146971081e1f40df881607ccd627e9d7e38f58194fcea46"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:382313",
+          "maSo": "382313",
+          "lyDo": "Không thuộc loại: Axit béo dầu tall",
+          "canCu": [
+            {
+              "idCau": "bieu:382313#1",
+              "trich": "- - Axit béo dầu tall",
+              "vanTay": "a3c870af7bf671878c7a6da0d417363eb26596a1d3e54d4ce8282e1edc5838fc"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:382319#1",
+          "trich": "- - Loại khác:",
+          "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:382370",
+      "maSo": "382370",
+      "cap": 6,
+      "ten": "- Cồn béo công nghiệp:",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3823 thỏa mãn trực tiếp mô tả của mã 382370: Cồn béo công nghiệp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:382370:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:382370#1",
+          "trich": "- Cồn béo công nghiệp:",
+          "vanTay": "77470015c2b5b2d312600ccb7edff2c836c19e49da76255c9f254a4e39622e47"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:38231100",
+      "maSo": "38231100",
+      "cap": 8,
+      "ten": "- - Axit stearic",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3823 thỏa mãn trực tiếp mô tả của mã 38231100: Axit stearic.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38231100:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38231100#1",
+          "trich": "- - Axit stearic",
+          "vanTay": "b97c0fb7fa069ea074de5c4adebce4e8956f8c9f089eabb1499f9fd3998e3b60"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38231200",
+      "maSo": "38231200",
+      "cap": 8,
+      "ten": "- - Axit oleic",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3823 thỏa mãn trực tiếp mô tả của mã 38231200: Axit oleic.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38231200:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38231200#1",
+          "trich": "- - Axit oleic",
+          "vanTay": "190d4259e64d17437146971081e1f40df881607ccd627e9d7e38f58194fcea46"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38231300",
+      "maSo": "38231300",
+      "cap": 8,
+      "ten": "- - Axit béo dầu tall",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3823 thỏa mãn trực tiếp mô tả của mã 38231300: Axit béo dầu tall.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38231300:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38231300#1",
+          "trich": "- - Axit béo dầu tall",
+          "vanTay": "a3c870af7bf671878c7a6da0d417363eb26596a1d3e54d4ce8282e1edc5838fc"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38231911",
+      "maSo": "38231911",
+      "cap": 8,
+      "ten": "- - - - Dầu axit dừa (SEN)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3823 thỏa mãn trực tiếp mô tả của mã 38231911: Dầu axit dừa (SEN).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:3823191:8101",
+        "hs:bieu:38231911:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38231911#1",
+          "trich": "- - - - Dầu axit dừa (SEN)",
+          "vanTay": "3c2960fcb49a25676a23248f8079ac3cb0a3fef5c7a7f7d4b84f520f64f71f80"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38231919",
+      "maSo": "38231919",
+      "cap": 8,
+      "ten": "- - - - Loại khác (SEN)",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (38231919) cho các sản phẩm thuộc bieu:3823191 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:3823191:8101",
+        "hs:bieu:38231919:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:38231911",
+          "maSo": "38231911",
+          "lyDo": "Không thuộc loại: Dầu axit dừa (SEN)",
+          "canCu": [
+            {
+              "idCau": "bieu:38231911#1",
+              "trich": "- - - - Dầu axit dừa (SEN)",
+              "vanTay": "3c2960fcb49a25676a23248f8079ac3cb0a3fef5c7a7f7d4b84f520f64f71f80"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:38231919#1",
+          "trich": "- - - - Loại khác (SEN)",
+          "vanTay": "c74f19ed65aa4ff569c1040b1da5a77f4e9c165957c22e47c84d521bcb8024e6"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38231920",
+      "maSo": "38231920",
+      "cap": 8,
+      "ten": "- - - Axit béo chưng cất từ cọ (SEN)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3823 thỏa mãn trực tiếp mô tả của mã 38231920: Axit béo chưng cất từ cọ (SEN).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38231920:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38231920#1",
+          "trich": "- - - Axit béo chưng cất từ cọ (SEN)",
+          "vanTay": "3c41e2b5fc486baf483ad6bff13901ef40267ab6cd09b0624d3084c02aef872e"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38231930",
+      "maSo": "38231930",
+      "cap": 8,
+      "ten": "- - - Axit béo chưng cất từ nhân hạt cọ (SEN)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3823 thỏa mãn trực tiếp mô tả của mã 38231930: Axit béo chưng cất từ nhân hạt cọ (SEN).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38231930:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38231930#1",
+          "trich": "- - - Axit béo chưng cất từ nhân hạt cọ (SEN)",
+          "vanTay": "198091bb20f6655cb6edf482bc6c1439eae20d20a51eb97f50121833656cbb25"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38231990",
+      "maSo": "38231990",
+      "cap": 8,
+      "ten": "- - - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (38231990) cho các sản phẩm thuộc bieu:382319 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38231990:8101",
+        "hs:bieu:38231990:8102",
+        "hs:bieu:38231990:8103"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:38231920",
+          "maSo": "38231920",
+          "lyDo": "Không thuộc loại: Axit béo chưng cất từ cọ (SEN)",
+          "canCu": [
+            {
+              "idCau": "bieu:38231920#1",
+              "trich": "- - - Axit béo chưng cất từ cọ (SEN)",
+              "vanTay": "3c41e2b5fc486baf483ad6bff13901ef40267ab6cd09b0624d3084c02aef872e"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:38231930",
+          "maSo": "38231930",
+          "lyDo": "Không thuộc loại: Axit béo chưng cất từ nhân hạt cọ (SEN)",
+          "canCu": [
+            {
+              "idCau": "bieu:38231930#1",
+              "trich": "- - - Axit béo chưng cất từ nhân hạt cọ (SEN)",
+              "vanTay": "198091bb20f6655cb6edf482bc6c1439eae20d20a51eb97f50121833656cbb25"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:38231990#1",
+          "trich": "- - - Loại khác",
+          "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38237010",
+      "maSo": "38237010",
+      "cap": 8,
+      "ten": "- - Dạng sáp",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3823 thỏa mãn trực tiếp mô tả của mã 38237010: Dạng sáp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38237010:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38237010#1",
+          "trich": "- - Dạng sáp",
+          "vanTay": "aa24f2beeea0e28e0f0ed9cb290bc26c433ebdd0478c7a84ccfeedad315143f6"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38237090",
+      "maSo": "38237090",
+      "cap": 8,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (38237090) cho các sản phẩm thuộc bieu:382370 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38237090:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:38237010",
+          "maSo": "38237010",
+          "lyDo": "Không thuộc loại: Dạng sáp",
+          "canCu": [
+            {
+              "idCau": "bieu:38237010#1",
+              "trich": "- - Dạng sáp",
+              "vanTay": "aa24f2beeea0e28e0f0ed9cb290bc26c433ebdd0478c7a84ccfeedad315143f6"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:38237090#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

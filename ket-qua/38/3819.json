@@ -1,0 +1,314 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "3819",
+    "nut": "bieu:3819",
+    "chuong": "38",
+    "ten": "Chất lỏng dùng trong bộ hãm thủy lực và các chất lỏng đã được điều chế khác dùng cho sự truyền động thủy lực, không chứa hoặc chứa dưới 70% tính theo trọng lượng dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "0c90d7f96e0b59b561a284e5f5b49bc8f88ddf3b8b6470b14ac8496565e4cc2f",
+    "canCu": [
+      {
+        "idCau": "bieu:3819#1",
+        "trich": "Chất lỏng dùng trong bộ hãm thủy lực và các chất lỏng đã được điều chế khác dùng cho sự truyền động thủy lực, không chứa hoặc chứa dưới 70% tính theo trọng lượng dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum",
+        "vanTay": "d973f3c7915439d835e77deba5887d1bf85fae7784b33f0529873500db263d18"
+      },
+      {
+        "idCau": "nhom:3819:ct:1#1",
+        "trich": "Nhóm này bao gồm các chất lỏng dùng trong bộ hãm thủy lực và các chất lỏng đã điều chế khác dùng cho sự truyền động thủy lực, ví dụ, chúng bao gồm hỗn hợp dầu thầu dầu, 2 - ethoxyethanol hoặc ethylene diricinoleate và rượu butyl, hoặc chúng bao gồm 4-hydroxy - 4 methylpentan - 2 - one (diacetone alcohol), diethyl phthalate và propane - 1,2 - diol cũng như các hỗn hợp của glycol.",
+        "vanTay": "ba9d9e9fcb229de491aadb1f062b332bd5b3027bb3b8975a39542c9091a9d632"
+      },
+      {
+        "idCau": "nhom:3819:ct:2#1",
+        "trich": "Nhóm này cũng bao gồm chất lỏng thủy lực đã điều chế dựa trên các polyglycol, silicon, hoặc các polyme khác thuộc Chương 39.",
+        "vanTay": "8a7f54d8cf95bac941f0f50fd3c2704de8211cafa2344d96937245a76b111db9"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Chất lỏng dùng trong bộ hãm thủy lực và các chất lỏng đã được điều chế khác dùng cho sự truyền động thủy lực, không chứa hoặc chứa dưới 70% tính theo trọng lượng dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum.",
+        "canCu": [
+          {
+            "idCau": "bieu:3819#1",
+            "trich": "Chất lỏng dùng trong bộ hãm thủy lực và các chất lỏng đã được điều chế khác dùng cho sự truyền động thủy lực, không chứa hoặc chứa dưới 70% tính theo trọng lượng dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum",
+            "vanTay": "d973f3c7915439d835e77deba5887d1bf85fae7784b33f0529873500db263d18"
+          },
+          {
+            "idCau": "nhom:3819:ct:1#1",
+            "trich": "Nhóm này bao gồm các chất lỏng dùng trong bộ hãm thủy lực và các chất lỏng đã điều chế khác dùng cho sự truyền động thủy lực, ví dụ, chúng bao gồm hỗn hợp dầu thầu dầu, 2 - ethoxyethanol hoặc ethylene diricinoleate và rượu butyl, hoặc chúng bao gồm 4-hydroxy - 4 methylpentan - 2 - one (diacetone alcohol), diethyl phthalate và propane - 1,2 - diol cũng như các hỗn hợp của glycol.",
+            "vanTay": "ba9d9e9fcb229de491aadb1f062b332bd5b3027bb3b8975a39542c9091a9d632"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Các chất lỏng dùng cho phanh hoặc truyền động thủy lực chứa từ 70% trở lên tính theo trọng lượng dầu có nguồn gốc từ dầu mỏ hoặc khoáng bitum (nhóm 27.10).",
+        "dich": "bieu:2710",
+        "canCu": [
+          {
+            "idCau": "bieu:3819#1",
+            "trich": "Chất lỏng dùng trong bộ hãm thủy lực và các chất lỏng đã được điều chế khác dùng cho sự truyền động thủy lực, không chứa hoặc chứa dưới 70% tính theo trọng lượng dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum",
+            "vanTay": "d973f3c7915439d835e77deba5887d1bf85fae7784b33f0529873500db263d18"
+          },
+          {
+            "idCau": "nhom:3819:ct:3#1",
+            "trich": "Tuy nhiên, các chất lỏng tương tự chứa 70% trở lên tính theo trọng lượng dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ các khoáng bitum, bị loại trừ (nhóm 27.10).",
+            "vanTay": "c14d4bffc11a335faede5f6834423b4477bbeb175407cd21145ef114ffb561bf"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "2710",
+        "tenNhom": "Dầu có nguồn gốc từ dầu mỏ và các loại dầu thu được từ các khoáng bi-tum, trừ dầu thô; các chế phẩm chưa được chi tiết hoặc ghi ở nơi khác, có chứa hàm lượng từ 70% trở lên là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ các khoáng bi-tum, những loại dầu này là thành phần cơ bản của các chế phẩm đó; dầu thải. (SEN)",
+        "phanRanh": "Nhóm 38.19 bao gồm: Chất lỏng dùng trong bộ hãm thủy lực và các chất lỏng đã được điều chế khác dùng cho sự truyền động thủy lực, không chứa hoặc chứa dưới 70% tính theo trọng lượng dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum; phân biệt với nhóm 27.10 (Dầu có nguồn gốc từ dầu mỏ và các loại dầu thu được từ các khoáng bi-tum, trừ dầu thô; các chế phẩm chưa được chi tiết hoặc ghi ở nơi khác, có chứa hàm lượng từ 70% trở lên là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ các khoáng bi-tum, những loại dầu này là thành phần cơ bản của các chế phẩm đó; dầu thải. (SEN)) theo bản chất hóa học, mức độ chế biến/pha trộn, tỷ lệ thành phần hoặc quy tắc ưu tiên tại Chú giải Phần VI và Chú giải Chương 38.",
+        "canCu": [
+          {
+            "idCau": "bieu:3819#1",
+            "trich": "Chất lỏng dùng trong bộ hãm thủy lực và các chất lỏng đã được điều chế khác dùng cho sự truyền động thủy lực, không chứa hoặc chứa dưới 70% tính theo trọng lượng dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum",
+            "vanTay": "d973f3c7915439d835e77deba5887d1bf85fae7784b33f0529873500db263d18"
+          },
+          {
+            "idCau": "bieu:2710#1",
+            "trich": "Dầu có nguồn gốc từ dầu mỏ và các loại dầu thu được từ các khoáng bi-tum, trừ dầu thô; các chế phẩm chưa được chi tiết hoặc ghi ở nơi khác, có chứa hàm lượng từ 70% trở lên là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ các khoáng bi-tum, những loại dầu này là thành phần cơ bản của các chế phẩm đó; dầu thải. (SEN)",
+            "vanTay": "752cab2783c64f0e5a5cacd57007cecdc5ca12b6d80de614e088c8d3c95c7c55"
+          }
+        ]
+      },
+      {
+        "nhom": "3403",
+        "tenNhom": "Các chế phẩm bôi trơn (kể cả các chế phẩm dầu cắt, các chế phẩm dùng cho việc tháo bu lông hoặc đai ốc, các chế phẩm chống gỉ hoặc chống mài mòn và các chế phẩm dùng cho việc tách khuôn đúc, có thành phần cơ bản là dầu bôi trơn) và các chế phẩm dùng để xử lý bằng dầu hoặc mỡ cho các vật liệu dệt, da thuộc, da lông hoặc các vật liệu khác, nhưng trừ các chế phẩm có thành phần cơ bản chứa từ 70% trở lên tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum",
+        "phanRanh": "Nhóm 38.19 bao gồm: Chất lỏng dùng trong bộ hãm thủy lực và các chất lỏng đã được điều chế khác dùng cho sự truyền động thủy lực, không chứa hoặc chứa dưới 70% tính theo trọng lượng dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum; phân biệt với nhóm 34.03 (Các chế phẩm bôi trơn (kể cả các chế phẩm dầu cắt, các chế phẩm dùng cho việc tháo bu lông hoặc đai ốc, các chế phẩm chống gỉ hoặc chống mài mòn và các chế phẩm dùng cho việc tách khuôn đúc, có thành phần cơ bản là dầu bôi trơn) và các chế phẩm dùng để xử lý bằng dầu hoặc mỡ cho các vật liệu dệt, da thuộc, da lông hoặc các vật liệu khác, nhưng trừ các chế phẩm có thành phần cơ bản chứa từ 70% trở lên tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum) theo bản chất hóa học, mức độ chế biến/pha trộn, tỷ lệ thành phần hoặc quy tắc ưu tiên tại Chú giải Phần VI và Chú giải Chương 38.",
+        "canCu": [
+          {
+            "idCau": "bieu:3819#1",
+            "trich": "Chất lỏng dùng trong bộ hãm thủy lực và các chất lỏng đã được điều chế khác dùng cho sự truyền động thủy lực, không chứa hoặc chứa dưới 70% tính theo trọng lượng dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum",
+            "vanTay": "d973f3c7915439d835e77deba5887d1bf85fae7784b33f0529873500db263d18"
+          },
+          {
+            "idCau": "bieu:3403#1",
+            "trich": "Các chế phẩm bôi trơn (kể cả các chế phẩm dầu cắt, các chế phẩm dùng cho việc tháo bu lông hoặc đai ốc, các chế phẩm chống gỉ hoặc chống mài mòn và các chế phẩm dùng cho việc tách khuôn đúc, có thành phần cơ bản là dầu bôi trơn) và các chế phẩm dùng để xử lý bằng dầu hoặc mỡ cho các vật liệu dệt, da thuộc, da lông hoặc các vật liệu khác, nhưng trừ các chế phẩm có thành phần cơ bản chứa từ 70% trở lên tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum",
+            "vanTay": "8063479d747cf70f38eb7ff48f01542d83f11ad06564e70f5f36bf9ba2bb0b90"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [
+      {
+        "nhom": "3826",
+        "tenNhom": "Diesel sinh học và hỗn hợp của chúng, không chứa hoặc chứa dưới 70% trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ các khoáng bi-tum",
+        "lyDo": "Nhóm 3826 (Diesel sinh học và hỗn hợp của chúng, không chứa hoặc chứa dưới 70% trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ các khoáng bi-tum) có bản chất hàng hóa và phạm vi định danh khác biệt rõ rệt với nhóm 3819 (Chất lỏng dùng trong bộ hãm thủy lực và các chất lỏng đã được điều chế khác dùng cho sự truyền động thủy lực, không chứa hoặc chứa dưới 70% tính theo trọng lượng dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum), chỉ trùng từ khóa bề mặt trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:3819#1",
+            "trich": "Chất lỏng dùng trong bộ hãm thủy lực và các chất lỏng đã được điều chế khác dùng cho sự truyền động thủy lực, không chứa hoặc chứa dưới 70% tính theo trọng lượng dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum",
+            "vanTay": "d973f3c7915439d835e77deba5887d1bf85fae7784b33f0529873500db263d18"
+          },
+          {
+            "idCau": "bieu:3826#1",
+            "trich": "Diesel sinh học và hỗn hợp của chúng, không chứa hoặc chứa dưới 70% trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ các khoáng bi-tum",
+            "vanTay": "6edb93b521fe2c39bdb5137844519d932ad852614a436aa0f6c06b483306043e"
+          }
+        ]
+      },
+      {
+        "nhom": "2713",
+        "tenNhom": "Cốc dầu mỏ, bi-tum dầu mỏ và các cặn khác từ dầu có nguồn gốc từ dầu mỏ hoặc từ các loại dầu thu được từ các khoáng bi-tum",
+        "lyDo": "Nhóm 2713 (Cốc dầu mỏ, bi-tum dầu mỏ và các cặn khác từ dầu có nguồn gốc từ dầu mỏ hoặc từ các loại dầu thu được từ các khoáng bi-tum) có bản chất hàng hóa và phạm vi định danh khác biệt rõ rệt với nhóm 3819 (Chất lỏng dùng trong bộ hãm thủy lực và các chất lỏng đã được điều chế khác dùng cho sự truyền động thủy lực, không chứa hoặc chứa dưới 70% tính theo trọng lượng dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum), chỉ trùng từ khóa bề mặt trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:3819#1",
+            "trich": "Chất lỏng dùng trong bộ hãm thủy lực và các chất lỏng đã được điều chế khác dùng cho sự truyền động thủy lực, không chứa hoặc chứa dưới 70% tính theo trọng lượng dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum",
+            "vanTay": "d973f3c7915439d835e77deba5887d1bf85fae7784b33f0529873500db263d18"
+          },
+          {
+            "idCau": "bieu:2713#1",
+            "trich": "Cốc dầu mỏ, bi-tum dầu mỏ và các cặn khác từ dầu có nguồn gốc từ dầu mỏ hoặc từ các loại dầu thu được từ các khoáng bi-tum",
+            "vanTay": "7af0c316e46c460041bb449df664462bc07886edb9e8f0f078b98d635338d991"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:3819",
+        "truc": "Phân nhánh cấp dưới của bieu:3819 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:381900"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:381900#1",
+            "trich": "Chất lỏng dùng trong bộ hãm thủy lực và các chất lỏng đã được điều chế khác dùng cho sự truyền động thủy lực, không chứa hoặc chứa dưới 70% tính theo trọng lượng dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum",
+            "vanTay": "d973f3c7915439d835e77deba5887d1bf85fae7784b33f0529873500db263d18"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:381900",
+        "truc": "Phân nhánh cấp dưới của bieu:381900 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38190000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38190000#1",
+            "trich": "Chất lỏng dùng trong bộ hãm thủy lực và các chất lỏng đã được điều chế khác dùng cho sự truyền động thủy lực, không chứa hoặc chứa dưới 70% tính theo trọng lượng dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum",
+            "vanTay": "d973f3c7915439d835e77deba5887d1bf85fae7784b33f0529873500db263d18"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:3819:8101",
+      "nut": "bieu:3819",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "SO",
+      "nguong": "hs:bieu:3819:7401",
+      "mo": "NGUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện ngưỡng \"Chất lỏng dùng trong bộ hãm thủy lực và các chất lỏng đã được điều chế khác dùng cho sự truyền động thủy lực, không chứa hoặc chứa dưới 70%\" tại bieu:3819 không?",
+      "nguon": "bieu:3819#1",
+      "trich": "Chất lỏng dùng trong bộ hãm thủy lực và các chất lỏng đã được điều chế khác dùng cho sự truyền động thủy lực, không chứa hoặc chứa dưới 70%",
+      "vanTay": "d973f3c7915439d835e77deba5887d1bf85fae7784b33f0529873500db263d18"
+    },
+    {
+      "id": "hs:bieu:3819:8102",
+      "nut": "bieu:3819",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38",
+      "daTri": false,
+      "tap": [
+        "Chất lỏng dùng trong bộ hãm thủy lực và các chất lỏng đã được điều chế khác dùng cho sự truyền động thủy lực, không chứa hoặc chứa dưới 70% tính theo trọng lượng dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chất lỏng dùng trong bộ hãm thủy lực và các chất lỏng đã được điều chế khác dùng cho sự truyền động thủy lực, không chứa hoặc chứa dưới 70% tính theo trọng lượng dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum\" tại bieu:3819 không?",
+      "nguon": "bieu:3819#1",
+      "trich": "Chất lỏng dùng trong bộ hãm thủy lực và các chất lỏng đã được điều chế khác dùng cho sự truyền động thủy lực, không chứa hoặc chứa dưới 70% tính theo trọng lượng dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum",
+      "vanTay": "d973f3c7915439d835e77deba5887d1bf85fae7784b33f0529873500db263d18"
+    },
+    {
+      "id": "hs:bieu:381900:8101",
+      "nut": "bieu:381900",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "SO",
+      "nguong": "hs:bieu:381900:7401",
+      "mo": "NGUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện ngưỡng \"Chất lỏng dùng trong bộ hãm thủy lực và các chất lỏng đã được điều chế khác dùng cho sự truyền động thủy lực, không chứa hoặc chứa dưới 70%\" tại bieu:381900 không?",
+      "nguon": "bieu:381900#1",
+      "trich": "Chất lỏng dùng trong bộ hãm thủy lực và các chất lỏng đã được điều chế khác dùng cho sự truyền động thủy lực, không chứa hoặc chứa dưới 70%",
+      "vanTay": "d973f3c7915439d835e77deba5887d1bf85fae7784b33f0529873500db263d18"
+    },
+    {
+      "id": "hs:bieu:381900:8102",
+      "nut": "bieu:381900",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3819",
+      "daTri": false,
+      "tap": [
+        "Chất lỏng dùng trong bộ hãm thủy lực và các chất lỏng đã được điều chế khác dùng cho sự truyền động thủy lực, không chứa hoặc chứa dưới 70% tính theo trọng lượng dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chất lỏng dùng trong bộ hãm thủy lực và các chất lỏng đã được điều chế khác dùng cho sự truyền động thủy lực, không chứa hoặc chứa dưới 70% tính theo trọng lượng dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum\" tại bieu:381900 không?",
+      "nguon": "bieu:381900#1",
+      "trich": "Chất lỏng dùng trong bộ hãm thủy lực và các chất lỏng đã được điều chế khác dùng cho sự truyền động thủy lực, không chứa hoặc chứa dưới 70% tính theo trọng lượng dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum",
+      "vanTay": "d973f3c7915439d835e77deba5887d1bf85fae7784b33f0529873500db263d18"
+    },
+    {
+      "id": "hs:bieu:38190000:8101",
+      "nut": "bieu:38190000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "SO",
+      "nguong": "hs:bieu:38190000:7401",
+      "mo": "NGUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện ngưỡng \"Chất lỏng dùng trong bộ hãm thủy lực và các chất lỏng đã được điều chế khác dùng cho sự truyền động thủy lực, không chứa hoặc chứa dưới 70%\" tại bieu:38190000 không?",
+      "nguon": "bieu:38190000#1",
+      "trich": "Chất lỏng dùng trong bộ hãm thủy lực và các chất lỏng đã được điều chế khác dùng cho sự truyền động thủy lực, không chứa hoặc chứa dưới 70%",
+      "vanTay": "d973f3c7915439d835e77deba5887d1bf85fae7784b33f0529873500db263d18"
+    },
+    {
+      "id": "hs:bieu:38190000:8102",
+      "nut": "bieu:38190000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_381900",
+      "daTri": false,
+      "tap": [
+        "Chất lỏng dùng trong bộ hãm thủy lực và các chất lỏng đã được điều chế khác dùng cho sự truyền động thủy lực, không chứa hoặc chứa dưới 70% tính theo trọng lượng dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chất lỏng dùng trong bộ hãm thủy lực và các chất lỏng đã được điều chế khác dùng cho sự truyền động thủy lực, không chứa hoặc chứa dưới 70% tính theo trọng lượng dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum\" tại bieu:38190000 không?",
+      "nguon": "bieu:38190000#1",
+      "trich": "Chất lỏng dùng trong bộ hãm thủy lực và các chất lỏng đã được điều chế khác dùng cho sự truyền động thủy lực, không chứa hoặc chứa dưới 70% tính theo trọng lượng dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum",
+      "vanTay": "d973f3c7915439d835e77deba5887d1bf85fae7784b33f0529873500db263d18"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:381900",
+      "maSo": "381900",
+      "cap": 6,
+      "ten": "Chất lỏng dùng trong bộ hãm thủy lực và các chất lỏng đã được điều chế khác dùng cho sự truyền động thủy lực, không chứa hoặc chứa dưới 70% tính theo trọng lượng dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3819 thỏa mãn trực tiếp mô tả của mã 381900: Chất lỏng dùng trong bộ hãm thủy lực và các chất lỏng đã được điều chế khác dùng cho sự truyền động thủy lực, không chứa hoặc chứa dưới 70% tính theo trọng lượng dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:381900:8101",
+        "hs:bieu:381900:8102"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:381900#1",
+          "trich": "Chất lỏng dùng trong bộ hãm thủy lực và các chất lỏng đã được điều chế khác dùng cho sự truyền động thủy lực, không chứa hoặc chứa dưới 70% tính theo trọng lượng dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum",
+          "vanTay": "d973f3c7915439d835e77deba5887d1bf85fae7784b33f0529873500db263d18"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:38190000",
+      "maSo": "38190000",
+      "cap": 8,
+      "ten": "Chất lỏng dùng trong bộ hãm thủy lực và các chất lỏng đã được điều chế khác dùng cho sự truyền động thủy lực, không chứa hoặc chứa dưới 70% tính theo trọng lượng dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3819 thỏa mãn trực tiếp mô tả của mã 38190000: Chất lỏng dùng trong bộ hãm thủy lực và các chất lỏng đã được điều chế khác dùng cho sự truyền động thủy lực, không chứa hoặc chứa dưới 70% tính theo trọng lượng dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38190000:8101",
+        "hs:bieu:38190000:8102"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38190000#1",
+          "trich": "Chất lỏng dùng trong bộ hãm thủy lực và các chất lỏng đã được điều chế khác dùng cho sự truyền động thủy lực, không chứa hoặc chứa dưới 70% tính theo trọng lượng dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum",
+          "vanTay": "d973f3c7915439d835e77deba5887d1bf85fae7784b33f0529873500db263d18"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

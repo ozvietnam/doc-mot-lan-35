@@ -1,0 +1,216 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "3814",
+    "nut": "bieu:3814",
+    "chuong": "38",
+    "ten": "Hỗn hợp dung môi hữu cơ và các chất pha loãng, chưa được chi tiết hoặc ghi ở nơi khác; các chất tẩy sơn hoặc tẩy vecni đã pha chế",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "ec26e535d2e29c041935b013ff9ce78ac6b199ec4f27f2cf250986ca46488e84",
+    "canCu": [
+      {
+        "idCau": "bieu:3814#1",
+        "trich": "Hỗn hợp dung môi hữu cơ và các chất pha loãng, chưa được chi tiết hoặc ghi ở nơi khác; các chất tẩy sơn hoặc tẩy vecni đã pha chế",
+        "vanTay": "cd8d21d81010bb15ad21e6e8c0e1c161478127b46da07759e770312702faf57b"
+      },
+      {
+        "idCau": "phan:VI:kq:13#2",
+        "trich": "Vì vậy, ví dụ, hàng hóa có thể thuộc loại đầu tiên của nhóm 38.14, như “hỗn hợp dung môi hữu cơ” và nhóm 38.27, sẽ được phân loại vào nhóm 38.14, mặc dù nội dung của các loại đầu tiên của nhóm 38.14 và nhóm 38.27 có cùng cụm từ “chưa được chi tiết hoặc ghi ở nơi khác”.",
+        "vanTay": "241516248944661470cc95297f8bef7bc59e731222a433b7108bbc7bd00e92cb"
+      },
+      {
+        "idCau": "nhom:3814:ct:1#1",
+        "trich": "Nhóm này bao gồm các dung môi và các chất pha loãng hữu cơ (dù có hay không chứa 70% trở lên tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ) với điều kiện là chúng không phải là các hợp chất được xác định về mặt hóa học riêng biệt và chua được chi tiết ở một nhóm cụ thể hơn.",
+        "vanTay": "4694013466edf46d875b7af145f9ac1984bd9b0086ce875f12e74f0baed3758a"
+      },
+      {
+        "idCau": "nhom:3814:ct:3#1",
+        "trich": "(1) Hỗn hợp của aceton, methyl acetate và methanol, và hỗn hợp của ethyl acetate, butyl alcohol và toluen.",
+        "vanTay": "a42edd99f4d2969ff9aaf82c59f3a6c14bea64d0cc73023c1947ec0e7d51d43b"
+      },
+      {
+        "idCau": "nhom:3814:ct:4#1",
+        "trich": "(2) Các chế phẩm tẩy dầu mỡ cho các bộ phận của máy móc..., bao gồm hỗn hợp của:",
+        "vanTay": "d00b6af9ae2b0f454d5223c9bc7755922907478e898100e4f834875a82918fd9"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Hỗn hợp dung môi hữu cơ và các chất pha loãng, chưa được chi tiết hoặc ghi ở nơi khác (dù có hay không chứa từ 70% trọng lượng trở lên là dầu có nguồn gốc từ dầu mỏ, miễn không phải là hợp chất xác định về mặt hóa học riêng biệt); các chất tẩy sơn hoặc tẩy vecni đã pha chế.",
+        "canCu": [
+          {
+            "idCau": "bieu:3814#1",
+            "trich": "Hỗn hợp dung môi hữu cơ và các chất pha loãng, chưa được chi tiết hoặc ghi ở nơi khác; các chất tẩy sơn hoặc tẩy vecni đã pha chế",
+            "vanTay": "cd8d21d81010bb15ad21e6e8c0e1c161478127b46da07759e770312702faf57b"
+          },
+          {
+            "idCau": "phan:VI:kq:13#2",
+            "trich": "Vì vậy, ví dụ, hàng hóa có thể thuộc loại đầu tiên của nhóm 38.14, như “hỗn hợp dung môi hữu cơ” và nhóm 38.27, sẽ được phân loại vào nhóm 38.14, mặc dù nội dung của các loại đầu tiên của nhóm 38.14 và nhóm 38.27 có cùng cụm từ “chưa được chi tiết hoặc ghi ở nơi khác”.",
+            "vanTay": "241516248944661470cc95297f8bef7bc59e731222a433b7108bbc7bd00e92cb"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Các hợp chất pha loãng hoặc dung môi đã được xác định về mặt hóa học riêng biệt (Chương 29 nói chung) và các dung môi phức cụ thể thuộc nhóm khác.",
+        "dich": "chuong:29",
+        "canCu": [
+          {
+            "idCau": "nhom:3814:ct:9#1",
+            "trich": "(a) Các hợp chất pha loãng hoặc dung môi đã được xác định về mặt hóa học riêng biệt (Chương 29 nói chung) và các sản phẩm của các chất phức được sử dụng như các dung môi hoặc các chất pha loãng nhưng đã được chi tiết ở các nhóm cụ thể hơn của Danh mục, ví dụ, dung môi naphtha (nhóm 27.07), dung môi trắng (nhóm 27.10), turpentine gôm, turpentine gỗ hoặc turpentine sulphate (nhóm 38.05);",
+            "vanTay": "70b11007890a5d15ccdbc8f619cceb2e65c1d5f752ffc4539b6aac00bc4a12eb"
+          }
+        ]
+      },
+      {
+        "moTa": "Các dung môi tẩy sơn móng được đóng gói để bán lẻ (nhóm 33.04).",
+        "dich": "bieu:3304",
+        "canCu": [
+          {
+            "idCau": "nhom:3814:ct:10#1",
+            "trich": "(b) Các dung môi tẩy sơn móng, được đóng gói để bán lẻ (nhóm 33.04).",
+            "vanTay": "41c04e5e6cc058a5f3b64062db643fd8510b743f8bab583dc698919309a27c4b"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [],
+    "khongCanhTranh": [],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:3814",
+        "truc": "Phân nhánh cấp dưới của bieu:3814 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:381400"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:381400#1",
+            "trich": "Hỗn hợp dung môi hữu cơ và các chất pha loãng, chưa được chi tiết hoặc ghi ở nơi khác; các chất tẩy sơn hoặc tẩy vecni đã pha chế",
+            "vanTay": "cd8d21d81010bb15ad21e6e8c0e1c161478127b46da07759e770312702faf57b"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:381400",
+        "truc": "Phân nhánh cấp dưới của bieu:381400 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38140000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38140000#1",
+            "trich": "Hỗn hợp dung môi hữu cơ và các chất pha loãng, chưa được chi tiết hoặc ghi ở nơi khác; các chất tẩy sơn hoặc tẩy vecni đã pha chế",
+            "vanTay": "cd8d21d81010bb15ad21e6e8c0e1c161478127b46da07759e770312702faf57b"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:3814:8101",
+      "nut": "bieu:3814",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38",
+      "daTri": false,
+      "tap": [
+        "Hỗn hợp dung môi hữu cơ và các chất pha loãng, chưa được chi tiết hoặc ghi ở nơi khác; các chất tẩy sơn hoặc tẩy vecni đã pha chế"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Hỗn hợp dung môi hữu cơ và các chất pha loãng, chưa được chi tiết hoặc ghi ở nơi khác; các chất tẩy sơn hoặc tẩy vecni đã pha chế\" tại bieu:3814 không?",
+      "nguon": "bieu:3814#1",
+      "trich": "Hỗn hợp dung môi hữu cơ và các chất pha loãng, chưa được chi tiết hoặc ghi ở nơi khác; các chất tẩy sơn hoặc tẩy vecni đã pha chế",
+      "vanTay": "cd8d21d81010bb15ad21e6e8c0e1c161478127b46da07759e770312702faf57b"
+    },
+    {
+      "id": "hs:bieu:381400:8101",
+      "nut": "bieu:381400",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3814",
+      "daTri": false,
+      "tap": [
+        "Hỗn hợp dung môi hữu cơ và các chất pha loãng, chưa được chi tiết hoặc ghi ở nơi khác; các chất tẩy sơn hoặc tẩy vecni đã pha chế"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Hỗn hợp dung môi hữu cơ và các chất pha loãng, chưa được chi tiết hoặc ghi ở nơi khác; các chất tẩy sơn hoặc tẩy vecni đã pha chế\" tại bieu:381400 không?",
+      "nguon": "bieu:381400#1",
+      "trich": "Hỗn hợp dung môi hữu cơ và các chất pha loãng, chưa được chi tiết hoặc ghi ở nơi khác; các chất tẩy sơn hoặc tẩy vecni đã pha chế",
+      "vanTay": "cd8d21d81010bb15ad21e6e8c0e1c161478127b46da07759e770312702faf57b"
+    },
+    {
+      "id": "hs:bieu:38140000:8101",
+      "nut": "bieu:38140000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_381400",
+      "daTri": false,
+      "tap": [
+        "Hỗn hợp dung môi hữu cơ và các chất pha loãng, chưa được chi tiết hoặc ghi ở nơi khác; các chất tẩy sơn hoặc tẩy vecni đã pha chế"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Hỗn hợp dung môi hữu cơ và các chất pha loãng, chưa được chi tiết hoặc ghi ở nơi khác; các chất tẩy sơn hoặc tẩy vecni đã pha chế\" tại bieu:38140000 không?",
+      "nguon": "bieu:38140000#1",
+      "trich": "Hỗn hợp dung môi hữu cơ và các chất pha loãng, chưa được chi tiết hoặc ghi ở nơi khác; các chất tẩy sơn hoặc tẩy vecni đã pha chế",
+      "vanTay": "cd8d21d81010bb15ad21e6e8c0e1c161478127b46da07759e770312702faf57b"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:381400",
+      "maSo": "381400",
+      "cap": 6,
+      "ten": "Hỗn hợp dung môi hữu cơ và các chất pha loãng, chưa được chi tiết hoặc ghi ở nơi khác; các chất tẩy sơn hoặc tẩy vecni đã pha chế",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3814 thỏa mãn trực tiếp mô tả của mã 381400: Hỗn hợp dung môi hữu cơ và các chất pha loãng, chưa được chi tiết hoặc ghi ở nơi khác; các chất tẩy sơn hoặc tẩy vecni đã pha chế.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:381400:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:381400#1",
+          "trich": "Hỗn hợp dung môi hữu cơ và các chất pha loãng, chưa được chi tiết hoặc ghi ở nơi khác; các chất tẩy sơn hoặc tẩy vecni đã pha chế",
+          "vanTay": "cd8d21d81010bb15ad21e6e8c0e1c161478127b46da07759e770312702faf57b"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:38140000",
+      "maSo": "38140000",
+      "cap": 8,
+      "ten": "Hỗn hợp dung môi hữu cơ và các chất pha loãng, chưa được chi tiết hoặc ghi ở nơi khác; các chất tẩy sơn hoặc tẩy vecni đã pha chế",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3814 thỏa mãn trực tiếp mô tả của mã 38140000: Hỗn hợp dung môi hữu cơ và các chất pha loãng, chưa được chi tiết hoặc ghi ở nơi khác; các chất tẩy sơn hoặc tẩy vecni đã pha chế.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38140000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38140000#1",
+          "trich": "Hỗn hợp dung môi hữu cơ và các chất pha loãng, chưa được chi tiết hoặc ghi ở nơi khác; các chất tẩy sơn hoặc tẩy vecni đã pha chế",
+          "vanTay": "cd8d21d81010bb15ad21e6e8c0e1c161478127b46da07759e770312702faf57b"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

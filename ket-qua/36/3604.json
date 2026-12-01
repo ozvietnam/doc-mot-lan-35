@@ -1,0 +1,799 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "3604",
+    "nut": "bieu:3604",
+    "chuong": "36",
+    "ten": "Pháo hoa, pháo hiệu, pháo mưa, pháo hiệu sương mù và các sản phẩm pháo khác",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "c2ab33f3218a5b48dd556e928a9ffb0b48f82d5dda9a7136e54b88dc010ad6ea",
+    "canCu": [
+      {
+        "idCau": "bieu:3604#1",
+        "trich": "Pháo hoa, pháo hiệu, pháo mưa, pháo hiệu sương mù và các sản phẩm pháo khác",
+        "vanTay": "d2da2fea8a887b676a157b15f2d730b91c1deae8ab0ee63e19c449085483cfe8"
+      },
+      {
+        "idCau": "nhom:3604:ct:1#1",
+        "trich": "Nhóm này bao gồm tất cả các sản phẩm pháo có thể tạo ra dạ quang, âm thanh, khí, khói hoặc gây cháy, bao gồm:",
+        "vanTay": "c35db09601433921645aa890b222e9b0b0e45d63bb19feccc4abaaa237aea4bd"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Hàng hóa là các sản phẩm pháo có thể tạo ra ánh sáng, âm thanh, khí, khói hoặc gây cháy, bao gồm: (1) Các sản phẩm pháo dùng để giải trí gồm pháo hoa (bom, ngòi nổ, phản lực, nến, đuốc sáng, diêm và đèn Bengal...) và đồ chơi pháo (đạn súng đồ chơi dạng băng/mảnh/cuộn/vòng nhựa, nến ảo thuật, van pháo ống Giáng sinh); (2) Thiết bị kỹ thuật gồm thiết bị âm thanh hoặc đèn hiệu (pháo hiệu, pháo thăng thiên/pháo cứu nạn, đèn sương mù và đèn hiệu đường ray, dụng cụ chiếu sáng, vật mồi pháo sáng, thiết bị tạo khói), dụng cụ nông nghiệp/công nghiệp (pháo chống mưa đá, cát tút chống mưa đá, thiết bị tạo khói nông nghiệp hoặc kiểm tra lỗ rò đường ống, đèn chớp đuổi động vật) và thiết bị phát sáng/pháo khác (pháo cứu đắm, dây nổ phủ chì dùng để cắt không dùng để truyền nổ).",
+        "canCu": [
+          {
+            "idCau": "bieu:3604#1",
+            "trich": "Pháo hoa, pháo hiệu, pháo mưa, pháo hiệu sương mù và các sản phẩm pháo khác",
+            "vanTay": "d2da2fea8a887b676a157b15f2d730b91c1deae8ab0ee63e19c449085483cfe8"
+          },
+          {
+            "idCau": "nhom:3604:ct:1#1",
+            "trich": "Nhóm này bao gồm tất cả các sản phẩm pháo có thể tạo ra dạ quang, âm thanh, khí, khói hoặc gây cháy, bao gồm:",
+            "vanTay": "c35db09601433921645aa890b222e9b0b0e45d63bb19feccc4abaaa237aea4bd"
+          },
+          {
+            "idCau": "nhom:3604:ct:3#1",
+            "trich": "(a) Pháo hoa (bom, ngòi nổ, pháo hiệu, phản lực, nến, đuốc sáng, diêm và đèn Bengal, vv...) mục đích của chúng là tạo ra sự giải trí qua âm thanh, ánh sáng hoặc hiệu ứng tạo khói trong quá trình đốt cháy chúng.",
+            "vanTay": "9667a771634420d8b1410d2e6a1db1c35503ade534563d6160bfe989dfa83206"
+          },
+          {
+            "idCau": "nhom:3604:ct:4#1",
+            "trich": "(b) Đồ chơi pháo, như đạn của súng đồ chơi (được làm ở dạng băng, mảnh, cuộn hoặc vòng nhựa), nến ảo thuật, và van pháo ống (snaps for Christmas crackers).",
+            "vanTay": "38c32029382801f06643786f7cb894a7c56bb4ba56a8b52d87d92b6962025826"
+          },
+          {
+            "idCau": "nhom:3604:ct:6#1",
+            "trich": "(a) Thiết bị âm thanh hoặc đèn hiệu, như pháo báo nạn dùng ở biển, đèn nháy cartridges dùng cho thiết bị của máy bay, súng bắn pháo sáng tín hiệu, đèn sương mù và đèn hiệu đường ray, pháo báo nạn nguy riêng lẻ, đèn chiếu sáng dùng để chiếu sáng dùng trong rạp chiếu phim hoặc truyền hình, vv..., dụng cụ chiếu sáng, dụng cụ hướng dẫn, vật mồi pháo sáng, và những thiết bị tạo khói (có thể có màu).",
+            "vanTay": "883759311a6ebc72b59e0faa6f2902926ae77463636edd4b56ec93a62c7515d6"
+          },
+          {
+            "idCau": "nhom:3604:ct:7#1",
+            "trich": "(b) Những dụng cụ dùng trong nông nghiệp hoặc công nghiệp, như pháo chống mưa đá (anti - hail rocket), cát tút chống mưa đá (anti - hail cartridges), thiết bị tạo khói dùng trong nông nghiệp, đèn chớp dùng để đuổi động vật, và thiết bị tạo khói để kiểm tra lỗ rò trong đường ống.",
+            "vanTay": "b22a79bb30984d0ab3ec7feb72a0a001b9e5e5c2913cbc8c3db5bd5cc7a546e6"
+          },
+          {
+            "idCau": "nhom:3604:ct:8#1",
+            "trich": "Nhóm này cũng bao gồm các thiết bị phát sáng khác không được miêu tả cụ thể ở các nhóm trước (ví dụ, pháo cứu đắm, dây nổ phủ chì dùng để cắt không dùng để truyền nổ).",
+            "vanTay": "fdb2b53cad8738565529f215f5763a1e7928f516f1e809114dc549a28032f82e"
+          },
+          {
+            "idCau": "sen:36049040:1#1",
+            "trich": "3604.90.40\nPHÁO HIỆU\nPháo hiệu phát ra ánh sáng đỏ tươi khi cầm nó.",
+            "vanTay": "a749a080df08e384cf6006aa3876cd0e31741d44e44fd91306e1411e5e904d35"
+          },
+          {
+            "idCau": "sen:36049050:1#1",
+            "trich": "3604.90.50\nPHÁO THĂNG THIÊN\nPháo thăng thiên, cũng được gọi là pháo cứu nạn, là một thiết bị phát tín hiệu ánh sáng thường được bắn lên cao vì thế chúng có thể được nhìn thấy từ khoảng cách lớn hơn nhiều so với pháo sáng cầm tay (lên đến 40km/25 dặm hoặc tương đương trong tầm nhìn tốt).",
+            "vanTay": "256875bae55cd5e5ca89bcfd8a828f60e09db12a79bc5936216a50a75184d938"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Nguyên liệu đèn nháy dùng trong nhiếp ảnh (nhóm 37.07).",
+        "dich": "bieu:3707",
+        "canCu": [
+          {
+            "idCau": "nhom:3604:ct:9#1",
+            "trich": "Nhóm này không bao gồm:",
+            "vanTay": "7c62efafb2eea14adccc5ec65cedf8b630a624222253102a7d4c7cc835d1adb2"
+          },
+          {
+            "idCau": "nhom:3604:ct:10#1",
+            "trich": "(a) Nguyên liệu đèn nháy dùng trong nhiếp ảnh (nhóm 37.07).",
+            "vanTay": "7c921705d16ed61d602a9bc652e8db9cd7855a932195eeac9ba845f400ec19be"
+          }
+        ]
+      },
+      {
+        "moTa": "Các thiết bị tạo ra ánh sáng bởi các hiện tượng phản ứng phát quang hóa học (nhóm 38.24).",
+        "dich": "bieu:3824",
+        "canCu": [
+          {
+            "idCau": "nhom:3604:ct:11#1",
+            "trich": "(b) Các thiết bị tạo ra ánh sáng bởi các hiện tượng phản ứng phát quang hóa học (nhóm 38.24).",
+            "vanTay": "aae96640fde8d5e6a340080b0e2432411f77f1cfb209ef9b4aa73d10ffd7b225"
+          }
+        ]
+      },
+      {
+        "moTa": "Đạn không nạp chì (Blank cartridge), có chứa một chất nổ, dùng cho dụng cụ tán đinh hoặc dùng để khởi động bộ phận đánh lửa của động cơ pít tông đốt trong (nhóm 93.06).",
+        "dich": "bieu:9306",
+        "canCu": [
+          {
+            "idCau": "nhom:3604:ct:12#1",
+            "trich": "(c) Đạn không nạp chì (Blank cartridge), có chứa một chất nổ, dùng cho dụng cụ tán đinh hoặc dùng để khởi động bộ phận đánh lửa của động cơ pít tông đốt trong (nhóm 93.06).",
+            "vanTay": "882ebaed439aacc93cf0a01b987f6d3f64eef0884f672ac9244cbc9d9bc705b2"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [],
+    "khongCanhTranh": [],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:3604",
+        "truc": "Bản chất và công dụng của sản phẩm pháo (pháo hoa giải trí so với các sản phẩm pháo khác)",
+        "cacNhanh": [
+          "bieu:360410 (- Pháo hoa)",
+          "bieu:360490 (- Loại khác: gồm đồ chơi pháo/kíp nổ đồ chơi, pháo hiệu, pháo thăng thiên và các sản phẩm pháo kỹ thuật khác)"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:360410#1",
+            "trich": "- Pháo hoa",
+            "vanTay": "3bc168f975638ab6ffe42cd5f0291fbfad67d709fce10ff936f74e41e0e52d5a"
+          },
+          {
+            "idCau": "bieu:360490#1",
+            "trich": "- Loại khác:",
+            "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:360490",
+        "truc": "Chủng loại sản phẩm pháo khác (pháo hoa nhỏ/kíp nổ đồ chơi, pháo hiệu cầm tay/đặt đất/thả biển, pháo thăng thiên bắn lên cao, và loại khác)",
+        "cacNhanh": [
+          "bieu:36049020 (- - Pháo hoa nhỏ và kíp nổ dùng làm đồ chơi)",
+          "bieu:36049040 (- - Pháo hiệu (SEN))",
+          "bieu:36049050 (- - Pháo thăng thiên (SEN))",
+          "bieu:36049090 (- - Loại khác)"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:36049020#1",
+            "trich": "- - Pháo hoa nhỏ và kíp nổ dùng làm đồ chơi",
+            "vanTay": "097a2db1f4df889ed4628b9a8e185d810ee67f3bb6afaa9de050ab62e91176b3"
+          },
+          {
+            "idCau": "bieu:36049040#1",
+            "trich": "- - Pháo hiệu (SEN)",
+            "vanTay": "d14d12afb99af1be2105daa4646818f8b8c813cf143758d0cd1b4d79177035dd"
+          },
+          {
+            "idCau": "bieu:36049050#1",
+            "trich": "- - Pháo thăng thiên (SEN)",
+            "vanTay": "b2c9350f99f2651b5ac235f7eeb32cdd73d6e329003dacf4e885049e2acc84e1"
+          },
+          {
+            "idCau": "bieu:36049090#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:3604:8101",
+      "nut": "bieu:3604",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "ban_chat_hang_hoa",
+      "daTri": false,
+      "tap": [
+        "phao_hoa_giai_tri",
+        "phao_hoa_nho_va_kip_no_dung_lam_do_choi",
+        "phao_hieu",
+        "phao_thang_thien",
+        "san_pham_phao_ky_thuat_va_loai_khac"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3604:ct:1#1",
+      "moNguonVanTay": "c35db09601433921645aa890b222e9b0b0e45d63bb19feccc4abaaa237aea4bd",
+      "cauHoi": "Hàng hóa có phải là sản phẩm pháo (pyrotechnic article) tạo ra ánh sáng, âm thanh, khí, khói hoặc hiệu ứng gây cháy khi đốt (như pháo hoa, đồ chơi pháo, pháo hiệu, pháo thăng thiên, pháo mưa, tín hiệu sương mù...) không?",
+      "trich": "Pháo hoa, pháo hiệu, pháo mưa, pháo hiệu sương mù và các sản phẩm pháo khác",
+      "nguon": "bieu:3604#1",
+      "vanTay": "d2da2fea8a887b676a157b15f2d730b91c1deae8ab0ee63e19c449085483cfe8"
+    },
+    {
+      "id": "hs:bieu:360410:8101",
+      "nut": "bieu:360410",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "ban_chat_hang_hoa",
+      "daTri": false,
+      "tap": [
+        "phao_hoa_giai_tri"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3604:ct:3#1",
+      "moNguonVanTay": "9667a771634420d8b1410d2e6a1db1c35503ade534563d6160bfe989dfa83206",
+      "cauHoi": "Hàng hóa có phải là pháo hoa dùng để giải trí qua âm thanh, ánh sáng hoặc hiệu ứng tạo khói khi đốt cháy (kể cả nến pháo, đuốc sáng, diêm và đèn Bengal) không?",
+      "trich": "- Pháo hoa",
+      "nguon": "bieu:360410#1",
+      "vanTay": "3bc168f975638ab6ffe42cd5f0291fbfad67d709fce10ff936f74e41e0e52d5a"
+    },
+    {
+      "id": "hs:bieu:36041000:8101",
+      "nut": "bieu:36041000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "ban_chat_hang_hoa",
+      "daTri": false,
+      "tap": [
+        "phao_hoa_giai_tri"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3604:ct:3#1",
+      "moNguonVanTay": "9667a771634420d8b1410d2e6a1db1c35503ade534563d6160bfe989dfa83206",
+      "cauHoi": "Hàng hóa có phải là pháo hoa thuộc mã 3604.10.00 không?",
+      "trich": "- Pháo hoa",
+      "nguon": "bieu:36041000#1",
+      "vanTay": "3bc168f975638ab6ffe42cd5f0291fbfad67d709fce10ff936f74e41e0e52d5a"
+    },
+    {
+      "id": "hs:bieu:360490:8101",
+      "nut": "bieu:360490",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "ban_chat_hang_hoa",
+      "daTri": false,
+      "tap": [
+        "phao_hoa_giai_tri"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3604:ct:3#1",
+      "moNguonVanTay": "9667a771634420d8b1410d2e6a1db1c35503ade534563d6160bfe989dfa83206",
+      "cauHoi": "Hàng hóa thuộc nhóm 36.04 không phải là pháo hoa giải trí của phân nhóm 3604.10 (mà là đồ chơi pháo/kíp nổ đồ chơi, pháo hiệu, pháo thăng thiên, pháo mưa, tín hiệu sương mù và các sản phẩm pháo khác) phải không?",
+      "trich": "- Loại khác:",
+      "nguon": "bieu:360490#1",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:36049020:8101",
+      "nut": "bieu:36049020",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "ban_chat_hang_hoa",
+      "daTri": false,
+      "tap": [
+        "phao_hoa_nho_va_kip_no_dung_lam_do_choi"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3604:ct:4#1",
+      "moNguonVanTay": "38c32029382801f06643786f7cb894a7c56bb4ba56a8b52d87d92b6962025826",
+      "cauHoi": "Hàng hóa có phải là pháo hoa nhỏ và kíp nổ dùng làm đồ chơi (như đạn súng đồ chơi dạng băng/cuộn/vòng nhựa, nến ảo thuật, ngòi nổ pháo giấy Giáng sinh) có hiệu ứng đốt cháy giới hạn không?",
+      "trich": "- - Pháo hoa nhỏ và kíp nổ dùng làm đồ chơi",
+      "nguon": "bieu:36049020#1",
+      "vanTay": "097a2db1f4df889ed4628b9a8e185d810ee67f3bb6afaa9de050ab62e91176b3"
+    },
+    {
+      "id": "hs:bieu:36049040:8101",
+      "nut": "bieu:36049040",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "ban_chat_hang_hoa",
+      "daTri": false,
+      "tap": [
+        "phao_hieu"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "sen:36049040:1#2",
+      "moNguonVanTay": "cdcfbb8de043cbe0f96a79160729388cbe0989ad5a3a842e2d3fd877c368ed1b",
+      "cauHoi": "Hàng hóa có phải là pháo hiệu phát ánh sáng đỏ tươi hoặc chùm khói màu dùng để báo hiệu vị trí chính xác (thiết kế để cầm tay, đặt trên mặt đất hoặc thả xuống biển theo SEN) không?",
+      "trich": "- - Pháo hiệu (SEN)",
+      "nguon": "bieu:36049040#1",
+      "vanTay": "d14d12afb99af1be2105daa4646818f8b8c813cf143758d0cd1b4d79177035dd"
+    },
+    {
+      "id": "hs:bieu:36049050:8101",
+      "nut": "bieu:36049050",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "ban_chat_hang_hoa",
+      "daTri": false,
+      "tap": [
+        "phao_thang_thien"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "sen:36049050:1#1",
+      "moNguonVanTay": "256875bae55cd5e5ca89bcfd8a828f60e09db12a79bc5936216a50a75184d938",
+      "cauHoi": "Hàng hóa có phải là pháo thăng thiên (còn gọi là pháo cứu nạn - thiết bị phát tín hiệu ánh sáng được bắn lên không trung để nhìn thấy từ khoảng cách xa theo SEN) không?",
+      "trich": "- - Pháo thăng thiên (SEN)",
+      "nguon": "bieu:36049050#1",
+      "vanTay": "b2c9350f99f2651b5ac235f7eeb32cdd73d6e329003dacf4e885049e2acc84e1"
+    },
+    {
+      "id": "hs:bieu:36049090:8101",
+      "nut": "bieu:36049090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "ban_chat_hang_hoa",
+      "daTri": false,
+      "tap": [
+        "phao_hoa_nho_va_kip_no_dung_lam_do_choi",
+        "phao_hieu",
+        "phao_thang_thien"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3604:ct:7#1",
+      "moNguonVanTay": "b22a79bb30984d0ab3ec7feb72a0a001b9e5e5c2913cbc8c3db5bd5cc7a546e6",
+      "cauHoi": "Hàng hóa thuộc phân nhóm 3604.90 không phải là pháo hoa nhỏ/kíp nổ đồ chơi (3604.90.20), pháo hiệu (3604.90.40) hay pháo thăng thiên (3604.90.50) (mà là pháo mưa/chống mưa đá, pháo hiệu sương mù đường ray, thiết bị tạo khói nông nghiệp/kiểm tra rò rỉ, dây nổ phủ chì dùng để cắt...) phải không?",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:36049090#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:360410",
+      "maSo": "360410",
+      "cap": 6,
+      "ten": "- Pháo hoa",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Đủ điều kiện xác định là pháo hoa dùng để giải trí qua âm thanh, ánh sáng hoặc hiệu ứng khói (kể cả diêm và đèn Bengal) theo CGCT 36.04 mục (1)(a).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:3604:8101",
+        "hs:bieu:360410:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:360490",
+          "maSo": "360490",
+          "lyDo": "Nhánh 3604.90 là nhánh Loại khác, chỉ xét khi hàng hóa không phải là pháo hoa của 3604.10.",
+          "canCu": [
+            {
+              "idCau": "bieu:360410#1",
+              "trich": "- Pháo hoa",
+              "vanTay": "3bc168f975638ab6ffe42cd5f0291fbfad67d709fce10ff936f74e41e0e52d5a"
+            },
+            {
+              "idCau": "bieu:360490#1",
+              "trich": "- Loại khác:",
+              "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:360410#1",
+          "trich": "- Pháo hoa",
+          "vanTay": "3bc168f975638ab6ffe42cd5f0291fbfad67d709fce10ff936f74e41e0e52d5a"
+        },
+        {
+          "idCau": "nhom:3604:ct:3#1",
+          "trich": "(a) Pháo hoa (bom, ngòi nổ, pháo hiệu, phản lực, nến, đuốc sáng, diêm và đèn Bengal, vv...) mục đích của chúng là tạo ra sự giải trí qua âm thanh, ánh sáng hoặc hiệu ứng tạo khói trong quá trình đốt cháy chúng.",
+          "vanTay": "9667a771634420d8b1410d2e6a1db1c35503ade534563d6160bfe989dfa83206"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:360490",
+      "maSo": "360490",
+      "cap": 6,
+      "ten": "- Loại khác:",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Đủ điều kiện xác định là các sản phẩm pháo còn lại của nhóm 36.04 sau khi loại trừ pháo hoa giải trí của phân nhóm 3604.10.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:3604:8101",
+        "hs:bieu:360490:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:360410",
+          "maSo": "360410",
+          "lyDo": "Loại trừ phân nhóm 3604.10 vì hàng hóa là đồ chơi pháo/kíp nổ đồ chơi hoặc sản phẩm pháo kỹ thuật (pháo hiệu, pháo thăng thiên, pháo mưa, tín hiệu sương mù...), không phải pháo hoa của 3604.10.",
+          "canCu": [
+            {
+              "idCau": "bieu:360410#1",
+              "trich": "- Pháo hoa",
+              "vanTay": "3bc168f975638ab6ffe42cd5f0291fbfad67d709fce10ff936f74e41e0e52d5a"
+            },
+            {
+              "idCau": "bieu:360490#1",
+              "trich": "- Loại khác:",
+              "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:360490#1",
+          "trich": "- Loại khác:",
+          "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:36041000",
+      "maSo": "36041000",
+      "cap": 8,
+      "ten": "- Pháo hoa",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm 3604.10 chỉ có một mã 8 số duy nhất 3604.10.00 cho pháo hoa.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:3604:8101",
+        "hs:bieu:360410:8101",
+        "hs:bieu:36041000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:36041000#1",
+          "trich": "- Pháo hoa",
+          "vanTay": "3bc168f975638ab6ffe42cd5f0291fbfad67d709fce10ff936f74e41e0e52d5a"
+        },
+        {
+          "idCau": "nhom:3604:ct:3#1",
+          "trich": "(a) Pháo hoa (bom, ngòi nổ, pháo hiệu, phản lực, nến, đuốc sáng, diêm và đèn Bengal, vv...) mục đích của chúng là tạo ra sự giải trí qua âm thanh, ánh sáng hoặc hiệu ứng tạo khói trong quá trình đốt cháy chúng.",
+          "vanTay": "9667a771634420d8b1410d2e6a1db1c35503ade534563d6160bfe989dfa83206"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:36049020",
+      "maSo": "36049020",
+      "cap": 8,
+      "ten": "- - Pháo hoa nhỏ và kíp nổ dùng làm đồ chơi",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Đủ điều kiện xác định là pháo hoa nhỏ và kíp nổ dùng làm đồ chơi (có hiệu ứng đốt cháy giới hạn như đạn súng đồ chơi, nến ảo thuật, ngòi nổ pháo giấy) theo CGCT 36.04 mục (1)(b).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:3604:8101",
+        "hs:bieu:360490:8101",
+        "hs:bieu:36049020:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:36049040",
+          "maSo": "36049040",
+          "lyDo": "Loại trừ 3604.90.40 vì hàng hóa là đồ chơi pháo/kíp nổ đồ chơi, không phải pháo hiệu báo vị trí.",
+          "canCu": [
+            {
+              "idCau": "bieu:36049020#1",
+              "trich": "- - Pháo hoa nhỏ và kíp nổ dùng làm đồ chơi",
+              "vanTay": "097a2db1f4df889ed4628b9a8e185d810ee67f3bb6afaa9de050ab62e91176b3"
+            },
+            {
+              "idCau": "bieu:36049040#1",
+              "trich": "- - Pháo hiệu (SEN)",
+              "vanTay": "d14d12afb99af1be2105daa4646818f8b8c813cf143758d0cd1b4d79177035dd"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:36049050",
+          "maSo": "36049050",
+          "lyDo": "Loại trừ 3604.90.50 vì hàng hóa không phải pháo thăng thiên/pháo cứu nạn bắn lên cao.",
+          "canCu": [
+            {
+              "idCau": "bieu:36049020#1",
+              "trich": "- - Pháo hoa nhỏ và kíp nổ dùng làm đồ chơi",
+              "vanTay": "097a2db1f4df889ed4628b9a8e185d810ee67f3bb6afaa9de050ab62e91176b3"
+            },
+            {
+              "idCau": "bieu:36049050#1",
+              "trich": "- - Pháo thăng thiên (SEN)",
+              "vanTay": "b2c9350f99f2651b5ac235f7eeb32cdd73d6e329003dacf4e885049e2acc84e1"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:36049090",
+          "maSo": "36049090",
+          "lyDo": "Loại trừ 3604.90.90 (Loại khác) vì hàng hóa đã khớp dòng định danh cụ thể 3604.90.20.",
+          "canCu": [
+            {
+              "idCau": "bieu:36049020#1",
+              "trich": "- - Pháo hoa nhỏ và kíp nổ dùng làm đồ chơi",
+              "vanTay": "097a2db1f4df889ed4628b9a8e185d810ee67f3bb6afaa9de050ab62e91176b3"
+            },
+            {
+              "idCau": "bieu:36049090#1",
+              "trich": "- - Loại khác",
+              "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:36049020#1",
+          "trich": "- - Pháo hoa nhỏ và kíp nổ dùng làm đồ chơi",
+          "vanTay": "097a2db1f4df889ed4628b9a8e185d810ee67f3bb6afaa9de050ab62e91176b3"
+        },
+        {
+          "idCau": "nhom:3604:ct:4#1",
+          "trich": "(b) Đồ chơi pháo, như đạn của súng đồ chơi (được làm ở dạng băng, mảnh, cuộn hoặc vòng nhựa), nến ảo thuật, và van pháo ống (snaps for Christmas crackers).",
+          "vanTay": "38c32029382801f06643786f7cb894a7c56bb4ba56a8b52d87d92b6962025826"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:36049040",
+      "maSo": "36049040",
+      "cap": 8,
+      "ten": "- - Pháo hiệu (SEN)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Đủ điều kiện xác định là pháo hiệu phát ánh sáng đỏ tươi hoặc chùm khói màu báo hiệu vị trí chính xác (cầm tay, đặt trên mặt đất hoặc thả xuống biển) theo SEN 3604.90.40.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:3604:8101",
+        "hs:bieu:360490:8101",
+        "hs:bieu:36049040:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:36049020",
+          "maSo": "36049020",
+          "lyDo": "Loại trừ 3604.90.20 vì hàng hóa là pháo hiệu kỹ thuật báo vị trí, không phải đồ chơi pháo.",
+          "canCu": [
+            {
+              "idCau": "bieu:36049040#1",
+              "trich": "- - Pháo hiệu (SEN)",
+              "vanTay": "d14d12afb99af1be2105daa4646818f8b8c813cf143758d0cd1b4d79177035dd"
+            },
+            {
+              "idCau": "bieu:36049020#1",
+              "trich": "- - Pháo hoa nhỏ và kíp nổ dùng làm đồ chơi",
+              "vanTay": "097a2db1f4df889ed4628b9a8e185d810ee67f3bb6afaa9de050ab62e91176b3"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:36049050",
+          "maSo": "36049050",
+          "lyDo": "Loại trừ 3604.90.50 vì pháo hiệu 3604.90.40 là loại cầm tay, đặt trên mặt đất hoặc thả xuống biển chứ không phải loại pháo thăng thiên bắn lên không trung.",
+          "canCu": [
+            {
+              "idCau": "sen:36049040:1#2",
+              "trich": "Nó được sử dụng để báo hiệu vị trí chính xác và được thiết kế để cầm được bằng tay, được đặt trên mặt đất hoặc thả xuống biển để tạo ra những chùm khói khổng lồ đầy màu sắc (thường là cam hoặc đỏ).\n(Nguồn: Phi-líp-pin)",
+              "vanTay": "cdcfbb8de043cbe0f96a79160729388cbe0989ad5a3a842e2d3fd877c368ed1b"
+            },
+            {
+              "idCau": "sen:36049050:1#1",
+              "trich": "3604.90.50\nPHÁO THĂNG THIÊN\nPháo thăng thiên, cũng được gọi là pháo cứu nạn, là một thiết bị phát tín hiệu ánh sáng thường được bắn lên cao vì thế chúng có thể được nhìn thấy từ khoảng cách lớn hơn nhiều so với pháo sáng cầm tay (lên đến 40km/25 dặm hoặc tương đương trong tầm nhìn tốt).",
+              "vanTay": "256875bae55cd5e5ca89bcfd8a828f60e09db12a79bc5936216a50a75184d938"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:36049090",
+          "maSo": "36049090",
+          "lyDo": "Loại trừ 3604.90.90 (Loại khác) vì hàng hóa đã khớp dòng định danh cụ thể 3604.90.40.",
+          "canCu": [
+            {
+              "idCau": "bieu:36049040#1",
+              "trich": "- - Pháo hiệu (SEN)",
+              "vanTay": "d14d12afb99af1be2105daa4646818f8b8c813cf143758d0cd1b4d79177035dd"
+            },
+            {
+              "idCau": "bieu:36049090#1",
+              "trich": "- - Loại khác",
+              "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:36049040#1",
+          "trich": "- - Pháo hiệu (SEN)",
+          "vanTay": "d14d12afb99af1be2105daa4646818f8b8c813cf143758d0cd1b4d79177035dd"
+        },
+        {
+          "idCau": "sen:36049040:1#1",
+          "trich": "3604.90.40\nPHÁO HIỆU\nPháo hiệu phát ra ánh sáng đỏ tươi khi cầm nó.",
+          "vanTay": "a749a080df08e384cf6006aa3876cd0e31741d44e44fd91306e1411e5e904d35"
+        },
+        {
+          "idCau": "sen:36049040:1#2",
+          "trich": "Nó được sử dụng để báo hiệu vị trí chính xác và được thiết kế để cầm được bằng tay, được đặt trên mặt đất hoặc thả xuống biển để tạo ra những chùm khói khổng lồ đầy màu sắc (thường là cam hoặc đỏ).\n(Nguồn: Phi-líp-pin)",
+          "vanTay": "cdcfbb8de043cbe0f96a79160729388cbe0989ad5a3a842e2d3fd877c368ed1b"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:36049050",
+      "maSo": "36049050",
+      "cap": 8,
+      "ten": "- - Pháo thăng thiên (SEN)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Đủ điều kiện xác định là pháo thăng thiên (pháo cứu nạn phát tín hiệu ánh sáng được bắn lên cao) theo SEN 3604.90.50.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:3604:8101",
+        "hs:bieu:360490:8101",
+        "hs:bieu:36049050:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:36049020",
+          "maSo": "36049020",
+          "lyDo": "Loại trừ 3604.90.20 vì hàng hóa là pháo thăng thiên cứu nạn, không phải đồ chơi pháo.",
+          "canCu": [
+            {
+              "idCau": "bieu:36049050#1",
+              "trich": "- - Pháo thăng thiên (SEN)",
+              "vanTay": "b2c9350f99f2651b5ac235f7eeb32cdd73d6e329003dacf4e885049e2acc84e1"
+            },
+            {
+              "idCau": "bieu:36049020#1",
+              "trich": "- - Pháo hoa nhỏ và kíp nổ dùng làm đồ chơi",
+              "vanTay": "097a2db1f4df889ed4628b9a8e185d810ee67f3bb6afaa9de050ab62e91176b3"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:36049040",
+          "maSo": "36049040",
+          "lyDo": "Loại trừ 3604.90.40 vì pháo thăng thiên được bắn đẩy lên không trung thay vì cầm tay/đặt đất/thả biển như pháo hiệu 3604.90.40.",
+          "canCu": [
+            {
+              "idCau": "sen:36049050:1#1",
+              "trich": "3604.90.50\nPHÁO THĂNG THIÊN\nPháo thăng thiên, cũng được gọi là pháo cứu nạn, là một thiết bị phát tín hiệu ánh sáng thường được bắn lên cao vì thế chúng có thể được nhìn thấy từ khoảng cách lớn hơn nhiều so với pháo sáng cầm tay (lên đến 40km/25 dặm hoặc tương đương trong tầm nhìn tốt).",
+              "vanTay": "256875bae55cd5e5ca89bcfd8a828f60e09db12a79bc5936216a50a75184d938"
+            },
+            {
+              "idCau": "sen:36049040:1#2",
+              "trich": "Nó được sử dụng để báo hiệu vị trí chính xác và được thiết kế để cầm được bằng tay, được đặt trên mặt đất hoặc thả xuống biển để tạo ra những chùm khói khổng lồ đầy màu sắc (thường là cam hoặc đỏ).\n(Nguồn: Phi-líp-pin)",
+              "vanTay": "cdcfbb8de043cbe0f96a79160729388cbe0989ad5a3a842e2d3fd877c368ed1b"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:36049090",
+          "maSo": "36049090",
+          "lyDo": "Loại trừ 3604.90.90 (Loại khác) vì hàng hóa đã khớp dòng định danh cụ thể 3604.90.50.",
+          "canCu": [
+            {
+              "idCau": "bieu:36049050#1",
+              "trich": "- - Pháo thăng thiên (SEN)",
+              "vanTay": "b2c9350f99f2651b5ac235f7eeb32cdd73d6e329003dacf4e885049e2acc84e1"
+            },
+            {
+              "idCau": "bieu:36049090#1",
+              "trich": "- - Loại khác",
+              "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:36049050#1",
+          "trich": "- - Pháo thăng thiên (SEN)",
+          "vanTay": "b2c9350f99f2651b5ac235f7eeb32cdd73d6e329003dacf4e885049e2acc84e1"
+        },
+        {
+          "idCau": "sen:36049050:1#1",
+          "trich": "3604.90.50\nPHÁO THĂNG THIÊN\nPháo thăng thiên, cũng được gọi là pháo cứu nạn, là một thiết bị phát tín hiệu ánh sáng thường được bắn lên cao vì thế chúng có thể được nhìn thấy từ khoảng cách lớn hơn nhiều so với pháo sáng cầm tay (lên đến 40km/25 dặm hoặc tương đương trong tầm nhìn tốt).",
+          "vanTay": "256875bae55cd5e5ca89bcfd8a828f60e09db12a79bc5936216a50a75184d938"
+        },
+        {
+          "idCau": "sen:36049050:1#2",
+          "trich": "Loại đơn giản nhất giống như pháo hoa, có hai \"bộ phận\" (stages) (các phần đốt nổ riêng biệt) và nằm hoàn toàn bên trong.",
+          "vanTay": "f36db7ff0c366476efcb051c3808cb51313f64f4d908091c782bf2d95ef6b1ee"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:36049090",
+      "maSo": "36049090",
+      "cap": 8,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Đủ điều kiện xác định là các sản phẩm pháo khác thuộc 3604.90 sau khi đã loại trừ pháo hoa nhỏ/kíp nổ đồ chơi (3604.90.20), pháo hiệu (3604.90.40) và pháo thăng thiên (3604.90.50).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:3604:8101",
+        "hs:bieu:360490:8101",
+        "hs:bieu:36049090:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:36049020",
+          "maSo": "36049020",
+          "lyDo": "Loại trừ 3604.90.20 vì hàng hóa không phải là pháo hoa nhỏ và kíp nổ dùng làm đồ chơi.",
+          "canCu": [
+            {
+              "idCau": "bieu:36049020#1",
+              "trich": "- - Pháo hoa nhỏ và kíp nổ dùng làm đồ chơi",
+              "vanTay": "097a2db1f4df889ed4628b9a8e185d810ee67f3bb6afaa9de050ab62e91176b3"
+            },
+            {
+              "idCau": "bieu:36049090#1",
+              "trich": "- - Loại khác",
+              "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:36049040",
+          "maSo": "36049040",
+          "lyDo": "Loại trừ 3604.90.40 vì hàng hóa không phải là pháo hiệu theo định nghĩa SEN.",
+          "canCu": [
+            {
+              "idCau": "bieu:36049040#1",
+              "trich": "- - Pháo hiệu (SEN)",
+              "vanTay": "d14d12afb99af1be2105daa4646818f8b8c813cf143758d0cd1b4d79177035dd"
+            },
+            {
+              "idCau": "bieu:36049090#1",
+              "trich": "- - Loại khác",
+              "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:36049050",
+          "maSo": "36049050",
+          "lyDo": "Loại trừ 3604.90.50 vì hàng hóa không phải là pháo thăng thiên theo định nghĩa SEN.",
+          "canCu": [
+            {
+              "idCau": "bieu:36049050#1",
+              "trich": "- - Pháo thăng thiên (SEN)",
+              "vanTay": "b2c9350f99f2651b5ac235f7eeb32cdd73d6e329003dacf4e885049e2acc84e1"
+            },
+            {
+              "idCau": "bieu:36049090#1",
+              "trich": "- - Loại khác",
+              "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:36049090#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        },
+        {
+          "idCau": "nhom:3604:ct:7#1",
+          "trich": "(b) Những dụng cụ dùng trong nông nghiệp hoặc công nghiệp, như pháo chống mưa đá (anti - hail rocket), cát tút chống mưa đá (anti - hail cartridges), thiết bị tạo khói dùng trong nông nghiệp, đèn chớp dùng để đuổi động vật, và thiết bị tạo khói để kiểm tra lỗ rò trong đường ống.",
+          "vanTay": "b22a79bb30984d0ab3ec7feb72a0a001b9e5e5c2913cbc8c3db5bd5cc7a546e6"
+        },
+        {
+          "idCau": "nhom:3604:ct:8#1",
+          "trich": "Nhóm này cũng bao gồm các thiết bị phát sáng khác không được miêu tả cụ thể ở các nhóm trước (ví dụ, pháo cứu đắm, dây nổ phủ chì dùng để cắt không dùng để truyền nổ).",
+          "vanTay": "fdb2b53cad8738565529f215f5763a1e7928f516f1e809114dc549a28032f82e"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

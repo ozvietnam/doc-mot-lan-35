@@ -1,0 +1,357 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "3804",
+    "nut": "bieu:3804",
+    "chuong": "38",
+    "ten": "Dung dịch kiềm thải ra trong quá trình sản xuất bột giấy từ gỗ, đã hoặc chưa cô đặc, khử đường hoặc xử lý hóa học, kể cả lignin sulphonates, nhưng trừ dầu tall thuộc nhóm 38.03",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "c3c13db51ccdd1693057c14585eb6d5d65a484ff2c042dbfeb58c23e8ddc0ef7",
+    "canCu": [
+      {
+        "idCau": "bieu:3804#1",
+        "trich": "Dung dịch kiềm thải ra trong quá trình sản xuất bột giấy từ gỗ, đã hoặc chưa cô đặc, khử đường hoặc xử lý hóa học, kể cả lignin sulphonates, nhưng trừ dầu tall thuộc nhóm 38.03",
+        "vanTay": "77b4d8a95fd747f64641f85ec0fbdbb21aa141d7af108c37d24611de0da931d3"
+      },
+      {
+        "idCau": "nhom:3804:ct:1#1",
+        "trich": "Nhóm này bao gồm :",
+        "vanTay": "14af2fb83ffd19fbb543c3e65f35aa39e9f86f0dc6c76763eb8a71f4c679e1d3"
+      },
+      {
+        "idCau": "nhom:3804:ct:2#1",
+        "trich": "(1) Dung dịch kiềm thải ra từ quá trình sản xuất bột giấy từ gỗ do quá trình sulphite, đã hoặc chưa cô đặc, khử đường hoặc xử lý hóa học.",
+        "vanTay": "5be8f234a55f5c13072f8aa3b5695f80dae3bd19cfa08a612590450ca112624d"
+      },
+      {
+        "idCau": "nhom:3804:ct:4#1",
+        "trich": "Nhóm này cũng bao gồm các lignin sulphonate, thường thu được bằng cách kết tủa dung dịch kiềm sulphite.",
+        "vanTay": "8859529791dc4587a8b9ad21e24f02f26cd0a68ddc5657e017032e5f0368243e"
+      },
+      {
+        "idCau": "nhom:3804:ct:5#1",
+        "trich": "(2) Dung dịch kiềm thải ra từ quá trình sản xuất bột giấy từ gỗ do quá trình soda hoặc sulphate hóa, đã hoặc chưa cô đặc, khử đường hoặc xử lý hóa học (kể cả lượng bọt mà tạo thành trên bề mặt các dung dịch kiềm này trong bể lắng).",
+        "vanTay": "940371f26ad4834a7e6adb1ff966844d8b558f8cd692404dda8fc9bc8d3626b2"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Dung dịch kiềm thải ra trong quá trình sản xuất bột giấy từ gỗ (theo phương pháp sulphite, soda hoặc sulphate), đã hoặc chưa cô đặc, khử đường hoặc xử lý hóa học, kể cả lignin sulphonates, nhưng trừ dầu tall thuộc nhóm 38.03.",
+        "canCu": [
+          {
+            "idCau": "bieu:3804#1",
+            "trich": "Dung dịch kiềm thải ra trong quá trình sản xuất bột giấy từ gỗ, đã hoặc chưa cô đặc, khử đường hoặc xử lý hóa học, kể cả lignin sulphonates, nhưng trừ dầu tall thuộc nhóm 38.03",
+            "vanTay": "77b4d8a95fd747f64641f85ec0fbdbb21aa141d7af108c37d24611de0da931d3"
+          },
+          {
+            "idCau": "nhom:3804:ct:1#1",
+            "trich": "Nhóm này bao gồm :",
+            "vanTay": "14af2fb83ffd19fbb543c3e65f35aa39e9f86f0dc6c76763eb8a71f4c679e1d3"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Natri hydroxit (NaOH) thu hồi (nhóm 28.15).",
+        "dich": "bieu:2815",
+        "canCu": [
+          {
+            "idCau": "nhom:3804:ct:7#1",
+            "trich": "(a) NaOH (nhóm 28.15)",
+            "vanTay": "5234ccf9ae611735678b5170ac52a5a3a49f67140e3c662f8ef5707804cb3373"
+          }
+        ]
+      },
+      {
+        "moTa": "Dầu tall thuộc nhóm 38.03 và hắc ín sulphat thuộc nhóm 38.07.",
+        "dich": "bieu:3803",
+        "canCu": [
+          {
+            "idCau": "nhom:3804:ct:8#1",
+            "trich": "(b) Dầu tall (nhóm 38.03).",
+            "vanTay": "b3208b8123a06728c87b39c29b8c7be8d983309e29b931a63883232d85ab2341"
+          },
+          {
+            "idCau": "nhom:3804:ct:9#1",
+            "trich": "(c) Hắc ín sulphat (hắc ín của dầu tall) (nhóm 38.07).",
+            "vanTay": "646b631bb3389247b6114b96bbb17d514233efb5c13a263f0984ac3fbddcc27b"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [],
+    "khongCanhTranh": [],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:3804",
+        "truc": "Phân nhánh cấp dưới của bieu:3804 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:380400"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:380400#1",
+            "trich": "Dung dịch kiềm thải ra trong quá trình sản xuất bột giấy từ gỗ, đã hoặc chưa cô đặc, khử đường hoặc xử lý hóa học, kể cả lignin sulphonates, nhưng trừ dầu tall thuộc nhóm 38.03",
+            "vanTay": "77b4d8a95fd747f64641f85ec0fbdbb21aa141d7af108c37d24611de0da931d3"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:380400",
+        "truc": "Phân nhánh cấp dưới của bieu:380400 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38040010",
+          "bieu:38040020",
+          "bieu:38040090"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38040010#1",
+            "trich": "- Dung dịch kiềm sulphit cô đặc",
+            "vanTay": "06f57783a6246001c8c2e506e25e4213f18f4ccc570fc7fc04d59587777719e2"
+          },
+          {
+            "idCau": "bieu:38040020#1",
+            "trich": "- Chất kết dính calcium lignin sulphonates (Ca2LS) được dùng trong sản xuất gạch chịu lửa",
+            "vanTay": "f742cab95ec4424c91608503e7de5215d2f610042b8211e6c0ef9e3a21e94b1a"
+          },
+          {
+            "idCau": "bieu:38040090#1",
+            "trich": "- Loại khác",
+            "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:3804:8101",
+      "nut": "bieu:3804",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38",
+      "daTri": false,
+      "tap": [
+        "Dung dịch kiềm thải ra trong quá trình sản xuất bột giấy từ gỗ, đã hoặc chưa cô đặc, khử đường hoặc xử lý hóa học, kể cả lignin sulphonates, nhưng trừ dầu tall thuộc nhóm 38.03"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Dung dịch kiềm thải ra trong quá trình sản xuất bột giấy từ gỗ, đã hoặc chưa cô đặc, khử đường hoặc xử lý hóa học, kể cả lignin sulphonates, nhưng trừ dầu tall thuộc nhóm 38.03\" tại bieu:3804 không?",
+      "nguon": "bieu:3804#1",
+      "trich": "Dung dịch kiềm thải ra trong quá trình sản xuất bột giấy từ gỗ, đã hoặc chưa cô đặc, khử đường hoặc xử lý hóa học, kể cả lignin sulphonates, nhưng trừ dầu tall thuộc nhóm 38.03",
+      "vanTay": "77b4d8a95fd747f64641f85ec0fbdbb21aa141d7af108c37d24611de0da931d3"
+    },
+    {
+      "id": "hs:bieu:380400:8101",
+      "nut": "bieu:380400",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3804",
+      "daTri": false,
+      "tap": [
+        "Dung dịch kiềm thải ra trong quá trình sản xuất bột giấy từ gỗ, đã hoặc chưa cô đặc, khử đường hoặc xử lý hóa học, kể cả lignin sulphonates, nhưng trừ dầu tall thuộc nhóm 38.03"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Dung dịch kiềm thải ra trong quá trình sản xuất bột giấy từ gỗ, đã hoặc chưa cô đặc, khử đường hoặc xử lý hóa học, kể cả lignin sulphonates, nhưng trừ dầu tall thuộc nhóm 38.03\" tại bieu:380400 không?",
+      "nguon": "bieu:380400#1",
+      "trich": "Dung dịch kiềm thải ra trong quá trình sản xuất bột giấy từ gỗ, đã hoặc chưa cô đặc, khử đường hoặc xử lý hóa học, kể cả lignin sulphonates, nhưng trừ dầu tall thuộc nhóm 38.03",
+      "vanTay": "77b4d8a95fd747f64641f85ec0fbdbb21aa141d7af108c37d24611de0da931d3"
+    },
+    {
+      "id": "hs:bieu:38040010:8101",
+      "nut": "bieu:38040010",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_380400",
+      "daTri": false,
+      "tap": [
+        "Dung dịch kiềm sulphit cô đặc"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Dung dịch kiềm sulphit cô đặc\" tại bieu:38040010 không?",
+      "nguon": "bieu:38040010#1",
+      "trich": "- Dung dịch kiềm sulphit cô đặc",
+      "vanTay": "06f57783a6246001c8c2e506e25e4213f18f4ccc570fc7fc04d59587777719e2"
+    },
+    {
+      "id": "hs:bieu:38040020:8101",
+      "nut": "bieu:38040020",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_380400",
+      "daTri": false,
+      "tap": [
+        "Chất kết dính calcium lignin sulphonates (Ca2LS) được dùng trong sản xuất gạch chịu lửa"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chất kết dính calcium lignin sulphonates (Ca2LS) được dùng trong sản xuất gạch chịu lửa\" tại bieu:38040020 không?",
+      "nguon": "bieu:38040020#1",
+      "trich": "- Chất kết dính calcium lignin sulphonates (Ca2LS) được dùng trong sản xuất gạch chịu lửa",
+      "vanTay": "f742cab95ec4424c91608503e7de5215d2f610042b8211e6c0ef9e3a21e94b1a"
+    },
+    {
+      "id": "hs:bieu:38040090:8101",
+      "nut": "bieu:38040090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_380400",
+      "daTri": false,
+      "tap": [
+        "Dung dịch kiềm sulphit cô đặc"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Dung dịch kiềm sulphit cô đặc\" (bị loại trừ khỏi nhánh Loại khác bieu:38040090) không?",
+      "nguon": "bieu:38040010#1",
+      "trich": "- Dung dịch kiềm sulphit cô đặc",
+      "vanTay": "06f57783a6246001c8c2e506e25e4213f18f4ccc570fc7fc04d59587777719e2"
+    },
+    {
+      "id": "hs:bieu:38040090:8102",
+      "nut": "bieu:38040090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_380400",
+      "daTri": false,
+      "tap": [
+        "Chất kết dính calcium lignin sulphonates (Ca2LS) được dùng trong sản xuất gạch chịu lửa"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Chất kết dính calcium lignin sulphonates (Ca2LS) được dùng trong sản xuất gạch chịu lửa\" (bị loại trừ khỏi nhánh Loại khác bieu:38040090) không?",
+      "nguon": "bieu:38040020#1",
+      "trich": "- Chất kết dính calcium lignin sulphonates (Ca2LS) được dùng trong sản xuất gạch chịu lửa",
+      "vanTay": "f742cab95ec4424c91608503e7de5215d2f610042b8211e6c0ef9e3a21e94b1a"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:380400",
+      "maSo": "380400",
+      "cap": 6,
+      "ten": "Dung dịch kiềm thải ra trong quá trình sản xuất bột giấy từ gỗ, đã hoặc chưa cô đặc, khử đường hoặc xử lý hóa học, kể cả lignin sulphonates, nhưng trừ dầu tall thuộc nhóm 38.03",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3804 thỏa mãn trực tiếp mô tả của mã 380400: Dung dịch kiềm thải ra trong quá trình sản xuất bột giấy từ gỗ, đã hoặc chưa cô đặc, khử đường hoặc xử lý hóa học, kể cả lignin sulphonates, nhưng trừ dầu tall thuộc nhóm 38.03.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:380400:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:380400#1",
+          "trich": "Dung dịch kiềm thải ra trong quá trình sản xuất bột giấy từ gỗ, đã hoặc chưa cô đặc, khử đường hoặc xử lý hóa học, kể cả lignin sulphonates, nhưng trừ dầu tall thuộc nhóm 38.03",
+          "vanTay": "77b4d8a95fd747f64641f85ec0fbdbb21aa141d7af108c37d24611de0da931d3"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:38040010",
+      "maSo": "38040010",
+      "cap": 8,
+      "ten": "- Dung dịch kiềm sulphit cô đặc",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3804 thỏa mãn trực tiếp mô tả của mã 38040010: Dung dịch kiềm sulphit cô đặc.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38040010:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38040010#1",
+          "trich": "- Dung dịch kiềm sulphit cô đặc",
+          "vanTay": "06f57783a6246001c8c2e506e25e4213f18f4ccc570fc7fc04d59587777719e2"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38040020",
+      "maSo": "38040020",
+      "cap": 8,
+      "ten": "- Chất kết dính calcium lignin sulphonates (Ca2LS) được dùng trong sản xuất gạch chịu lửa",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3804 thỏa mãn trực tiếp mô tả của mã 38040020: Chất kết dính calcium lignin sulphonates (Ca2LS) được dùng trong sản xuất gạch chịu lửa.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38040020:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38040020#1",
+          "trich": "- Chất kết dính calcium lignin sulphonates (Ca2LS) được dùng trong sản xuất gạch chịu lửa",
+          "vanTay": "f742cab95ec4424c91608503e7de5215d2f610042b8211e6c0ef9e3a21e94b1a"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38040090",
+      "maSo": "38040090",
+      "cap": 8,
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (38040090) cho các sản phẩm thuộc bieu:380400 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38040090:8101",
+        "hs:bieu:38040090:8102"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:38040010",
+          "maSo": "38040010",
+          "lyDo": "Không thuộc loại: Dung dịch kiềm sulphit cô đặc",
+          "canCu": [
+            {
+              "idCau": "bieu:38040010#1",
+              "trich": "- Dung dịch kiềm sulphit cô đặc",
+              "vanTay": "06f57783a6246001c8c2e506e25e4213f18f4ccc570fc7fc04d59587777719e2"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:38040020",
+          "maSo": "38040020",
+          "lyDo": "Không thuộc loại: Chất kết dính calcium lignin sulphonates (Ca2LS) được dùng trong sản xuất gạch chịu lửa",
+          "canCu": [
+            {
+              "idCau": "bieu:38040020#1",
+              "trich": "- Chất kết dính calcium lignin sulphonates (Ca2LS) được dùng trong sản xuất gạch chịu lửa",
+              "vanTay": "f742cab95ec4424c91608503e7de5215d2f610042b8211e6c0ef9e3a21e94b1a"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:38040090#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

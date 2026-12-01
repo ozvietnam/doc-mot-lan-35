@@ -1,0 +1,671 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "3815",
+    "nut": "bieu:3815",
+    "chuong": "38",
+    "ten": "Các chất khơi mào phản ứng, các chất xúc tiến phản ứng và các chế phẩm xúc tác, chưa được chi tiết hoặc ghi ở nơi khác",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "090dfe0d7234ee7c96b6cf547e3ef4779532857d395050d758d84fdfb27c6df8",
+    "canCu": [
+      {
+        "idCau": "bieu:3815#1",
+        "trich": "Các chất khơi mào phản ứng, các chất xúc tiến phản ứng và các chế phẩm xúc tác, chưa được chi tiết hoặc ghi ở nơi khác",
+        "vanTay": "367385765e9107e1fece50924754b71c1858962b97eca71d0fc063f9e50f63da"
+      },
+      {
+        "idCau": "chuong:38:cg:1:f#1",
+        "trich": "(f) Chất xúc tác đã qua sử dụng của loại dùng cho tách kim loại cơ bản hoặc dùng cho sản xuất các hợp chất hóa học của kim loại cơ bản (nhóm 26.20), chất xúc tác đã qua sử dụng của loại dùng chủ yếu cho việc thu hồi kim loại quý (nhóm 71.12) hoặc chất xúc tác gồm các kim loại hoặc các hợp kim kim loại ở dạng, ví dụ, dạng bột mịn hoặc dạng lưới dệt (Phần XIV hoặc XV).",
+        "vanTay": "6fc79ba414173792ffd237e7c7dc195937c0e7ac514bb8e53f6200056087a8db"
+      },
+      {
+        "idCau": "nhom:3815:ct:2#1",
+        "trich": "Phần lớn các chế phẩm này thuộc hai nhóm.",
+        "vanTay": "ffacd9f55a4d3b520cf1de54e1fb27c84d2fec7c15cc8652bbe4de97c4654cf6"
+      },
+      {
+        "idCau": "nhom:3815:ct:3#1",
+        "trich": "(a) Nhóm thứ nhất, nhìn chung, gồm một hoặc nhiều chất hoạt động được lắng trên một chất nền (được gọi là “chất xúc tác có nền”) hoặc các hỗn hợp có thành phần cơ bản là các chất hoạt động.",
+        "vanTay": "df0d7a3545a5369159784b2de6cd7a53a6194adbfc6d8a8fadbb79d5da657e38"
+      },
+      {
+        "idCau": "nhom:3815:ct:4#1",
+        "trich": "(b) Các chế phẩm thuộc nhóm thứ hai là các hỗn hợp với thành phần cơ bản là hợp chất mà tính chất và tỷ lệ của chúng là khác nhau tùy theo phản ứng hóa học bị xúc tác.",
+        "vanTay": "c75d11b5b8f43169d2f40011eb282378c205ff8f3737316bbfaf0857bafcdc9b"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Các chất khơi mào phản ứng, các chất xúc tiến phản ứng và các chế phẩm xúc tác (chất xúc tác có nền và các hỗn hợp chế phẩm xúc tác), chưa được chi tiết hoặc ghi ở nơi khác.",
+        "canCu": [
+          {
+            "idCau": "bieu:3815#1",
+            "trich": "Các chất khơi mào phản ứng, các chất xúc tiến phản ứng và các chế phẩm xúc tác, chưa được chi tiết hoặc ghi ở nơi khác",
+            "vanTay": "367385765e9107e1fece50924754b71c1858962b97eca71d0fc063f9e50f63da"
+          },
+          {
+            "idCau": "chuong:38:cg:1:f#1",
+            "trich": "(f) Chất xúc tác đã qua sử dụng của loại dùng cho tách kim loại cơ bản hoặc dùng cho sản xuất các hợp chất hóa học của kim loại cơ bản (nhóm 26.20), chất xúc tác đã qua sử dụng của loại dùng chủ yếu cho việc thu hồi kim loại quý (nhóm 71.12) hoặc chất xúc tác gồm các kim loại hoặc các hợp kim kim loại ở dạng, ví dụ, dạng bột mịn hoặc dạng lưới dệt (Phần XIV hoặc XV).",
+            "vanTay": "6fc79ba414173792ffd237e7c7dc195937c0e7ac514bb8e53f6200056087a8db"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Chất xúc tác đã qua sử dụng dùng cho tách kim loại cơ bản (nhóm 26.20) hoặc dùng chủ yếu để thu hồi kim loại quý (nhóm 71.12).",
+        "dich": "bieu:7112",
+        "canCu": [
+          {
+            "idCau": "chuong:38:cg:1:f#1",
+            "trich": "(f) Chất xúc tác đã qua sử dụng của loại dùng cho tách kim loại cơ bản hoặc dùng cho sản xuất các hợp chất hóa học của kim loại cơ bản (nhóm 26.20), chất xúc tác đã qua sử dụng của loại dùng chủ yếu cho việc thu hồi kim loại quý (nhóm 71.12) hoặc chất xúc tác gồm các kim loại hoặc các hợp kim kim loại ở dạng, ví dụ, dạng bột mịn hoặc dạng lưới dệt (Phần XIV hoặc XV).",
+            "vanTay": "6fc79ba414173792ffd237e7c7dc195937c0e7ac514bb8e53f6200056087a8db"
+          }
+        ]
+      },
+      {
+        "moTa": "Các chất xúc tác chỉ bao gồm kim loại hoặc hợp kim ở dạng bột mịn, dạng lưới dệt (Phần XIV hoặc XV); các hợp chất xác định về mặt hóa học riêng biệt (Chương 28, 29).",
+        "dich": "chuong:71",
+        "canCu": [
+          {
+            "idCau": "chuong:38:cg:1:f#1",
+            "trich": "(f) Chất xúc tác đã qua sử dụng của loại dùng cho tách kim loại cơ bản hoặc dùng cho sản xuất các hợp chất hóa học của kim loại cơ bản (nhóm 26.20), chất xúc tác đã qua sử dụng của loại dùng chủ yếu cho việc thu hồi kim loại quý (nhóm 71.12) hoặc chất xúc tác gồm các kim loại hoặc các hợp kim kim loại ở dạng, ví dụ, dạng bột mịn hoặc dạng lưới dệt (Phần XIV hoặc XV).",
+            "vanTay": "6fc79ba414173792ffd237e7c7dc195937c0e7ac514bb8e53f6200056087a8db"
+          },
+          {
+            "idCau": "nhom:3815:ct:12#1",
+            "trich": "(c) Các chất xúc tác chỉ bao gồm kim loại hoặc hợp kim ở dạng bột mịn, dạng lưới dệt,... (Phần XIV hoặc XV).",
+            "vanTay": "d3911f9eb66fa6c941115e4ff0fd896112e5f82ff5bea9acb06524c41f37da7e"
+          }
+        ]
+      },
+      {
+        "moTa": "Các chất xúc tiến lưu hóa cao su đã điều chế thuộc nhóm 38.12.",
+        "dich": "bieu:3812",
+        "canCu": [
+          {
+            "idCau": "nhom:3815:ct:13#1",
+            "trich": "(d) Các chất xúc tác cao su đã được điều chế để sử dụng trong quá trình lưu hóa cao su (nhóm 38.12).",
+            "vanTay": "529a8ec3d6b579f7af82994c736c2d8d03cdab292768e5bd6c044eae936bcaad"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "7112",
+        "tenNhom": "Phế liệu và mảnh vụn của kim loại quý hoặc kim loại dát phủ kim loại quý; phế liệu và mảnh vụn khác chứa kim loại quý hoặc các hợp chất kim loại quý, loại sử dụng chủ yếu cho việc thu hồi kim loại quý trừ hàng hóa thuộc nhóm 85.49",
+        "phanRanh": "Nhóm 38.15 bao gồm: Các chất khơi mào phản ứng, các chất xúc tiến phản ứng và các chế phẩm xúc tác, chưa được chi tiết hoặc ghi ở nơi khác; phân biệt với nhóm 71.12 (Phế liệu và mảnh vụn của kim loại quý hoặc kim loại dát phủ kim loại quý; phế liệu và mảnh vụn khác chứa kim loại quý hoặc các hợp chất kim loại quý, loại sử dụng chủ yếu cho việc thu hồi kim loại quý trừ hàng hóa thuộc nhóm 85.49) theo bản chất hóa học, mức độ chế biến/pha trộn, tỷ lệ thành phần hoặc quy tắc ưu tiên tại Chú giải Phần VI và Chú giải Chương 38.",
+        "canCu": [
+          {
+            "idCau": "bieu:3815#1",
+            "trich": "Các chất khơi mào phản ứng, các chất xúc tiến phản ứng và các chế phẩm xúc tác, chưa được chi tiết hoặc ghi ở nơi khác",
+            "vanTay": "367385765e9107e1fece50924754b71c1858962b97eca71d0fc063f9e50f63da"
+          },
+          {
+            "idCau": "bieu:7112#1",
+            "trich": "Phế liệu và mảnh vụn của kim loại quý hoặc kim loại dát phủ kim loại quý; phế liệu và mảnh vụn khác chứa kim loại quý hoặc các hợp chất kim loại quý, loại sử dụng chủ yếu cho việc thu hồi kim loại quý trừ hàng hóa thuộc nhóm 85.49",
+            "vanTay": "14da0dc50331f5266961c638f9ea1e85620387a9c9c553fc09aec0cc2993c884"
+          }
+        ]
+      },
+      {
+        "nhom": "3811",
+        "tenNhom": "Chế phẩm chống kích nổ, chất ức chế quá trình oxy hóa, chất chống dính, chất làm tăng độ nhớt, chế phẩm chống ăn mòn và các chất phụ gia đã điều chế khác, dùng cho dầu khoáng (kể cả xăng) hoặc cho các loại chất lỏng dùng như dầu khoáng",
+        "phanRanh": "Nhóm 38.15 bao gồm: Các chất khơi mào phản ứng, các chất xúc tiến phản ứng và các chế phẩm xúc tác, chưa được chi tiết hoặc ghi ở nơi khác; phân biệt với nhóm 38.11 (Chế phẩm chống kích nổ, chất ức chế quá trình oxy hóa, chất chống dính, chất làm tăng độ nhớt, chế phẩm chống ăn mòn và các chất phụ gia đã điều chế khác, dùng cho dầu khoáng (kể cả xăng) hoặc cho các loại chất lỏng dùng như dầu khoáng) theo bản chất hóa học, mức độ chế biến/pha trộn, tỷ lệ thành phần hoặc quy tắc ưu tiên tại Chú giải Phần VI và Chú giải Chương 38.",
+        "canCu": [
+          {
+            "idCau": "bieu:3815#1",
+            "trich": "Các chất khơi mào phản ứng, các chất xúc tiến phản ứng và các chế phẩm xúc tác, chưa được chi tiết hoặc ghi ở nơi khác",
+            "vanTay": "367385765e9107e1fece50924754b71c1858962b97eca71d0fc063f9e50f63da"
+          },
+          {
+            "idCau": "bieu:3811#1",
+            "trich": "Chế phẩm chống kích nổ, chất ức chế quá trình oxy hóa, chất chống dính, chất làm tăng độ nhớt, chế phẩm chống ăn mòn và các chất phụ gia đã điều chế khác, dùng cho dầu khoáng (kể cả xăng) hoặc cho các loại chất lỏng dùng như dầu khoáng",
+            "vanTay": "c8b17f4e9985611bd214d01d02e7a5923f74514a6f5d98ed0434661c3eba0735"
+          }
+        ]
+      },
+      {
+        "nhom": "3812",
+        "tenNhom": "Hỗn hợp xúc tiến lưu hóa cao su đã điều chế; các hợp chất hóa dẻo cao su hoặc plastic, chưa được chi tiết hoặc ghi ở nơi khác; các chế phẩm chống oxy hóa và các hợp chất khác làm ổn định cao su hoặc plastic",
+        "phanRanh": "Nhóm 38.15 bao gồm: Các chất khơi mào phản ứng, các chất xúc tiến phản ứng và các chế phẩm xúc tác, chưa được chi tiết hoặc ghi ở nơi khác; phân biệt với nhóm 38.12 (Hỗn hợp xúc tiến lưu hóa cao su đã điều chế; các hợp chất hóa dẻo cao su hoặc plastic, chưa được chi tiết hoặc ghi ở nơi khác; các chế phẩm chống oxy hóa và các hợp chất khác làm ổn định cao su hoặc plastic) theo bản chất hóa học, mức độ chế biến/pha trộn, tỷ lệ thành phần hoặc quy tắc ưu tiên tại Chú giải Phần VI và Chú giải Chương 38.",
+        "canCu": [
+          {
+            "idCau": "bieu:3815#1",
+            "trich": "Các chất khơi mào phản ứng, các chất xúc tiến phản ứng và các chế phẩm xúc tác, chưa được chi tiết hoặc ghi ở nơi khác",
+            "vanTay": "367385765e9107e1fece50924754b71c1858962b97eca71d0fc063f9e50f63da"
+          },
+          {
+            "idCau": "bieu:3812#1",
+            "trich": "Hỗn hợp xúc tiến lưu hóa cao su đã điều chế; các hợp chất hóa dẻo cao su hoặc plastic, chưa được chi tiết hoặc ghi ở nơi khác; các chế phẩm chống oxy hóa và các hợp chất khác làm ổn định cao su hoặc plastic",
+            "vanTay": "c0914aa5a2c1d16c49f691673492f92dbb9f1777e6ebded4bd4d0732b64e9cad"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [
+      {
+        "nhom": "3204",
+        "tenNhom": "Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học",
+        "lyDo": "Nhóm 3204 (Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học) có bản chất hàng hóa và phạm vi định danh khác biệt rõ rệt với nhóm 3815 (Các chất khơi mào phản ứng, các chất xúc tiến phản ứng và các chế phẩm xúc tác, chưa được chi tiết hoặc ghi ở nơi khác), chỉ trùng từ khóa bề mặt trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:3815#1",
+            "trich": "Các chất khơi mào phản ứng, các chất xúc tiến phản ứng và các chế phẩm xúc tác, chưa được chi tiết hoặc ghi ở nơi khác",
+            "vanTay": "367385765e9107e1fece50924754b71c1858962b97eca71d0fc063f9e50f63da"
+          },
+          {
+            "idCau": "bieu:3204#1",
+            "trich": "Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học",
+            "vanTay": "f910e7d099b8896045e03c531587b7157b4172f1e7685d7a4f58a93366bed231"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:3815",
+        "truc": "Phân nhánh cấp dưới của bieu:3815 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38151",
+          "bieu:381590"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38151#1",
+            "trich": "- Chất xúc tác có nền:",
+            "vanTay": "76b58f56bf03dd2f22067d9709b7e2ecdbe83ad30f0b279f3791d71e4162db83"
+          },
+          {
+            "idCau": "bieu:381590#1",
+            "trich": "- Loại khác",
+            "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:38151",
+        "truc": "Phân nhánh cấp dưới của bieu:38151 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:381511",
+          "bieu:381512",
+          "bieu:381519"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:381511#1",
+            "trich": "- - Chứa niken hoặc hợp chất niken như chất hoạt tính",
+            "vanTay": "ac423ad10fb2e582b8a12da7bae43c80fa94cc2a37467e01bd3b9a648d183b08"
+          },
+          {
+            "idCau": "bieu:381512#1",
+            "trich": "- - Chứa kim loại quý hoặc hợp chất kim loại quý như chất hoạt tính",
+            "vanTay": "9cb5e6f67b8deaaa49e4936d116066f280b717c47c0ddb467926fdf3c63ea618"
+          },
+          {
+            "idCau": "bieu:381519#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:381511",
+        "truc": "Phân nhánh cấp dưới của bieu:381511 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38151100"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38151100#1",
+            "trich": "- - Chứa niken hoặc hợp chất niken như chất hoạt tính",
+            "vanTay": "ac423ad10fb2e582b8a12da7bae43c80fa94cc2a37467e01bd3b9a648d183b08"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:381512",
+        "truc": "Phân nhánh cấp dưới của bieu:381512 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38151200"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38151200#1",
+            "trich": "- - Chứa kim loại quý hoặc hợp chất kim loại quý như chất hoạt tính",
+            "vanTay": "9cb5e6f67b8deaaa49e4936d116066f280b717c47c0ddb467926fdf3c63ea618"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:381519",
+        "truc": "Phân nhánh cấp dưới của bieu:381519 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38151900"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38151900#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:381590",
+        "truc": "Phân nhánh cấp dưới của bieu:381590 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38159000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38159000#1",
+            "trich": "- Loại khác",
+            "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:3815:8101",
+      "nut": "bieu:3815",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38",
+      "daTri": false,
+      "tap": [
+        "Các chất khơi mào phản ứng, các chất xúc tiến phản ứng và các chế phẩm xúc tác, chưa được chi tiết hoặc ghi ở nơi khác"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Các chất khơi mào phản ứng, các chất xúc tiến phản ứng và các chế phẩm xúc tác, chưa được chi tiết hoặc ghi ở nơi khác\" tại bieu:3815 không?",
+      "nguon": "bieu:3815#1",
+      "trich": "Các chất khơi mào phản ứng, các chất xúc tiến phản ứng và các chế phẩm xúc tác, chưa được chi tiết hoặc ghi ở nơi khác",
+      "vanTay": "367385765e9107e1fece50924754b71c1858962b97eca71d0fc063f9e50f63da"
+    },
+    {
+      "id": "hs:bieu:38151:8101",
+      "nut": "bieu:38151",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3815",
+      "daTri": false,
+      "tap": [
+        "Chất xúc tác có nền"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chất xúc tác có nền\" tại bieu:38151 không?",
+      "nguon": "bieu:38151#1",
+      "trich": "- Chất xúc tác có nền:",
+      "vanTay": "76b58f56bf03dd2f22067d9709b7e2ecdbe83ad30f0b279f3791d71e4162db83"
+    },
+    {
+      "id": "hs:bieu:381511:8101",
+      "nut": "bieu:381511",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38151",
+      "daTri": false,
+      "tap": [
+        "Chứa niken hoặc hợp chất niken như chất hoạt tính"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chứa niken hoặc hợp chất niken như chất hoạt tính\" tại bieu:381511 không?",
+      "nguon": "bieu:381511#1",
+      "trich": "- - Chứa niken hoặc hợp chất niken như chất hoạt tính",
+      "vanTay": "ac423ad10fb2e582b8a12da7bae43c80fa94cc2a37467e01bd3b9a648d183b08"
+    },
+    {
+      "id": "hs:bieu:38151100:8101",
+      "nut": "bieu:38151100",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_381511",
+      "daTri": false,
+      "tap": [
+        "Chứa niken hoặc hợp chất niken như chất hoạt tính"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chứa niken hoặc hợp chất niken như chất hoạt tính\" tại bieu:38151100 không?",
+      "nguon": "bieu:38151100#1",
+      "trich": "- - Chứa niken hoặc hợp chất niken như chất hoạt tính",
+      "vanTay": "ac423ad10fb2e582b8a12da7bae43c80fa94cc2a37467e01bd3b9a648d183b08"
+    },
+    {
+      "id": "hs:bieu:381512:8101",
+      "nut": "bieu:381512",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38151",
+      "daTri": false,
+      "tap": [
+        "Chứa kim loại quý hoặc hợp chất kim loại quý như chất hoạt tính"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chứa kim loại quý hoặc hợp chất kim loại quý như chất hoạt tính\" tại bieu:381512 không?",
+      "nguon": "bieu:381512#1",
+      "trich": "- - Chứa kim loại quý hoặc hợp chất kim loại quý như chất hoạt tính",
+      "vanTay": "9cb5e6f67b8deaaa49e4936d116066f280b717c47c0ddb467926fdf3c63ea618"
+    },
+    {
+      "id": "hs:bieu:38151200:8101",
+      "nut": "bieu:38151200",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_381512",
+      "daTri": false,
+      "tap": [
+        "Chứa kim loại quý hoặc hợp chất kim loại quý như chất hoạt tính"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chứa kim loại quý hoặc hợp chất kim loại quý như chất hoạt tính\" tại bieu:38151200 không?",
+      "nguon": "bieu:38151200#1",
+      "trich": "- - Chứa kim loại quý hoặc hợp chất kim loại quý như chất hoạt tính",
+      "vanTay": "9cb5e6f67b8deaaa49e4936d116066f280b717c47c0ddb467926fdf3c63ea618"
+    },
+    {
+      "id": "hs:bieu:381519:8101",
+      "nut": "bieu:381519",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38151",
+      "daTri": false,
+      "tap": [
+        "Chứa niken hoặc hợp chất niken như chất hoạt tính"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Chứa niken hoặc hợp chất niken như chất hoạt tính\" (bị loại trừ khỏi nhánh Loại khác bieu:381519) không?",
+      "nguon": "bieu:381511#1",
+      "trich": "- - Chứa niken hoặc hợp chất niken như chất hoạt tính",
+      "vanTay": "ac423ad10fb2e582b8a12da7bae43c80fa94cc2a37467e01bd3b9a648d183b08"
+    },
+    {
+      "id": "hs:bieu:381519:8102",
+      "nut": "bieu:381519",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38151",
+      "daTri": false,
+      "tap": [
+        "Chứa kim loại quý hoặc hợp chất kim loại quý như chất hoạt tính"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Chứa kim loại quý hoặc hợp chất kim loại quý như chất hoạt tính\" (bị loại trừ khỏi nhánh Loại khác bieu:381519) không?",
+      "nguon": "bieu:381512#1",
+      "trich": "- - Chứa kim loại quý hoặc hợp chất kim loại quý như chất hoạt tính",
+      "vanTay": "9cb5e6f67b8deaaa49e4936d116066f280b717c47c0ddb467926fdf3c63ea618"
+    },
+    {
+      "id": "hs:bieu:38151900:8101",
+      "nut": "bieu:38151900",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc phạm vi \"- - Loại khác\" tại bieu:38151900 không?",
+      "nguon": "bieu:38151900#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:381590:8101",
+      "nut": "bieu:381590",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3815",
+      "daTri": false,
+      "tap": [
+        "Chất xúc tác có nền"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Chất xúc tác có nền\" (bị loại trừ khỏi nhánh Loại khác bieu:381590) không?",
+      "nguon": "bieu:38151#1",
+      "trich": "- Chất xúc tác có nền:",
+      "vanTay": "76b58f56bf03dd2f22067d9709b7e2ecdbe83ad30f0b279f3791d71e4162db83"
+    },
+    {
+      "id": "hs:bieu:38159000:8101",
+      "nut": "bieu:38159000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc phạm vi \"- Loại khác\" tại bieu:38159000 không?",
+      "nguon": "bieu:38159000#1",
+      "trich": "- Loại khác",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:381511",
+      "maSo": "381511",
+      "cap": 6,
+      "ten": "- - Chứa niken hoặc hợp chất niken như chất hoạt tính",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3815 thỏa mãn trực tiếp mô tả của mã 381511: Chứa niken hoặc hợp chất niken như chất hoạt tính.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38151:8101",
+        "hs:bieu:381511:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:381511#1",
+          "trich": "- - Chứa niken hoặc hợp chất niken như chất hoạt tính",
+          "vanTay": "ac423ad10fb2e582b8a12da7bae43c80fa94cc2a37467e01bd3b9a648d183b08"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:381512",
+      "maSo": "381512",
+      "cap": 6,
+      "ten": "- - Chứa kim loại quý hoặc hợp chất kim loại quý như chất hoạt tính",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3815 thỏa mãn trực tiếp mô tả của mã 381512: Chứa kim loại quý hoặc hợp chất kim loại quý như chất hoạt tính.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38151:8101",
+        "hs:bieu:381512:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:381512#1",
+          "trich": "- - Chứa kim loại quý hoặc hợp chất kim loại quý như chất hoạt tính",
+          "vanTay": "9cb5e6f67b8deaaa49e4936d116066f280b717c47c0ddb467926fdf3c63ea618"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:381519",
+      "maSo": "381519",
+      "cap": 6,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (381519) cho các sản phẩm thuộc bieu:38151 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38151:8101",
+        "hs:bieu:381519:8101",
+        "hs:bieu:381519:8102"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:381511",
+          "maSo": "381511",
+          "lyDo": "Không thuộc loại: Chứa niken hoặc hợp chất niken như chất hoạt tính",
+          "canCu": [
+            {
+              "idCau": "bieu:381511#1",
+              "trich": "- - Chứa niken hoặc hợp chất niken như chất hoạt tính",
+              "vanTay": "ac423ad10fb2e582b8a12da7bae43c80fa94cc2a37467e01bd3b9a648d183b08"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:381512",
+          "maSo": "381512",
+          "lyDo": "Không thuộc loại: Chứa kim loại quý hoặc hợp chất kim loại quý như chất hoạt tính",
+          "canCu": [
+            {
+              "idCau": "bieu:381512#1",
+              "trich": "- - Chứa kim loại quý hoặc hợp chất kim loại quý như chất hoạt tính",
+              "vanTay": "9cb5e6f67b8deaaa49e4936d116066f280b717c47c0ddb467926fdf3c63ea618"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:381519#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:381590",
+      "maSo": "381590",
+      "cap": 6,
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (381590) cho các sản phẩm thuộc bieu:3815 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:381590:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:381590#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:38151100",
+      "maSo": "38151100",
+      "cap": 8,
+      "ten": "- - Chứa niken hoặc hợp chất niken như chất hoạt tính",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3815 thỏa mãn trực tiếp mô tả của mã 38151100: Chứa niken hoặc hợp chất niken như chất hoạt tính.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38151100:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38151100#1",
+          "trich": "- - Chứa niken hoặc hợp chất niken như chất hoạt tính",
+          "vanTay": "ac423ad10fb2e582b8a12da7bae43c80fa94cc2a37467e01bd3b9a648d183b08"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38151200",
+      "maSo": "38151200",
+      "cap": 8,
+      "ten": "- - Chứa kim loại quý hoặc hợp chất kim loại quý như chất hoạt tính",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3815 thỏa mãn trực tiếp mô tả của mã 38151200: Chứa kim loại quý hoặc hợp chất kim loại quý như chất hoạt tính.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38151200:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38151200#1",
+          "trich": "- - Chứa kim loại quý hoặc hợp chất kim loại quý như chất hoạt tính",
+          "vanTay": "9cb5e6f67b8deaaa49e4936d116066f280b717c47c0ddb467926fdf3c63ea618"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38151900",
+      "maSo": "38151900",
+      "cap": 8,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (38151900) cho các sản phẩm thuộc bieu:381519 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38151900:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38151900#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38159000",
+      "maSo": "38159000",
+      "cap": 8,
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (38159000) cho các sản phẩm thuộc bieu:381590 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38159000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38159000#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

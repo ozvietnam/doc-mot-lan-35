@@ -1,0 +1,969 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "3811",
+    "nut": "bieu:3811",
+    "chuong": "38",
+    "ten": "Chế phẩm chống kích nổ, chất ức chế quá trình oxy hóa, chất chống dính, chất làm tăng độ nhớt, chế phẩm chống ăn mòn và các chất phụ gia đã điều chế khác, dùng cho dầu khoáng (kể cả xăng) hoặc cho các loại chất lỏng dùng như dầu khoáng",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "c7d7f77aade525f7929bbe950dbedff1738213816d9a8c197e6d228023519cf7",
+    "canCu": [
+      {
+        "idCau": "bieu:3811#1",
+        "trich": "Chế phẩm chống kích nổ, chất ức chế quá trình oxy hóa, chất chống dính, chất làm tăng độ nhớt, chế phẩm chống ăn mòn và các chất phụ gia đã điều chế khác, dùng cho dầu khoáng (kể cả xăng) hoặc cho các loại chất lỏng dùng như dầu khoáng",
+        "vanTay": "c8b17f4e9985611bd214d01d02e7a5923f74514a6f5d98ed0434661c3eba0735"
+      },
+      {
+        "idCau": "nhom:3811:ct:1#1",
+        "trich": "Các chế phẩm thuộc nhóm này là các phụ gia cho dầu khoáng hoặc cho các chất lỏng khác được sử dụng cho các mục đích tương tự để loại trừ hoặc giảm các tính chất không mong muốn, hoặc để nhân rộng hoặc tăng cường các tính chất mong muốn.",
+        "vanTay": "88e8fbb301648362cc415d161b753c61987def6865c6e5af32bcfb9707f23069"
+      },
+      {
+        "idCau": "nhom:3811:ct:5#1",
+        "trich": "(a) Các chế phẩm chống kích nổ, chúng làm tăng mức kháng của nhiên liệu đối với việc bắt cháy sớm và như vậy ngăn chặn sự kích nổ.",
+        "vanTay": "bab81927171032833986dd6293358ccd6139be99928b3ec0fa75c04a007c6a3e"
+      },
+      {
+        "idCau": "nhom:3811:ct:10#1",
+        "trich": "3 - Phụ gia cho dầu bôi trơn.",
+        "vanTay": "796564b3743b35d02694153a66370621fbebf076700282ce43e66729cde7ef28"
+      },
+      {
+        "idCau": "nhom:3811:ct:18#1",
+        "trich": "Các chế phẩm bôi trơn được sử dụng để thêm một lượng nhỏ vào nhiên liệu hoặc dầu bôi trơn động cơ mô tô, ví dụ, để giảm sự mài mòn trong hệ thống xy lanh của động cơ, bị loại trừ (nhóm 27.10 hoặc 34.03).",
+        "vanTay": "d15905e536e107d0d715274514c8a738d59b3cd9ab7d3f17f158e0b0bc6251ad"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Chế phẩm chống kích nổ, chất ức chế quá trình oxy hóa, chất chống dính, chất làm tăng độ nhớt, chế phẩm chống ăn mòn và các chất phụ gia đã điều chế khác, dùng cho dầu khoáng (kể cả xăng) hoặc cho các loại chất lỏng dùng như dầu khoáng.",
+        "canCu": [
+          {
+            "idCau": "bieu:3811#1",
+            "trich": "Chế phẩm chống kích nổ, chất ức chế quá trình oxy hóa, chất chống dính, chất làm tăng độ nhớt, chế phẩm chống ăn mòn và các chất phụ gia đã điều chế khác, dùng cho dầu khoáng (kể cả xăng) hoặc cho các loại chất lỏng dùng như dầu khoáng",
+            "vanTay": "c8b17f4e9985611bd214d01d02e7a5923f74514a6f5d98ed0434661c3eba0735"
+          },
+          {
+            "idCau": "nhom:3811:ct:1#1",
+            "trich": "Các chế phẩm thuộc nhóm này là các phụ gia cho dầu khoáng hoặc cho các chất lỏng khác được sử dụng cho các mục đích tương tự để loại trừ hoặc giảm các tính chất không mong muốn, hoặc để nhân rộng hoặc tăng cường các tính chất mong muốn.",
+            "vanTay": "88e8fbb301648362cc415d161b753c61987def6865c6e5af32bcfb9707f23069"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Cặn hợp chất chì chống kích nổ thu được từ thùng chứa hợp chất chì chống kích nổ (nhóm 26.20).",
+        "dich": "bieu:2620",
+        "canCu": [
+          {
+            "idCau": "nhom:3811:ct:5#3",
+            "trich": "Nhóm này không bao gồm cặn hợp chất chì chống kích nổ thu được từ thùng chứa các hợp chất chì chống kích nổ và bao gồm chủ yếu là chì, hợp chất chì và oxit sắt (nhóm 26.20).",
+            "vanTay": "10518e74deaade2ed917a35b673b5f6669816f797fbca58b9f889bd8ab8f1768"
+          }
+        ]
+      },
+      {
+        "moTa": "Các chế phẩm bôi trơn với thành phần cơ bản là molypden disulphit (nhóm 34.03) hoặc dầu bôi trơn thuộc nhóm 27.10.",
+        "dich": "bieu:3403",
+        "canCu": [
+          {
+            "idCau": "nhom:3811:ct:36#1",
+            "trich": "(a) Các chế phẩm bôi trơn với thành phần cơ bản là molyden disulphit (nhóm 34.03).",
+            "vanTay": "27ba57b9ad1d30545e02f5cedc6942460312e90a8aa579dcfdfa6fc599f4c36d"
+          }
+        ]
+      },
+      {
+        "moTa": "Graphit keo ở dạng huyền phù trong dầu hoặc môi trường khác và graphit bán keo (nhóm 38.01); chế phẩm chống đông và chất lỏng khử đóng băng (nhóm 38.20).",
+        "dich": "bieu:3801",
+        "canCu": [
+          {
+            "idCau": "nhom:3811:ct:37#1",
+            "trich": "(b) Các graphit keo ở dạng huyền phù trong dầu hoặc môi trường khác và graphit bán keo (nhóm 38.01).",
+            "vanTay": "7398f940539e15ff2cac2ba8e398977496da9a7b6d54618a347a571c4dbd6c3f"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "2710",
+        "tenNhom": "Dầu có nguồn gốc từ dầu mỏ và các loại dầu thu được từ các khoáng bi-tum, trừ dầu thô; các chế phẩm chưa được chi tiết hoặc ghi ở nơi khác, có chứa hàm lượng từ 70% trở lên là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ các khoáng bi-tum, những loại dầu này là thành phần cơ bản của các chế phẩm đó; dầu thải. (SEN)",
+        "phanRanh": "Nhóm 38.11 bao gồm: Chế phẩm chống kích nổ, chất ức chế quá trình oxy hóa, chất chống dính, chất làm tăng độ nhớt, chế phẩm chống ăn mòn và các chất phụ gia đã điều chế khác, dùng cho dầu khoáng (kể cả xăng) hoặc cho các loại chất lỏng dùng như dầu khoáng; phân biệt với nhóm 27.10 (Dầu có nguồn gốc từ dầu mỏ và các loại dầu thu được từ các khoáng bi-tum, trừ dầu thô; các chế phẩm chưa được chi tiết hoặc ghi ở nơi khác, có chứa hàm lượng từ 70% trở lên là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ các khoáng bi-tum, những loại dầu này là thành phần cơ bản của các chế phẩm đó; dầu thải. (SEN)) theo bản chất hóa học, mức độ chế biến/pha trộn, tỷ lệ thành phần hoặc quy tắc ưu tiên tại Chú giải Phần VI và Chú giải Chương 38.",
+        "canCu": [
+          {
+            "idCau": "bieu:3811#1",
+            "trich": "Chế phẩm chống kích nổ, chất ức chế quá trình oxy hóa, chất chống dính, chất làm tăng độ nhớt, chế phẩm chống ăn mòn và các chất phụ gia đã điều chế khác, dùng cho dầu khoáng (kể cả xăng) hoặc cho các loại chất lỏng dùng như dầu khoáng",
+            "vanTay": "c8b17f4e9985611bd214d01d02e7a5923f74514a6f5d98ed0434661c3eba0735"
+          },
+          {
+            "idCau": "bieu:2710#1",
+            "trich": "Dầu có nguồn gốc từ dầu mỏ và các loại dầu thu được từ các khoáng bi-tum, trừ dầu thô; các chế phẩm chưa được chi tiết hoặc ghi ở nơi khác, có chứa hàm lượng từ 70% trở lên là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ các khoáng bi-tum, những loại dầu này là thành phần cơ bản của các chế phẩm đó; dầu thải. (SEN)",
+            "vanTay": "752cab2783c64f0e5a5cacd57007cecdc5ca12b6d80de614e088c8d3c95c7c55"
+          }
+        ]
+      },
+      {
+        "nhom": "3403",
+        "tenNhom": "Các chế phẩm bôi trơn (kể cả các chế phẩm dầu cắt, các chế phẩm dùng cho việc tháo bu lông hoặc đai ốc, các chế phẩm chống gỉ hoặc chống mài mòn và các chế phẩm dùng cho việc tách khuôn đúc, có thành phần cơ bản là dầu bôi trơn) và các chế phẩm dùng để xử lý bằng dầu hoặc mỡ cho các vật liệu dệt, da thuộc, da lông hoặc các vật liệu khác, nhưng trừ các chế phẩm có thành phần cơ bản chứa từ 70% trở lên tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum",
+        "phanRanh": "Nhóm 38.11 bao gồm: Chế phẩm chống kích nổ, chất ức chế quá trình oxy hóa, chất chống dính, chất làm tăng độ nhớt, chế phẩm chống ăn mòn và các chất phụ gia đã điều chế khác, dùng cho dầu khoáng (kể cả xăng) hoặc cho các loại chất lỏng dùng như dầu khoáng; phân biệt với nhóm 34.03 (Các chế phẩm bôi trơn (kể cả các chế phẩm dầu cắt, các chế phẩm dùng cho việc tháo bu lông hoặc đai ốc, các chế phẩm chống gỉ hoặc chống mài mòn và các chế phẩm dùng cho việc tách khuôn đúc, có thành phần cơ bản là dầu bôi trơn) và các chế phẩm dùng để xử lý bằng dầu hoặc mỡ cho các vật liệu dệt, da thuộc, da lông hoặc các vật liệu khác, nhưng trừ các chế phẩm có thành phần cơ bản chứa từ 70% trở lên tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum) theo bản chất hóa học, mức độ chế biến/pha trộn, tỷ lệ thành phần hoặc quy tắc ưu tiên tại Chú giải Phần VI và Chú giải Chương 38.",
+        "canCu": [
+          {
+            "idCau": "bieu:3811#1",
+            "trich": "Chế phẩm chống kích nổ, chất ức chế quá trình oxy hóa, chất chống dính, chất làm tăng độ nhớt, chế phẩm chống ăn mòn và các chất phụ gia đã điều chế khác, dùng cho dầu khoáng (kể cả xăng) hoặc cho các loại chất lỏng dùng như dầu khoáng",
+            "vanTay": "c8b17f4e9985611bd214d01d02e7a5923f74514a6f5d98ed0434661c3eba0735"
+          },
+          {
+            "idCau": "bieu:3403#1",
+            "trich": "Các chế phẩm bôi trơn (kể cả các chế phẩm dầu cắt, các chế phẩm dùng cho việc tháo bu lông hoặc đai ốc, các chế phẩm chống gỉ hoặc chống mài mòn và các chế phẩm dùng cho việc tách khuôn đúc, có thành phần cơ bản là dầu bôi trơn) và các chế phẩm dùng để xử lý bằng dầu hoặc mỡ cho các vật liệu dệt, da thuộc, da lông hoặc các vật liệu khác, nhưng trừ các chế phẩm có thành phần cơ bản chứa từ 70% trở lên tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum",
+            "vanTay": "8063479d747cf70f38eb7ff48f01542d83f11ad06564e70f5f36bf9ba2bb0b90"
+          }
+        ]
+      },
+      {
+        "nhom": "3820",
+        "tenNhom": "Chế phẩm chống đông và chất lỏng khử đóng băng đã điều chế",
+        "phanRanh": "Nhóm 38.11 bao gồm: Chế phẩm chống kích nổ, chất ức chế quá trình oxy hóa, chất chống dính, chất làm tăng độ nhớt, chế phẩm chống ăn mòn và các chất phụ gia đã điều chế khác, dùng cho dầu khoáng (kể cả xăng) hoặc cho các loại chất lỏng dùng như dầu khoáng; phân biệt với nhóm 38.20 (Chế phẩm chống đông và chất lỏng khử đóng băng đã điều chế) theo bản chất hóa học, mức độ chế biến/pha trộn, tỷ lệ thành phần hoặc quy tắc ưu tiên tại Chú giải Phần VI và Chú giải Chương 38.",
+        "canCu": [
+          {
+            "idCau": "bieu:3811#1",
+            "trich": "Chế phẩm chống kích nổ, chất ức chế quá trình oxy hóa, chất chống dính, chất làm tăng độ nhớt, chế phẩm chống ăn mòn và các chất phụ gia đã điều chế khác, dùng cho dầu khoáng (kể cả xăng) hoặc cho các loại chất lỏng dùng như dầu khoáng",
+            "vanTay": "c8b17f4e9985611bd214d01d02e7a5923f74514a6f5d98ed0434661c3eba0735"
+          },
+          {
+            "idCau": "bieu:3820#1",
+            "trich": "Chế phẩm chống đông và chất lỏng khử đóng băng đã điều chế",
+            "vanTay": "12927c27cbd1c18fe076f0b871280aaf2a6e2b976738ffdf9633ba416f5df921"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [
+      {
+        "nhom": "0501",
+        "tenNhom": "Tóc người, chưa xử lý, đã hoặc chưa rửa sạch hoặc gột tẩy; phế liệu tóc người",
+        "lyDo": "Nhóm 0501 (Tóc người, chưa xử lý, đã hoặc chưa rửa sạch hoặc gột tẩy; phế liệu tóc người) có bản chất hàng hóa và phạm vi định danh khác biệt rõ rệt với nhóm 3811 (Chế phẩm chống kích nổ, chất ức chế quá trình oxy hóa, chất chống dính, chất làm tăng độ nhớt, chế phẩm chống ăn mòn và các chất phụ gia đã điều chế khác, dùng cho dầu khoáng (kể cả xăng) hoặc cho các loại chất lỏng dùng như dầu khoáng), chỉ trùng từ khóa bề mặt trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:3811#1",
+            "trich": "Chế phẩm chống kích nổ, chất ức chế quá trình oxy hóa, chất chống dính, chất làm tăng độ nhớt, chế phẩm chống ăn mòn và các chất phụ gia đã điều chế khác, dùng cho dầu khoáng (kể cả xăng) hoặc cho các loại chất lỏng dùng như dầu khoáng",
+            "vanTay": "c8b17f4e9985611bd214d01d02e7a5923f74514a6f5d98ed0434661c3eba0735"
+          },
+          {
+            "idCau": "bieu:0501#1",
+            "trich": "Tóc người, chưa xử lý, đã hoặc chưa rửa sạch hoặc gột tẩy; phế liệu tóc người",
+            "vanTay": "0300ade96271a69b1397423709cda8b0340accd7616b53c8d36ad876d90e6644"
+          }
+        ]
+      },
+      {
+        "nhom": "5204",
+        "tenNhom": "Chỉ khâu làm từ bông, đã hoặc chưa đóng gói để bán lẻ",
+        "lyDo": "Nhóm 5204 (Chỉ khâu làm từ bông, đã hoặc chưa đóng gói để bán lẻ) có bản chất hàng hóa và phạm vi định danh khác biệt rõ rệt với nhóm 3811 (Chế phẩm chống kích nổ, chất ức chế quá trình oxy hóa, chất chống dính, chất làm tăng độ nhớt, chế phẩm chống ăn mòn và các chất phụ gia đã điều chế khác, dùng cho dầu khoáng (kể cả xăng) hoặc cho các loại chất lỏng dùng như dầu khoáng), chỉ trùng từ khóa bề mặt trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:3811#1",
+            "trich": "Chế phẩm chống kích nổ, chất ức chế quá trình oxy hóa, chất chống dính, chất làm tăng độ nhớt, chế phẩm chống ăn mòn và các chất phụ gia đã điều chế khác, dùng cho dầu khoáng (kể cả xăng) hoặc cho các loại chất lỏng dùng như dầu khoáng",
+            "vanTay": "c8b17f4e9985611bd214d01d02e7a5923f74514a6f5d98ed0434661c3eba0735"
+          },
+          {
+            "idCau": "bieu:5204#1",
+            "trich": "Chỉ khâu làm từ bông, đã hoặc chưa đóng gói để bán lẻ",
+            "vanTay": "3e55d249e569323297ebd32709a9e3694a9e3135804a7ee8eb701517268bc2ca"
+          }
+        ]
+      },
+      {
+        "nhom": "3304",
+        "tenNhom": "Mỹ phẩm hoặc các chế phẩm để trang điểm và các chế phẩm dưỡng da (trừ dược phẩm), kể cả các chế phẩm chống nắng hoặc bắt nắng; các chế phẩm dùng cho móng tay hoặc móng chân",
+        "lyDo": "Nhóm 3304 (Mỹ phẩm hoặc các chế phẩm để trang điểm và các chế phẩm dưỡng da (trừ dược phẩm), kể cả các chế phẩm chống nắng hoặc bắt nắng; các chế phẩm dùng cho móng tay hoặc móng chân) có bản chất hàng hóa và phạm vi định danh khác biệt rõ rệt với nhóm 3811 (Chế phẩm chống kích nổ, chất ức chế quá trình oxy hóa, chất chống dính, chất làm tăng độ nhớt, chế phẩm chống ăn mòn và các chất phụ gia đã điều chế khác, dùng cho dầu khoáng (kể cả xăng) hoặc cho các loại chất lỏng dùng như dầu khoáng), chỉ trùng từ khóa bề mặt trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:3811#1",
+            "trich": "Chế phẩm chống kích nổ, chất ức chế quá trình oxy hóa, chất chống dính, chất làm tăng độ nhớt, chế phẩm chống ăn mòn và các chất phụ gia đã điều chế khác, dùng cho dầu khoáng (kể cả xăng) hoặc cho các loại chất lỏng dùng như dầu khoáng",
+            "vanTay": "c8b17f4e9985611bd214d01d02e7a5923f74514a6f5d98ed0434661c3eba0735"
+          },
+          {
+            "idCau": "bieu:3304#1",
+            "trich": "Mỹ phẩm hoặc các chế phẩm để trang điểm và các chế phẩm dưỡng da (trừ dược phẩm), kể cả các chế phẩm chống nắng hoặc bắt nắng; các chế phẩm dùng cho móng tay hoặc móng chân",
+            "vanTay": "839b7b4bab566b4e9bb23dc708d39466956e155914313d45bb768cf1f5c27f95"
+          }
+        ]
+      },
+      {
+        "nhom": "8486",
+        "tenNhom": "Máy và thiết bị chỉ sử dụng hoặc chủ yếu sử dụng để sản xuất các khối bán dẫn hoặc tấm bán dẫn mỏng, linh kiện bán dẫn, mạch điện tử tích hợp hoặc màn hình dẹt; máy và thiết bị nêu ở Chú giải 11 (C) của Chương này; bộ phận và phụ kiện",
+        "lyDo": "Nhóm 8486 (Máy và thiết bị chỉ sử dụng hoặc chủ yếu sử dụng để sản xuất các khối bán dẫn hoặc tấm bán dẫn mỏng, linh kiện bán dẫn, mạch điện tử tích hợp hoặc màn hình dẹt; máy và thiết bị nêu ở Chú giải 11 (C) của Chương này; bộ phận và phụ kiện) có bản chất hàng hóa và phạm vi định danh khác biệt rõ rệt với nhóm 3811 (Chế phẩm chống kích nổ, chất ức chế quá trình oxy hóa, chất chống dính, chất làm tăng độ nhớt, chế phẩm chống ăn mòn và các chất phụ gia đã điều chế khác, dùng cho dầu khoáng (kể cả xăng) hoặc cho các loại chất lỏng dùng như dầu khoáng), chỉ trùng từ khóa bề mặt trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:3811#1",
+            "trich": "Chế phẩm chống kích nổ, chất ức chế quá trình oxy hóa, chất chống dính, chất làm tăng độ nhớt, chế phẩm chống ăn mòn và các chất phụ gia đã điều chế khác, dùng cho dầu khoáng (kể cả xăng) hoặc cho các loại chất lỏng dùng như dầu khoáng",
+            "vanTay": "c8b17f4e9985611bd214d01d02e7a5923f74514a6f5d98ed0434661c3eba0735"
+          },
+          {
+            "idCau": "bieu:8486#1",
+            "trich": "Máy và thiết bị chỉ sử dụng hoặc chủ yếu sử dụng để sản xuất các khối bán dẫn hoặc tấm bán dẫn mỏng, linh kiện bán dẫn, mạch điện tử tích hợp hoặc màn hình dẹt; máy và thiết bị nêu ở Chú giải 11 (C) của Chương này; bộ phận và phụ kiện",
+            "vanTay": "7c83cebca00eecc8fbfb27fdec7903c8f23841f87cc94e53457dff3162b0617b"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:3811",
+        "truc": "Phân nhánh cấp dưới của bieu:3811 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38111",
+          "bieu:38112",
+          "bieu:381190"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38111#1",
+            "trich": "- Chế phẩm chống kích nổ:",
+            "vanTay": "25698b9a58eb524d5de4d4f25b64dccafd2f6ef48a576041b3a2172dc3b7531e"
+          },
+          {
+            "idCau": "bieu:38112#1",
+            "trich": "- Các phụ gia cho dầu bôi trơn:",
+            "vanTay": "1b9d83f2e3d150ce12d86983b68653bc665b72dec800238aec44c1fd95f1a109"
+          },
+          {
+            "idCau": "bieu:381190#1",
+            "trich": "- Loại khác:",
+            "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:38111",
+        "truc": "Phân nhánh cấp dưới của bieu:38111 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:381111",
+          "bieu:381119"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:381111#1",
+            "trich": "- - Từ hợp chất chì",
+            "vanTay": "c67fd39626546cf1d44e0a50efc8967105751607bf0f6e2961f064964ce02389"
+          },
+          {
+            "idCau": "bieu:381119#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:381111",
+        "truc": "Phân nhánh cấp dưới của bieu:381111 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38111100"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38111100#1",
+            "trich": "- - Từ hợp chất chì",
+            "vanTay": "c67fd39626546cf1d44e0a50efc8967105751607bf0f6e2961f064964ce02389"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:381119",
+        "truc": "Phân nhánh cấp dưới của bieu:381119 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38111900"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38111900#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:38112",
+        "truc": "Phân nhánh cấp dưới của bieu:38112 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:381121",
+          "bieu:381129"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:381121#1",
+            "trich": "- - Có chứa các loại dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ khoáng bi-tum:",
+            "vanTay": "deca213a0040b7cb0de435204529a458c0c96abdf3d1510151664e9a76013693"
+          },
+          {
+            "idCau": "bieu:381129#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:381121",
+        "truc": "Phân nhánh cấp dưới của bieu:381121 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38112110",
+          "bieu:38112190"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38112110#1",
+            "trich": "- - - Đã đóng gói để bán lẻ",
+            "vanTay": "36afca53b48422dc882e76c24b1108fce30b0d8358be15af8d20f45a21ec9090"
+          },
+          {
+            "idCau": "bieu:38112190#1",
+            "trich": "- - - Loại khác",
+            "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:381129",
+        "truc": "Phân nhánh cấp dưới của bieu:381129 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38112900"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38112900#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:381190",
+        "truc": "Phân nhánh cấp dưới của bieu:381190 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38119010",
+          "bieu:38119090"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38119010#1",
+            "trich": "- - Chế phẩm chống gỉ hoặc chống ăn mòn",
+            "vanTay": "83be0a41853c8a02ef519aabceed0dbc3b6b0ce86133ed6c3e95e9e1fd1f3c2f"
+          },
+          {
+            "idCau": "bieu:38119090#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:3811:8101",
+      "nut": "bieu:3811",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38",
+      "daTri": false,
+      "tap": [
+        "Chế phẩm chống kích nổ, chất ức chế quá trình oxy hóa, chất chống dính, chất làm tăng độ nhớt, chế phẩm chống ăn mòn và các chất phụ gia đã điều chế khác, dùng cho dầu khoáng (kể cả xăng) hoặc cho các loại chất lỏng dùng như dầu khoáng"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chế phẩm chống kích nổ, chất ức chế quá trình oxy hóa, chất chống dính, chất làm tăng độ nhớt, chế phẩm chống ăn mòn và các chất phụ gia đã điều chế khác, dùng cho dầu khoáng (kể cả xăng) hoặc cho các loại chất lỏng dùng như dầu khoáng\" tại bieu:3811 không?",
+      "nguon": "bieu:3811#1",
+      "trich": "Chế phẩm chống kích nổ, chất ức chế quá trình oxy hóa, chất chống dính, chất làm tăng độ nhớt, chế phẩm chống ăn mòn và các chất phụ gia đã điều chế khác, dùng cho dầu khoáng (kể cả xăng) hoặc cho các loại chất lỏng dùng như dầu khoáng",
+      "vanTay": "c8b17f4e9985611bd214d01d02e7a5923f74514a6f5d98ed0434661c3eba0735"
+    },
+    {
+      "id": "hs:bieu:38111:8101",
+      "nut": "bieu:38111",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3811",
+      "daTri": false,
+      "tap": [
+        "Chế phẩm chống kích nổ"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chế phẩm chống kích nổ\" tại bieu:38111 không?",
+      "nguon": "bieu:38111#1",
+      "trich": "- Chế phẩm chống kích nổ:",
+      "vanTay": "25698b9a58eb524d5de4d4f25b64dccafd2f6ef48a576041b3a2172dc3b7531e"
+    },
+    {
+      "id": "hs:bieu:381111:8101",
+      "nut": "bieu:381111",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38111",
+      "daTri": false,
+      "tap": [
+        "Từ hợp chất chì"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Từ hợp chất chì\" tại bieu:381111 không?",
+      "nguon": "bieu:381111#1",
+      "trich": "- - Từ hợp chất chì",
+      "vanTay": "c67fd39626546cf1d44e0a50efc8967105751607bf0f6e2961f064964ce02389"
+    },
+    {
+      "id": "hs:bieu:38111100:8101",
+      "nut": "bieu:38111100",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_381111",
+      "daTri": false,
+      "tap": [
+        "Từ hợp chất chì"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Từ hợp chất chì\" tại bieu:38111100 không?",
+      "nguon": "bieu:38111100#1",
+      "trich": "- - Từ hợp chất chì",
+      "vanTay": "c67fd39626546cf1d44e0a50efc8967105751607bf0f6e2961f064964ce02389"
+    },
+    {
+      "id": "hs:bieu:381119:8101",
+      "nut": "bieu:381119",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38111",
+      "daTri": false,
+      "tap": [
+        "Từ hợp chất chì"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Từ hợp chất chì\" (bị loại trừ khỏi nhánh Loại khác bieu:381119) không?",
+      "nguon": "bieu:381111#1",
+      "trich": "- - Từ hợp chất chì",
+      "vanTay": "c67fd39626546cf1d44e0a50efc8967105751607bf0f6e2961f064964ce02389"
+    },
+    {
+      "id": "hs:bieu:38111900:8101",
+      "nut": "bieu:38111900",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc phạm vi \"- - Loại khác\" tại bieu:38111900 không?",
+      "nguon": "bieu:38111900#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:38112:8101",
+      "nut": "bieu:38112",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3811",
+      "daTri": false,
+      "tap": [
+        "Các phụ gia cho dầu bôi trơn"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Các phụ gia cho dầu bôi trơn\" tại bieu:38112 không?",
+      "nguon": "bieu:38112#1",
+      "trich": "- Các phụ gia cho dầu bôi trơn:",
+      "vanTay": "1b9d83f2e3d150ce12d86983b68653bc665b72dec800238aec44c1fd95f1a109"
+    },
+    {
+      "id": "hs:bieu:381121:8101",
+      "nut": "bieu:381121",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38112",
+      "daTri": false,
+      "tap": [
+        "Có chứa các loại dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ khoáng bi-tum"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Có chứa các loại dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ khoáng bi-tum\" tại bieu:381121 không?",
+      "nguon": "bieu:381121#1",
+      "trich": "- - Có chứa các loại dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ khoáng bi-tum:",
+      "vanTay": "deca213a0040b7cb0de435204529a458c0c96abdf3d1510151664e9a76013693"
+    },
+    {
+      "id": "hs:bieu:38112110:8101",
+      "nut": "bieu:38112110",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_381121",
+      "daTri": false,
+      "tap": [
+        "Đã đóng gói để bán lẻ"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Đã đóng gói để bán lẻ\" tại bieu:38112110 không?",
+      "nguon": "bieu:38112110#1",
+      "trich": "- - - Đã đóng gói để bán lẻ",
+      "vanTay": "36afca53b48422dc882e76c24b1108fce30b0d8358be15af8d20f45a21ec9090"
+    },
+    {
+      "id": "hs:bieu:38112190:8101",
+      "nut": "bieu:38112190",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_381121",
+      "daTri": false,
+      "tap": [
+        "Đã đóng gói để bán lẻ"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Đã đóng gói để bán lẻ\" (bị loại trừ khỏi nhánh Loại khác bieu:38112190) không?",
+      "nguon": "bieu:38112110#1",
+      "trich": "- - - Đã đóng gói để bán lẻ",
+      "vanTay": "36afca53b48422dc882e76c24b1108fce30b0d8358be15af8d20f45a21ec9090"
+    },
+    {
+      "id": "hs:bieu:381129:8101",
+      "nut": "bieu:381129",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38112",
+      "daTri": false,
+      "tap": [
+        "Có chứa các loại dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ khoáng bi-tum"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Có chứa các loại dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ khoáng bi-tum\" (bị loại trừ khỏi nhánh Loại khác bieu:381129) không?",
+      "nguon": "bieu:381121#1",
+      "trich": "- - Có chứa các loại dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ khoáng bi-tum:",
+      "vanTay": "deca213a0040b7cb0de435204529a458c0c96abdf3d1510151664e9a76013693"
+    },
+    {
+      "id": "hs:bieu:38112900:8101",
+      "nut": "bieu:38112900",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc phạm vi \"- - Loại khác\" tại bieu:38112900 không?",
+      "nguon": "bieu:38112900#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:381190:8101",
+      "nut": "bieu:381190",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3811",
+      "daTri": false,
+      "tap": [
+        "Chế phẩm chống kích nổ"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Chế phẩm chống kích nổ\" (bị loại trừ khỏi nhánh Loại khác bieu:381190) không?",
+      "nguon": "bieu:38111#1",
+      "trich": "- Chế phẩm chống kích nổ:",
+      "vanTay": "25698b9a58eb524d5de4d4f25b64dccafd2f6ef48a576041b3a2172dc3b7531e"
+    },
+    {
+      "id": "hs:bieu:381190:8102",
+      "nut": "bieu:381190",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3811",
+      "daTri": false,
+      "tap": [
+        "Các phụ gia cho dầu bôi trơn"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Các phụ gia cho dầu bôi trơn\" (bị loại trừ khỏi nhánh Loại khác bieu:381190) không?",
+      "nguon": "bieu:38112#1",
+      "trich": "- Các phụ gia cho dầu bôi trơn:",
+      "vanTay": "1b9d83f2e3d150ce12d86983b68653bc665b72dec800238aec44c1fd95f1a109"
+    },
+    {
+      "id": "hs:bieu:38119010:8101",
+      "nut": "bieu:38119010",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_381190",
+      "daTri": false,
+      "tap": [
+        "Chế phẩm chống gỉ hoặc chống ăn mòn"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chế phẩm chống gỉ hoặc chống ăn mòn\" tại bieu:38119010 không?",
+      "nguon": "bieu:38119010#1",
+      "trich": "- - Chế phẩm chống gỉ hoặc chống ăn mòn",
+      "vanTay": "83be0a41853c8a02ef519aabceed0dbc3b6b0ce86133ed6c3e95e9e1fd1f3c2f"
+    },
+    {
+      "id": "hs:bieu:38119090:8101",
+      "nut": "bieu:38119090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_381190",
+      "daTri": false,
+      "tap": [
+        "Chế phẩm chống gỉ hoặc chống ăn mòn"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Chế phẩm chống gỉ hoặc chống ăn mòn\" (bị loại trừ khỏi nhánh Loại khác bieu:38119090) không?",
+      "nguon": "bieu:38119010#1",
+      "trich": "- - Chế phẩm chống gỉ hoặc chống ăn mòn",
+      "vanTay": "83be0a41853c8a02ef519aabceed0dbc3b6b0ce86133ed6c3e95e9e1fd1f3c2f"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:381111",
+      "maSo": "381111",
+      "cap": 6,
+      "ten": "- - Từ hợp chất chì",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3811 thỏa mãn trực tiếp mô tả của mã 381111: Từ hợp chất chì.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38111:8101",
+        "hs:bieu:381111:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:381111#1",
+          "trich": "- - Từ hợp chất chì",
+          "vanTay": "c67fd39626546cf1d44e0a50efc8967105751607bf0f6e2961f064964ce02389"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:381119",
+      "maSo": "381119",
+      "cap": 6,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (381119) cho các sản phẩm thuộc bieu:38111 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38111:8101",
+        "hs:bieu:381119:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:381111",
+          "maSo": "381111",
+          "lyDo": "Không thuộc loại: Từ hợp chất chì",
+          "canCu": [
+            {
+              "idCau": "bieu:381111#1",
+              "trich": "- - Từ hợp chất chì",
+              "vanTay": "c67fd39626546cf1d44e0a50efc8967105751607bf0f6e2961f064964ce02389"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:381119#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:381121",
+      "maSo": "381121",
+      "cap": 6,
+      "ten": "- - Có chứa các loại dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ khoáng bi-tum:",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3811 thỏa mãn trực tiếp mô tả của mã 381121: Có chứa các loại dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ khoáng bi-tum.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38112:8101",
+        "hs:bieu:381121:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:381121#1",
+          "trich": "- - Có chứa các loại dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ khoáng bi-tum:",
+          "vanTay": "deca213a0040b7cb0de435204529a458c0c96abdf3d1510151664e9a76013693"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:381129",
+      "maSo": "381129",
+      "cap": 6,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (381129) cho các sản phẩm thuộc bieu:38112 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38112:8101",
+        "hs:bieu:381129:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:381121",
+          "maSo": "381121",
+          "lyDo": "Không thuộc loại: Có chứa các loại dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ khoáng bi-tum",
+          "canCu": [
+            {
+              "idCau": "bieu:381121#1",
+              "trich": "- - Có chứa các loại dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ khoáng bi-tum:",
+              "vanTay": "deca213a0040b7cb0de435204529a458c0c96abdf3d1510151664e9a76013693"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:381129#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:381190",
+      "maSo": "381190",
+      "cap": 6,
+      "ten": "- Loại khác:",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (381190) cho các sản phẩm thuộc bieu:3811 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:381190:8101",
+        "hs:bieu:381190:8102"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:381190#1",
+          "trich": "- Loại khác:",
+          "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:38111100",
+      "maSo": "38111100",
+      "cap": 8,
+      "ten": "- - Từ hợp chất chì",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3811 thỏa mãn trực tiếp mô tả của mã 38111100: Từ hợp chất chì.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38111100:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38111100#1",
+          "trich": "- - Từ hợp chất chì",
+          "vanTay": "c67fd39626546cf1d44e0a50efc8967105751607bf0f6e2961f064964ce02389"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38111900",
+      "maSo": "38111900",
+      "cap": 8,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (38111900) cho các sản phẩm thuộc bieu:381119 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38111900:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38111900#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38112110",
+      "maSo": "38112110",
+      "cap": 8,
+      "ten": "- - - Đã đóng gói để bán lẻ",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3811 thỏa mãn trực tiếp mô tả của mã 38112110: Đã đóng gói để bán lẻ.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38112110:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38112110#1",
+          "trich": "- - - Đã đóng gói để bán lẻ",
+          "vanTay": "36afca53b48422dc882e76c24b1108fce30b0d8358be15af8d20f45a21ec9090"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38112190",
+      "maSo": "38112190",
+      "cap": 8,
+      "ten": "- - - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (38112190) cho các sản phẩm thuộc bieu:381121 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38112190:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:38112110",
+          "maSo": "38112110",
+          "lyDo": "Không thuộc loại: Đã đóng gói để bán lẻ",
+          "canCu": [
+            {
+              "idCau": "bieu:38112110#1",
+              "trich": "- - - Đã đóng gói để bán lẻ",
+              "vanTay": "36afca53b48422dc882e76c24b1108fce30b0d8358be15af8d20f45a21ec9090"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:38112190#1",
+          "trich": "- - - Loại khác",
+          "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38112900",
+      "maSo": "38112900",
+      "cap": 8,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (38112900) cho các sản phẩm thuộc bieu:381129 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38112900:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38112900#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38119010",
+      "maSo": "38119010",
+      "cap": 8,
+      "ten": "- - Chế phẩm chống gỉ hoặc chống ăn mòn",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3811 thỏa mãn trực tiếp mô tả của mã 38119010: Chế phẩm chống gỉ hoặc chống ăn mòn.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38119010:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38119010#1",
+          "trich": "- - Chế phẩm chống gỉ hoặc chống ăn mòn",
+          "vanTay": "83be0a41853c8a02ef519aabceed0dbc3b6b0ce86133ed6c3e95e9e1fd1f3c2f"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38119090",
+      "maSo": "38119090",
+      "cap": 8,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (38119090) cho các sản phẩm thuộc bieu:381190 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38119090:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:38119010",
+          "maSo": "38119010",
+          "lyDo": "Không thuộc loại: Chế phẩm chống gỉ hoặc chống ăn mòn",
+          "canCu": [
+            {
+              "idCau": "bieu:38119010#1",
+              "trich": "- - Chế phẩm chống gỉ hoặc chống ăn mòn",
+              "vanTay": "83be0a41853c8a02ef519aabceed0dbc3b6b0ce86133ed6c3e95e9e1fd1f3c2f"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:38119090#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

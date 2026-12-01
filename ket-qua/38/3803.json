@@ -1,0 +1,240 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "3803",
+    "nut": "bieu:3803",
+    "chuong": "38",
+    "ten": "Dầu tall, đã hoặc chưa tinh chế",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "d44dc6867947e92a949edc8f96f9aa6c51d6c068dca8143b378fa5909f02aac2",
+    "canCu": [
+      {
+        "idCau": "bieu:3803#1",
+        "trich": "Dầu tall, đã hoặc chưa tinh chế",
+        "vanTay": "a56eb18a0646d4ee70b552a865242cf2044f1a7e1c691e30099c91b231249d61"
+      },
+      {
+        "idCau": "nhom:3803:ct:4#1",
+        "trich": "Dầu tall được sử dụng, không kể những cái khác, cho việc chế biến nhũ tương để phủ mặt đường, xà phòng thường, xà phòng kim loại, chất thấm ướt và chất nhũ hóa dùng trong công nghiệp dệt hoặc công nghiệp giấy, dầu khô được sử dụng trong sản xuất vecni, sơn hoặc vải sơn, dầu cho gia công kim loại, chất khử trùng, ma tít,...;",
+        "vanTay": "f48764c4963ccee9cfe7766550246443d56285b9d75dbdd6081503fb40c233ca"
+      },
+      {
+        "idCau": "nhom:3803:ct:5#1",
+        "trich": "Nhóm này không bao gồm :",
+        "vanTay": "89858645568d1cdc1473ec3ca5aeac8441f0714a6fb08beb08228cbcbe43d876"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Dầu tall (dầu thông lỏng thu được từ dung dịch kiềm đen của quá trình sản xuất bột giấy cellulose theo phương pháp kiềm/sulphate), đã hoặc chưa tinh chế.",
+        "canCu": [
+          {
+            "idCau": "bieu:3803#1",
+            "trich": "Dầu tall, đã hoặc chưa tinh chế",
+            "vanTay": "a56eb18a0646d4ee70b552a865242cf2044f1a7e1c691e30099c91b231249d61"
+          },
+          {
+            "idCau": "nhom:3803:ct:4#1",
+            "trich": "Dầu tall được sử dụng, không kể những cái khác, cho việc chế biến nhũ tương để phủ mặt đường, xà phòng thường, xà phòng kim loại, chất thấm ướt và chất nhũ hóa dùng trong công nghiệp dệt hoặc công nghiệp giấy, dầu khô được sử dụng trong sản xuất vecni, sơn hoặc vải sơn, dầu cho gia công kim loại, chất khử trùng, ma tít,...;",
+            "vanTay": "f48764c4963ccee9cfe7766550246443d56285b9d75dbdd6081503fb40c233ca"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Dầu tall đã xà phòng hóa (nhóm 34.01).",
+        "dich": "bieu:3401",
+        "canCu": [
+          {
+            "idCau": "nhom:3803:ct:6#1",
+            "trich": "(a) Dầu tall đã xà phòng hóa, thu được bằng cách trung hòa dầu tall đã chưng cất bởi một số phương pháp kiềm hóa (NaOH hoặc KOH) (nhóm 34.01).",
+            "vanTay": "69223ebe368bab643c7f157b9cdc3d74d247ff8d976de13dbda86d8af7d43f1c"
+          }
+        ]
+      },
+      {
+        "moTa": "Dung dịch kiềm còn lại từ sản xuất bột giấy gỗ và lượng bọt tách ra trong bể lắng (nhóm 38.04).",
+        "dich": "bieu:3804",
+        "canCu": [
+          {
+            "idCau": "nhom:3803:ct:7#1",
+            "trich": "(b) Dung dịch còn lại (dư) lấy từ sản xuất bột giấy gỗ bằng quá trình soda hoặc sunphate, đã hoặc chưa được cô đặc, và lượng bọt được tách ra từ dung dịch này trong các bể lắng (nhóm 38.04)",
+            "vanTay": "1593f70f3678d67e6ba60aa32b2856b1ff3f546b03a4d59965311fb3ddbf5968"
+          }
+        ]
+      },
+      {
+        "moTa": "Axit nhựa dầu tall (nhóm 38.06), axit béo dầu tall (nhóm 38.23) và hắc ín sunphat/cặn chưng cất dầu tall (nhóm 38.07).",
+        "dich": "bieu:3806",
+        "canCu": [
+          {
+            "idCau": "nhom:3803:ct:8#1",
+            "trich": "(c) Axit nhựa dầu tall, chủ yếu bao gồm một hỗn hợp axit nhựa tách ra từ các axit béo của dầu tall (nhóm 38.06).",
+            "vanTay": "8f2c6b37a693c75a90583a51ea4e8a9fd2a321ca5624462f13f36e3756e37677"
+          },
+          {
+            "idCau": "nhom:3803:ct:9#1",
+            "trich": "(d) Hắc ín Sunphat (hắc ín của dầu tall), cặn của quá trình chưng cất dầu tall (nhóm 38.07).",
+            "vanTay": "4676cf3e1ba4c5741bc9ded24acafbcb38b54d5e350fd2e7a73c77a0926fd3d4"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "3804",
+        "tenNhom": "Dung dịch kiềm thải ra trong quá trình sản xuất bột giấy từ gỗ, đã hoặc chưa cô đặc, khử đường hoặc xử lý hóa học, kể cả lignin sulphonates, nhưng trừ dầu tall thuộc nhóm 38.03",
+        "phanRanh": "Nhóm 38.03 bao gồm: Dầu tall, đã hoặc chưa tinh chế; phân biệt với nhóm 38.04 (Dung dịch kiềm thải ra trong quá trình sản xuất bột giấy từ gỗ, đã hoặc chưa cô đặc, khử đường hoặc xử lý hóa học, kể cả lignin sulphonates, nhưng trừ dầu tall thuộc nhóm 38.03) theo bản chất hóa học, mức độ chế biến/pha trộn, tỷ lệ thành phần hoặc quy tắc ưu tiên tại Chú giải Phần VI và Chú giải Chương 38.",
+        "canCu": [
+          {
+            "idCau": "bieu:3803#1",
+            "trich": "Dầu tall, đã hoặc chưa tinh chế",
+            "vanTay": "a56eb18a0646d4ee70b552a865242cf2044f1a7e1c691e30099c91b231249d61"
+          },
+          {
+            "idCau": "bieu:3804#1",
+            "trich": "Dung dịch kiềm thải ra trong quá trình sản xuất bột giấy từ gỗ, đã hoặc chưa cô đặc, khử đường hoặc xử lý hóa học, kể cả lignin sulphonates, nhưng trừ dầu tall thuộc nhóm 38.03",
+            "vanTay": "77b4d8a95fd747f64641f85ec0fbdbb21aa141d7af108c37d24611de0da931d3"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:3803",
+        "truc": "Phân nhánh cấp dưới của bieu:3803 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:380300"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:380300#1",
+            "trich": "Dầu tall, đã hoặc chưa tinh chế",
+            "vanTay": "a56eb18a0646d4ee70b552a865242cf2044f1a7e1c691e30099c91b231249d61"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:380300",
+        "truc": "Phân nhánh cấp dưới của bieu:380300 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38030000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38030000#1",
+            "trich": "Dầu tall, đã hoặc chưa tinh chế",
+            "vanTay": "a56eb18a0646d4ee70b552a865242cf2044f1a7e1c691e30099c91b231249d61"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:3803:8101",
+      "nut": "bieu:3803",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38",
+      "daTri": false,
+      "tap": [
+        "Dầu tall, đã hoặc chưa tinh chế"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Dầu tall, đã hoặc chưa tinh chế\" tại bieu:3803 không?",
+      "nguon": "bieu:3803#1",
+      "trich": "Dầu tall, đã hoặc chưa tinh chế",
+      "vanTay": "a56eb18a0646d4ee70b552a865242cf2044f1a7e1c691e30099c91b231249d61"
+    },
+    {
+      "id": "hs:bieu:380300:8101",
+      "nut": "bieu:380300",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3803",
+      "daTri": false,
+      "tap": [
+        "Dầu tall, đã hoặc chưa tinh chế"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Dầu tall, đã hoặc chưa tinh chế\" tại bieu:380300 không?",
+      "nguon": "bieu:380300#1",
+      "trich": "Dầu tall, đã hoặc chưa tinh chế",
+      "vanTay": "a56eb18a0646d4ee70b552a865242cf2044f1a7e1c691e30099c91b231249d61"
+    },
+    {
+      "id": "hs:bieu:38030000:8101",
+      "nut": "bieu:38030000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_380300",
+      "daTri": false,
+      "tap": [
+        "Dầu tall, đã hoặc chưa tinh chế"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Dầu tall, đã hoặc chưa tinh chế\" tại bieu:38030000 không?",
+      "nguon": "bieu:38030000#1",
+      "trich": "Dầu tall, đã hoặc chưa tinh chế",
+      "vanTay": "a56eb18a0646d4ee70b552a865242cf2044f1a7e1c691e30099c91b231249d61"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:380300",
+      "maSo": "380300",
+      "cap": 6,
+      "ten": "Dầu tall, đã hoặc chưa tinh chế",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3803 thỏa mãn trực tiếp mô tả của mã 380300: Dầu tall, đã hoặc chưa tinh chế.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:380300:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:380300#1",
+          "trich": "Dầu tall, đã hoặc chưa tinh chế",
+          "vanTay": "a56eb18a0646d4ee70b552a865242cf2044f1a7e1c691e30099c91b231249d61"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:38030000",
+      "maSo": "38030000",
+      "cap": 8,
+      "ten": "Dầu tall, đã hoặc chưa tinh chế",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3803 thỏa mãn trực tiếp mô tả của mã 38030000: Dầu tall, đã hoặc chưa tinh chế.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38030000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38030000#1",
+          "trich": "Dầu tall, đã hoặc chưa tinh chế",
+          "vanTay": "a56eb18a0646d4ee70b552a865242cf2044f1a7e1c691e30099c91b231249d61"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

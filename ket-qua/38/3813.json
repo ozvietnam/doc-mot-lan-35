@@ -1,0 +1,205 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "3813",
+    "nut": "bieu:3813",
+    "chuong": "38",
+    "ten": "Các chế phẩm và các vật liệu nạp cho bình dập lửa; lựu đạn dập lửa đã nạp",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "840dececbc2c2b46a1bcd61b2a8fd7b4229b589ab0e1ffa257b4b890e9a8fbc8",
+    "canCu": [
+      {
+        "idCau": "bieu:3813#1",
+        "trich": "Các chế phẩm và các vật liệu nạp cho bình dập lửa; lựu đạn dập lửa đã nạp",
+        "vanTay": "af10e7f0edd1a14848ca7c86c07ed5dd0606839d96c797d3d90f688904f44bf6"
+      },
+      {
+        "idCau": "chuong:38:cg:1:a:3#1",
+        "trich": "(3) Các sản phẩm dùng như vật liệu nạp cho bình dập lửa hoặc lựu đạn dập lửa (nhóm 38.13);",
+        "vanTay": "cb832ab6cf31e2a6da6945dc726de4875322f2774b9d2a3c53b7354fd959ac59"
+      },
+      {
+        "idCau": "nhom:3813:ct:1#1",
+        "trich": "Nhóm này bao gồm:",
+        "vanTay": "d85f89db0e6942093f3eeca2fa0aae4ebb35c9ce7de2e4454f27edb73705b6d2"
+      },
+      {
+        "idCau": "nhom:3813:ct:2#1",
+        "trich": "(A) Các chế phẩm cho bình dập lửa.",
+        "vanTay": "a39ceff00aa1120de633d930ef11b3537e6e734eb3c68bf6a689f314dc718afe"
+      },
+      {
+        "idCau": "nhom:3813:ct:3#1",
+        "trich": "(B) Các vật liệu nạp cho bình dập lửa, tức là, các bình có trọng lượng nhẹ (bằng thủy tinh, kim loại lá mỏng,...) được thiết kế để lắp được vào bình dập lửa, chứa:",
+        "vanTay": "a29e89dc6de680895f70d7a5cd05da7a2e80b5e52174ca4d2781060aab5e2dca"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Các chế phẩm và các vật liệu nạp cho bình dập lửa; lựu đạn dập lửa đã nạp.",
+        "canCu": [
+          {
+            "idCau": "bieu:3813#1",
+            "trich": "Các chế phẩm và các vật liệu nạp cho bình dập lửa; lựu đạn dập lửa đã nạp",
+            "vanTay": "af10e7f0edd1a14848ca7c86c07ed5dd0606839d96c797d3d90f688904f44bf6"
+          },
+          {
+            "idCau": "chuong:38:cg:1:a:3#1",
+            "trich": "(3) Các sản phẩm dùng như vật liệu nạp cho bình dập lửa hoặc lựu đạn dập lửa (nhóm 38.13);",
+            "vanTay": "cb832ab6cf31e2a6da6945dc726de4875322f2774b9d2a3c53b7354fd959ac59"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Các sản phẩm hóa học không trộn lẫn có tính chất dập lửa nhưng không được đóng gói như vật liệu nạp cho bình dập lửa hoặc lựu đạn dập lửa (phân loại vào Chương 28 hoặc 29).",
+        "dich": "chuong:28",
+        "canCu": [
+          {
+            "idCau": "nhom:3813:ct:9#1",
+            "trich": "Nhóm này cũng không bao gồm các sản phẩm hóa học không trộn lẫn có các tính chất dập lửa, khi chúng được đóng gói khác không như đã mô tả trong đoạn (B) (2), (B) (3) và (C) ở trên (thường thuộc Chương 28 hoặc 29).",
+            "vanTay": "6d95b2dfc7d688191747cff8f954dcf586f6792f3e15852565131af15c41fd9e"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [],
+    "khongCanhTranh": [],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:3813",
+        "truc": "Phân nhánh cấp dưới của bieu:3813 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:381300"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:381300#1",
+            "trich": "Các chế phẩm và các vật liệu nạp cho bình dập lửa; lựu đạn dập lửa đã nạp",
+            "vanTay": "af10e7f0edd1a14848ca7c86c07ed5dd0606839d96c797d3d90f688904f44bf6"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:381300",
+        "truc": "Phân nhánh cấp dưới của bieu:381300 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38130000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38130000#1",
+            "trich": "Các chế phẩm và các vật liệu nạp cho bình dập lửa; lựu đạn dập lửa đã nạp",
+            "vanTay": "af10e7f0edd1a14848ca7c86c07ed5dd0606839d96c797d3d90f688904f44bf6"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:3813:8101",
+      "nut": "bieu:3813",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38",
+      "daTri": false,
+      "tap": [
+        "Các chế phẩm và các vật liệu nạp cho bình dập lửa; lựu đạn dập lửa đã nạp"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Các chế phẩm và các vật liệu nạp cho bình dập lửa; lựu đạn dập lửa đã nạp\" tại bieu:3813 không?",
+      "nguon": "bieu:3813#1",
+      "trich": "Các chế phẩm và các vật liệu nạp cho bình dập lửa; lựu đạn dập lửa đã nạp",
+      "vanTay": "af10e7f0edd1a14848ca7c86c07ed5dd0606839d96c797d3d90f688904f44bf6"
+    },
+    {
+      "id": "hs:bieu:381300:8101",
+      "nut": "bieu:381300",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3813",
+      "daTri": false,
+      "tap": [
+        "Các chế phẩm và các vật liệu nạp cho bình dập lửa; lựu đạn dập lửa đã nạp"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Các chế phẩm và các vật liệu nạp cho bình dập lửa; lựu đạn dập lửa đã nạp\" tại bieu:381300 không?",
+      "nguon": "bieu:381300#1",
+      "trich": "Các chế phẩm và các vật liệu nạp cho bình dập lửa; lựu đạn dập lửa đã nạp",
+      "vanTay": "af10e7f0edd1a14848ca7c86c07ed5dd0606839d96c797d3d90f688904f44bf6"
+    },
+    {
+      "id": "hs:bieu:38130000:8101",
+      "nut": "bieu:38130000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_381300",
+      "daTri": false,
+      "tap": [
+        "Các chế phẩm và các vật liệu nạp cho bình dập lửa; lựu đạn dập lửa đã nạp"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Các chế phẩm và các vật liệu nạp cho bình dập lửa; lựu đạn dập lửa đã nạp\" tại bieu:38130000 không?",
+      "nguon": "bieu:38130000#1",
+      "trich": "Các chế phẩm và các vật liệu nạp cho bình dập lửa; lựu đạn dập lửa đã nạp",
+      "vanTay": "af10e7f0edd1a14848ca7c86c07ed5dd0606839d96c797d3d90f688904f44bf6"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:381300",
+      "maSo": "381300",
+      "cap": 6,
+      "ten": "Các chế phẩm và các vật liệu nạp cho bình dập lửa; lựu đạn dập lửa đã nạp",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3813 thỏa mãn trực tiếp mô tả của mã 381300: Các chế phẩm và các vật liệu nạp cho bình dập lửa; lựu đạn dập lửa đã nạp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:381300:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:381300#1",
+          "trich": "Các chế phẩm và các vật liệu nạp cho bình dập lửa; lựu đạn dập lửa đã nạp",
+          "vanTay": "af10e7f0edd1a14848ca7c86c07ed5dd0606839d96c797d3d90f688904f44bf6"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:38130000",
+      "maSo": "38130000",
+      "cap": 8,
+      "ten": "Các chế phẩm và các vật liệu nạp cho bình dập lửa; lựu đạn dập lửa đã nạp",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3813 thỏa mãn trực tiếp mô tả của mã 38130000: Các chế phẩm và các vật liệu nạp cho bình dập lửa; lựu đạn dập lửa đã nạp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38130000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38130000#1",
+          "trich": "Các chế phẩm và các vật liệu nạp cho bình dập lửa; lựu đạn dập lửa đã nạp",
+          "vanTay": "af10e7f0edd1a14848ca7c86c07ed5dd0606839d96c797d3d90f688904f44bf6"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

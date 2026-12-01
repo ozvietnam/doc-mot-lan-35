@@ -1,0 +1,368 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "3805",
+    "nut": "bieu:3805",
+    "chuong": "38",
+    "ten": "Dầu turpentine gôm, dầu turpentine gỗ hoặc dầu turpentine sulphate và các loại dầu terpenic khác được sản xuất bằng phương pháp chưng cất hoặc xử lý cách khác từ gỗ cây lá kim; dipentene thô; turpentine sulphit và para-cymene thô khác; dầu thông có chứa alpha-terpineol như thành phần chủ yếu",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "13a7ef52468dd08b1382dac09da67dc52d6e1ccfa692414915605f46babb62c6",
+    "canCu": [
+      {
+        "idCau": "bieu:3805#1",
+        "trich": "Dầu turpentine gôm, dầu turpentine gỗ hoặc dầu turpentine sulphate và các loại dầu terpenic khác được sản xuất bằng phương pháp chưng cất hoặc xử lý cách khác từ gỗ cây lá kim; dipentene thô; turpentine sulphit và para-cymene thô khác; dầu thông có chứa alpha-terpineol như thành phần chủ yếu",
+        "vanTay": "c250e005f0e8979a594556623525c66eba95afbe7b93beb7b23a2907edf1d98d"
+      },
+      {
+        "idCau": "nhom:3805:ct:1#1",
+        "trich": "Nhóm này bao gồm chủ yếu là các sản phẩm giàu terpene (pinene, beta-pinene, limonenes,...) thu được từ quá trình tách lỏng hoặc từ gỗ nhựa của cây lá kim.",
+        "vanTay": "f6fba080bb57386961e9a02448185bbd6fc5a6e2f65a5bfd7c7d3a9d4fccaf07"
+      },
+      {
+        "idCau": "nhom:3805:ct:3#1",
+        "trich": "(1) Các sản phẩm dễ bay hơi của quá trình chưng cất (thông thường bằng sự chiết hơi nước) từ oleoresin (turpentine) tách ra từ cây họ thông hoặc cây lá kim khác (cây tùng, cây thông rụng lá,..).",
+        "vanTay": "d1b26b2e412cb44a58545d08c9f4cee958e8698226d422fd0761553bdd5ed79f"
+      },
+      {
+        "idCau": "nhom:3805:ct:5#1",
+        "trich": "(2) Dầu turpentine gỗ, dầu turpentine sulphate và dầu terpenic khác được sản xuất nhờ quá trình chưng cất hoặc xử lý cách khác của gỗ cây lá kim.",
+        "vanTay": "f6f12672898f27d45cfd319ae35a662b69dfe26635d82a99cf6b5d5e24bb5dae"
+      },
+      {
+        "idCau": "nhom:3805:ct:9#1",
+        "trich": "(3) Dipentene thô là một loại dầu terpenic (chứa đến khoảng 80% dipentene) thu được bằng cách cất phân đoạn turpentine gỗ hoặc như một sản phẩm phụ từ quá trình sản xuất long não tổng hợp.",
+        "vanTay": "3b91fed943d326ebf583feb886f490ff81875e7d185b87374f7b9e1e5f52b547"
+      },
+      {
+        "idCau": "nhom:3805:ct:10#1",
+        "trich": "(4) Turpentine sulphite là một chất lỏng màu vàng dễ bay hơi thu được như một sản phẩm phụ của quá trình sản xuất bột giấy gỗ bởi quá trình sulphite.",
+        "vanTay": "1964e6596938f8406bd30b8e7edde6e55e5a045031b38685cb1f3f8ebc688fc8"
+      },
+      {
+        "idCau": "nhom:3805:ct:11#1",
+        "trich": "(5) Dầu thông là phân đoạn thu được, sau turpentine gỗ, thường trong quá trình chưng cất khô hoặc cất hơi nước gốc có dầu của cây thông.",
+        "vanTay": "e0c8e17bd352fe0271aeac198e7570a963cd74f5612fb557118691430fb373b5"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Dầu turpentine gôm, dầu turpentine gỗ hoặc dầu turpentine sulphate và các loại dầu terpenic khác sản xuất bằng chưng cất hoặc xử lý cách khác từ gỗ cây lá kim; dipentene thô; turpentine sulphit và para-cymene thô khác; dầu thông có chứa alpha-terpineol như thành phần chủ yếu.",
+        "canCu": [
+          {
+            "idCau": "bieu:3805#1",
+            "trich": "Dầu turpentine gôm, dầu turpentine gỗ hoặc dầu turpentine sulphate và các loại dầu terpenic khác được sản xuất bằng phương pháp chưng cất hoặc xử lý cách khác từ gỗ cây lá kim; dipentene thô; turpentine sulphit và para-cymene thô khác; dầu thông có chứa alpha-terpineol như thành phần chủ yếu",
+            "vanTay": "c250e005f0e8979a594556623525c66eba95afbe7b93beb7b23a2907edf1d98d"
+          },
+          {
+            "idCau": "nhom:3805:ct:1#1",
+            "trich": "Nhóm này bao gồm chủ yếu là các sản phẩm giàu terpene (pinene, beta-pinene, limonenes,...) thu được từ quá trình tách lỏng hoặc từ gỗ nhựa của cây lá kim.",
+            "vanTay": "f6fba080bb57386961e9a02448185bbd6fc5a6e2f65a5bfd7c7d3a9d4fccaf07"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Hydrocarbon terpene hoặc terpene tinh khiết hoặc tinh khiết thương phẩm, terpin hydrate và terpineol (Chương 29).",
+        "dich": "chuong:29",
+        "canCu": [
+          {
+            "idCau": "nhom:3805:ct:9#2",
+            "trich": "Dipentene tinh khiết hoặc dipentene tinh khiết loại thương phẩm được phân loại trong nhóm 29.02.",
+            "vanTay": "d312519c9285962fe7abd20afd912304d6235a84b70eb8b43966aef606435192"
+          },
+          {
+            "idCau": "nhom:3805:ct:13#1",
+            "trich": "(a) Hydrocarbon terpene hoặc tecpene tinh khiết hoặc tinh khiết loại thương phẩm, các hydrate terpin và tecpineol (Chương 29).",
+            "vanTay": "4e035fb336ee8427e91bee861a2ad49f598f7750e97a3b79eb415d438aa922c3"
+          }
+        ]
+      },
+      {
+        "moTa": "Tinh dầu lá thông thuộc nhóm 33.01.",
+        "dich": "bieu:3301",
+        "canCu": [
+          {
+            "idCau": "nhom:3805:ct:14#1",
+            "trich": "(b) Tinh dầu lá thông, mà nó là một loại tinh dầu thuộc nhóm 33.01.",
+            "vanTay": "79ea04883afe5fc4d21029a95e494955e6226f4f19843772e22cd0efeca38ad8"
+          }
+        ]
+      },
+      {
+        "moTa": "Dầu colophan (dầu nhựa) thuộc nhóm 38.06.",
+        "dich": "bieu:3806",
+        "canCu": [
+          {
+            "idCau": "nhom:3805:ct:15#1",
+            "trich": "(c) Dầu colophan (dầu nhựa) (nhóm 38.06).",
+            "vanTay": "6f442c6f3d31cb56e177e6717f7e8234cb3c9b46188f6059c23953595fe61def"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "3806",
+        "tenNhom": "Colophan và axit nhựa cây, và các dẫn xuất của chúng; tinh dầu colophan và dầu colophan; gôm nấu chảy lại",
+        "phanRanh": "Nhóm 38.05 bao gồm: Dầu turpentine gôm, dầu turpentine gỗ hoặc dầu turpentine sulphate và các loại dầu terpenic khác được sản xuất bằng phương pháp chưng cất hoặc xử lý cách khác từ gỗ cây lá kim; dipentene thô; turpentine sulphit và para-cymene thô khác; dầu thông có chứa alpha-terpineol như thành phần chủ yếu; phân biệt với nhóm 38.06 (Colophan và axit nhựa cây, và các dẫn xuất của chúng; tinh dầu colophan và dầu colophan; gôm nấu chảy lại) theo bản chất hóa học, mức độ chế biến/pha trộn, tỷ lệ thành phần hoặc quy tắc ưu tiên tại Chú giải Phần VI và Chú giải Chương 38.",
+        "canCu": [
+          {
+            "idCau": "bieu:3805#1",
+            "trich": "Dầu turpentine gôm, dầu turpentine gỗ hoặc dầu turpentine sulphate và các loại dầu terpenic khác được sản xuất bằng phương pháp chưng cất hoặc xử lý cách khác từ gỗ cây lá kim; dipentene thô; turpentine sulphit và para-cymene thô khác; dầu thông có chứa alpha-terpineol như thành phần chủ yếu",
+            "vanTay": "c250e005f0e8979a594556623525c66eba95afbe7b93beb7b23a2907edf1d98d"
+          },
+          {
+            "idCau": "bieu:3806#1",
+            "trich": "Colophan và axit nhựa cây, và các dẫn xuất của chúng; tinh dầu colophan và dầu colophan; gôm nấu chảy lại",
+            "vanTay": "ed6db2b38465df3b2ae101b9487a829c02af0113b53fcd7276267e0fe6f89df9"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:3805",
+        "truc": "Phân nhánh cấp dưới của bieu:3805 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:380510",
+          "bieu:380590"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:380510#1",
+            "trich": "- Dầu turpentine gôm, dầu turpentine gỗ hoặc dầu turpentine sulphate",
+            "vanTay": "e818ea370c5150c17d8c6735f6a19a6c09724f5484973fce182982cf78427e8e"
+          },
+          {
+            "idCau": "bieu:380590#1",
+            "trich": "- Loại khác",
+            "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:380510",
+        "truc": "Phân nhánh cấp dưới của bieu:380510 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38051000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38051000#1",
+            "trich": "- Dầu turpentine gôm, dầu turpentine gỗ hoặc dầu turpentine sulphate",
+            "vanTay": "e818ea370c5150c17d8c6735f6a19a6c09724f5484973fce182982cf78427e8e"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:380590",
+        "truc": "Phân nhánh cấp dưới của bieu:380590 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38059000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38059000#1",
+            "trich": "- Loại khác",
+            "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:3805:8101",
+      "nut": "bieu:3805",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38",
+      "daTri": false,
+      "tap": [
+        "Dầu turpentine gôm, dầu turpentine gỗ hoặc dầu turpentine sulphate và các loại dầu terpenic khác được sản xuất bằng phương pháp chưng cất hoặc xử lý cách khác từ gỗ cây lá kim; dipentene thô; turpentine sulphit và para-cymene thô khác; dầu thông có chứa alpha-terpineol như thành phần chủ yếu"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Dầu turpentine gôm, dầu turpentine gỗ hoặc dầu turpentine sulphate và các loại dầu terpenic khác được sản xuất bằng phương pháp chưng cất hoặc xử lý cách khác từ gỗ cây lá kim; dipentene thô; turpentine sulphit và para-cymene thô khác; dầu thông có chứa alpha-terpineol như thành phần chủ yếu\" tại bieu:3805 không?",
+      "nguon": "bieu:3805#1",
+      "trich": "Dầu turpentine gôm, dầu turpentine gỗ hoặc dầu turpentine sulphate và các loại dầu terpenic khác được sản xuất bằng phương pháp chưng cất hoặc xử lý cách khác từ gỗ cây lá kim; dipentene thô; turpentine sulphit và para-cymene thô khác; dầu thông có chứa alpha-terpineol như thành phần chủ yếu",
+      "vanTay": "c250e005f0e8979a594556623525c66eba95afbe7b93beb7b23a2907edf1d98d"
+    },
+    {
+      "id": "hs:bieu:380510:8101",
+      "nut": "bieu:380510",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3805",
+      "daTri": false,
+      "tap": [
+        "Dầu turpentine gôm, dầu turpentine gỗ hoặc dầu turpentine sulphate"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Dầu turpentine gôm, dầu turpentine gỗ hoặc dầu turpentine sulphate\" tại bieu:380510 không?",
+      "nguon": "bieu:380510#1",
+      "trich": "- Dầu turpentine gôm, dầu turpentine gỗ hoặc dầu turpentine sulphate",
+      "vanTay": "e818ea370c5150c17d8c6735f6a19a6c09724f5484973fce182982cf78427e8e"
+    },
+    {
+      "id": "hs:bieu:38051000:8101",
+      "nut": "bieu:38051000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_380510",
+      "daTri": false,
+      "tap": [
+        "Dầu turpentine gôm, dầu turpentine gỗ hoặc dầu turpentine sulphate"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Dầu turpentine gôm, dầu turpentine gỗ hoặc dầu turpentine sulphate\" tại bieu:38051000 không?",
+      "nguon": "bieu:38051000#1",
+      "trich": "- Dầu turpentine gôm, dầu turpentine gỗ hoặc dầu turpentine sulphate",
+      "vanTay": "e818ea370c5150c17d8c6735f6a19a6c09724f5484973fce182982cf78427e8e"
+    },
+    {
+      "id": "hs:bieu:380590:8101",
+      "nut": "bieu:380590",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3805",
+      "daTri": false,
+      "tap": [
+        "Dầu turpentine gôm, dầu turpentine gỗ hoặc dầu turpentine sulphate"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Dầu turpentine gôm, dầu turpentine gỗ hoặc dầu turpentine sulphate\" (bị loại trừ khỏi nhánh Loại khác bieu:380590) không?",
+      "nguon": "bieu:380510#1",
+      "trich": "- Dầu turpentine gôm, dầu turpentine gỗ hoặc dầu turpentine sulphate",
+      "vanTay": "e818ea370c5150c17d8c6735f6a19a6c09724f5484973fce182982cf78427e8e"
+    },
+    {
+      "id": "hs:bieu:38059000:8101",
+      "nut": "bieu:38059000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc phạm vi \"- Loại khác\" tại bieu:38059000 không?",
+      "nguon": "bieu:38059000#1",
+      "trich": "- Loại khác",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:380510",
+      "maSo": "380510",
+      "cap": 6,
+      "ten": "- Dầu turpentine gôm, dầu turpentine gỗ hoặc dầu turpentine sulphate",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3805 thỏa mãn trực tiếp mô tả của mã 380510: Dầu turpentine gôm, dầu turpentine gỗ hoặc dầu turpentine sulphate.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:380510:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:380510#1",
+          "trich": "- Dầu turpentine gôm, dầu turpentine gỗ hoặc dầu turpentine sulphate",
+          "vanTay": "e818ea370c5150c17d8c6735f6a19a6c09724f5484973fce182982cf78427e8e"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:380590",
+      "maSo": "380590",
+      "cap": 6,
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (380590) cho các sản phẩm thuộc bieu:3805 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:380590:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:380510",
+          "maSo": "380510",
+          "lyDo": "Không thuộc loại: Dầu turpentine gôm, dầu turpentine gỗ hoặc dầu turpentine sulphate",
+          "canCu": [
+            {
+              "idCau": "bieu:380510#1",
+              "trich": "- Dầu turpentine gôm, dầu turpentine gỗ hoặc dầu turpentine sulphate",
+              "vanTay": "e818ea370c5150c17d8c6735f6a19a6c09724f5484973fce182982cf78427e8e"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:380590#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:38051000",
+      "maSo": "38051000",
+      "cap": 8,
+      "ten": "- Dầu turpentine gôm, dầu turpentine gỗ hoặc dầu turpentine sulphate",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3805 thỏa mãn trực tiếp mô tả của mã 38051000: Dầu turpentine gôm, dầu turpentine gỗ hoặc dầu turpentine sulphate.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38051000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38051000#1",
+          "trich": "- Dầu turpentine gôm, dầu turpentine gỗ hoặc dầu turpentine sulphate",
+          "vanTay": "e818ea370c5150c17d8c6735f6a19a6c09724f5484973fce182982cf78427e8e"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38059000",
+      "maSo": "38059000",
+      "cap": 8,
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (38059000) cho các sản phẩm thuộc bieu:380590 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38059000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38059000#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

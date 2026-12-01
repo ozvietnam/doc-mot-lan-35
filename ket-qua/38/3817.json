@@ -1,0 +1,205 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "3817",
+    "nut": "bieu:3817",
+    "chuong": "38",
+    "ten": "Các loại alkylbenzen hỗn hợp và các loại alkylnaphthalene hỗn hợp, trừ các chất thuộc nhóm 27.07 hoặc nhóm 29.02",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "5eedf63c60accfa50650f31424b9fa5debedaad3244d5fb01938192ee7588d5c",
+    "canCu": [
+      {
+        "idCau": "bieu:3817#1",
+        "trich": "Các loại alkylbenzen hỗn hợp và các loại alkylnaphthalene hỗn hợp, trừ các chất thuộc nhóm 27.07 hoặc nhóm 29.02",
+        "vanTay": "48cb25f4d036e7a3172ed1c7bca872ec8a5e03975422686d305ead58b73098a5"
+      },
+      {
+        "idCau": "nhom:3817:ct:1#1",
+        "trich": "Nhóm này bao gồm các alkylbenzen hỗn hợp và các alkylnaphthalen hỗn hợp thu được bằng cách alkyl hóa benzene và naphthalene.",
+        "vanTay": "a729821583bd4445da6a28c846bd4b52534c456b846928c7c19dce2bdc9f99b0"
+      },
+      {
+        "idCau": "nhom:3817:ct:1#2",
+        "trich": "Chúng có chuỗi khá dài và không như loại đã đề cập ở phần thứ hai của phần nội dung thuộc nhóm 27.07.",
+        "vanTay": "af3d49f382eb62d4eef56eb5ca0dac3c5d839e1c7a2327010852a1b046ca3117"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Các loại alkylbenzen hỗn hợp và các loại alkylnaphthalene hỗn hợp thu được bằng cách alkyl hóa benzen và naphthalen, trừ các chất thuộc nhóm 27.07 hoặc nhóm 29.02.",
+        "canCu": [
+          {
+            "idCau": "bieu:3817#1",
+            "trich": "Các loại alkylbenzen hỗn hợp và các loại alkylnaphthalene hỗn hợp, trừ các chất thuộc nhóm 27.07 hoặc nhóm 29.02",
+            "vanTay": "48cb25f4d036e7a3172ed1c7bca872ec8a5e03975422686d305ead58b73098a5"
+          },
+          {
+            "idCau": "nhom:3817:ct:1#1",
+            "trich": "Nhóm này bao gồm các alkylbenzen hỗn hợp và các alkylnaphthalen hỗn hợp thu được bằng cách alkyl hóa benzene và naphthalene.",
+            "vanTay": "a729821583bd4445da6a28c846bd4b52534c456b846928c7c19dce2bdc9f99b0"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Các hỗn hợp hydrocarbon thơm thu được từ chưng cất hắc ín than đá ở nhiệt độ cao thuộc nhóm 27.07 và các đồng phân hoặc hỗn hợp đồng phân xác định về mặt hóa học thuộc nhóm 29.02.",
+        "dich": "bieu:2902",
+        "canCu": [
+          {
+            "idCau": "bieu:3817#1",
+            "trich": "Các loại alkylbenzen hỗn hợp và các loại alkylnaphthalene hỗn hợp, trừ các chất thuộc nhóm 27.07 hoặc nhóm 29.02",
+            "vanTay": "48cb25f4d036e7a3172ed1c7bca872ec8a5e03975422686d305ead58b73098a5"
+          },
+          {
+            "idCau": "nhom:3817:ct:1#2",
+            "trich": "Chúng có chuỗi khá dài và không như loại đã đề cập ở phần thứ hai của phần nội dung thuộc nhóm 27.07.",
+            "vanTay": "af3d49f382eb62d4eef56eb5ca0dac3c5d839e1c7a2327010852a1b046ca3117"
+          },
+          {
+            "idCau": "nhom:3817:ct:2#1",
+            "trich": "Nhóm này không bao gồm các hỗn hợp của các đồng phân thuộc nhóm 29.02.",
+            "vanTay": "a1bc95976d316bb9ec078e37ec6facd4387cd415c78395531010876c807554f9"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [],
+    "khongCanhTranh": [],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:3817",
+        "truc": "Phân nhánh cấp dưới của bieu:3817 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:381700"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:381700#1",
+            "trich": "Các loại alkylbenzen hỗn hợp và các loại alkylnaphthalene hỗn hợp, trừ các chất thuộc nhóm 27.07 hoặc nhóm 29.02",
+            "vanTay": "48cb25f4d036e7a3172ed1c7bca872ec8a5e03975422686d305ead58b73098a5"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:381700",
+        "truc": "Phân nhánh cấp dưới của bieu:381700 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38170000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38170000#1",
+            "trich": "Các loại alkylbenzen hỗn hợp và các loại alkylnaphthalene hỗn hợp, trừ các chất thuộc nhóm 27.07 hoặc nhóm 29.02",
+            "vanTay": "48cb25f4d036e7a3172ed1c7bca872ec8a5e03975422686d305ead58b73098a5"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:3817:8101",
+      "nut": "bieu:3817",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38",
+      "daTri": false,
+      "tap": [
+        "Các loại alkylbenzen hỗn hợp và các loại alkylnaphthalene hỗn hợp, trừ các chất thuộc nhóm 27.07 hoặc nhóm 29.02"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Các loại alkylbenzen hỗn hợp và các loại alkylnaphthalene hỗn hợp, trừ các chất thuộc nhóm 27.07 hoặc nhóm 29.02\" tại bieu:3817 không?",
+      "nguon": "bieu:3817#1",
+      "trich": "Các loại alkylbenzen hỗn hợp và các loại alkylnaphthalene hỗn hợp, trừ các chất thuộc nhóm 27.07 hoặc nhóm 29.02",
+      "vanTay": "48cb25f4d036e7a3172ed1c7bca872ec8a5e03975422686d305ead58b73098a5"
+    },
+    {
+      "id": "hs:bieu:381700:8101",
+      "nut": "bieu:381700",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3817",
+      "daTri": false,
+      "tap": [
+        "Các loại alkylbenzen hỗn hợp và các loại alkylnaphthalene hỗn hợp, trừ các chất thuộc nhóm 27.07 hoặc nhóm 29.02"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Các loại alkylbenzen hỗn hợp và các loại alkylnaphthalene hỗn hợp, trừ các chất thuộc nhóm 27.07 hoặc nhóm 29.02\" tại bieu:381700 không?",
+      "nguon": "bieu:381700#1",
+      "trich": "Các loại alkylbenzen hỗn hợp và các loại alkylnaphthalene hỗn hợp, trừ các chất thuộc nhóm 27.07 hoặc nhóm 29.02",
+      "vanTay": "48cb25f4d036e7a3172ed1c7bca872ec8a5e03975422686d305ead58b73098a5"
+    },
+    {
+      "id": "hs:bieu:38170000:8101",
+      "nut": "bieu:38170000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_381700",
+      "daTri": false,
+      "tap": [
+        "Các loại alkylbenzen hỗn hợp và các loại alkylnaphthalene hỗn hợp, trừ các chất thuộc nhóm 27.07 hoặc nhóm 29.02"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Các loại alkylbenzen hỗn hợp và các loại alkylnaphthalene hỗn hợp, trừ các chất thuộc nhóm 27.07 hoặc nhóm 29.02\" tại bieu:38170000 không?",
+      "nguon": "bieu:38170000#1",
+      "trich": "Các loại alkylbenzen hỗn hợp và các loại alkylnaphthalene hỗn hợp, trừ các chất thuộc nhóm 27.07 hoặc nhóm 29.02",
+      "vanTay": "48cb25f4d036e7a3172ed1c7bca872ec8a5e03975422686d305ead58b73098a5"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:381700",
+      "maSo": "381700",
+      "cap": 6,
+      "ten": "Các loại alkylbenzen hỗn hợp và các loại alkylnaphthalene hỗn hợp, trừ các chất thuộc nhóm 27.07 hoặc nhóm 29.02",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3817 thỏa mãn trực tiếp mô tả của mã 381700: Các loại alkylbenzen hỗn hợp và các loại alkylnaphthalene hỗn hợp, trừ các chất thuộc nhóm 27.07 hoặc nhóm 29.02.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:381700:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:381700#1",
+          "trich": "Các loại alkylbenzen hỗn hợp và các loại alkylnaphthalene hỗn hợp, trừ các chất thuộc nhóm 27.07 hoặc nhóm 29.02",
+          "vanTay": "48cb25f4d036e7a3172ed1c7bca872ec8a5e03975422686d305ead58b73098a5"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:38170000",
+      "maSo": "38170000",
+      "cap": 8,
+      "ten": "Các loại alkylbenzen hỗn hợp và các loại alkylnaphthalene hỗn hợp, trừ các chất thuộc nhóm 27.07 hoặc nhóm 29.02",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3817 thỏa mãn trực tiếp mô tả của mã 38170000: Các loại alkylbenzen hỗn hợp và các loại alkylnaphthalene hỗn hợp, trừ các chất thuộc nhóm 27.07 hoặc nhóm 29.02.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38170000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38170000#1",
+          "trich": "Các loại alkylbenzen hỗn hợp và các loại alkylnaphthalene hỗn hợp, trừ các chất thuộc nhóm 27.07 hoặc nhóm 29.02",
+          "vanTay": "48cb25f4d036e7a3172ed1c7bca872ec8a5e03975422686d305ead58b73098a5"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

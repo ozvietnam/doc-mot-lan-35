@@ -1,0 +1,781 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "3809",
+    "nut": "bieu:3809",
+    "chuong": "38",
+    "ten": "Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "cab563ac2d146220b626f86b3301d72e7244bbaed4314040c0f79839a55964d7",
+    "canCu": [
+      {
+        "idCau": "bieu:3809#1",
+        "trich": "Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
+        "vanTay": "9b9af3ebf02e4ee374267b4e2dd253dcf8d583fba2dfe22b743e3356b06adc57"
+      },
+      {
+        "idCau": "nhom:3809:ct:1#1",
+        "trich": "Phạm vi các sản phẩm và chế phẩm thuộc nhóm này khá rộng, phần lớn được sử dụng trong quá trình chế biến và hoàn thiện chỉ sợi, vải, giấy, bìa, da thuộc hoặc các vật liệu tương tự, chưa được chi tiết hoặc ghi ở nơi nào khác trong Danh mục.",
+        "vanTay": "f8ecb7566bbd51fdd2a9a605726339de7b73e9acfd890bdae371d093537e1e4c"
+      },
+      {
+        "idCau": "nhom:3809:ct:10#1",
+        "trich": "(5) Các tác nhân làm giảm độ bóng được điều chế để giảm độ láng hoặc độ bóng của vải sợi.",
+        "vanTay": "0195c61c12f905f1fb5a671d5b5f630482cf7b8ebd1443e1873e5428ddaf249c"
+      },
+      {
+        "idCau": "nhom:3809:ct:12#1",
+        "trich": "(6) Các chế phẩm làm chậm cháy dựa trên các muối amoni, các hợp chất của bo, nitơ, brôm hoặc phốt pho hoặc các công thức dựa trên các chất hữu cơ đã được clo hóa với oxit antimon hoặc các oxit khác.",
+        "vanTay": "b6f6d21b7565c52cc5114b8f8cb040f52990bacb4baa6993ec1b66f023be9f0f"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác.",
+        "canCu": [
+          {
+            "idCau": "bieu:3809#1",
+            "trich": "Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
+            "vanTay": "9b9af3ebf02e4ee374267b4e2dd253dcf8d583fba2dfe22b743e3356b06adc57"
+          },
+          {
+            "idCau": "nhom:3809:ct:1#1",
+            "trich": "Phạm vi các sản phẩm và chế phẩm thuộc nhóm này khá rộng, phần lớn được sử dụng trong quá trình chế biến và hoàn thiện chỉ sợi, vải, giấy, bìa, da thuộc hoặc các vật liệu tương tự, chưa được chi tiết hoặc ghi ở nơi nào khác trong Danh mục.",
+            "vanTay": "f8ecb7566bbd51fdd2a9a605726339de7b73e9acfd890bdae371d093537e1e4c"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Các chế phẩm dùng để xử lý bằng dầu hoặc mỡ cho vật liệu dệt, da thuộc, da lông hoặc vật liệu khác (nhóm 27.10 hoặc 34.03).",
+        "dich": "bieu:3403",
+        "canCu": [
+          {
+            "idCau": "nhom:3809:ct:11#1",
+            "trich": "Các chế phẩm được phân loại ở đây không nên bị nhầm lẫn với các loại sơn (nhóm 32.08, 32.09 hoặc 32.10), hoặc các chế phẩm bôi trơn để bôi dầu hoặc bôi mỡ cho lên (nhóm 27.10 hoặc 34.03)",
+            "vanTay": "f44bda9f08e0054f9f0a574abc919655f9392ba3b2e90cf0216996a4f4a03b22"
+          },
+          {
+            "idCau": "nhom:3809:ct:29#1",
+            "trich": "(a) Các chế phẩm loại sử dụng để xử lý dầu hoặc mỡ của các vật liệu dệt, da thuộc, da lông hoặc các vật liệu khác (nhóm 27.10 hoặc 34.03).",
+            "vanTay": "14231932288b202a7b21660ee2e3e3309a418ef1066ec3a5998e131227126b84"
+          }
+        ]
+      },
+      {
+        "moTa": "Các nguyên tố hoặc hợp chất đã xác định về mặt hóa học riêng biệt (Chương 28, 29); thuốc màu, chất màu đã điều chế, sơn (Chương 32).",
+        "dich": "chuong:32",
+        "canCu": [
+          {
+            "idCau": "nhom:3809:ct:30#1",
+            "trich": "(b) Các nguyên tố hoặc các hợp chất đã được xác định về mặt hóa học riêng biệt (thường thuộc Chương 28 hoặc 29)",
+            "vanTay": "424f9c8a5660c6ddaca833eca7d2c7485d234bf282e4ed6384dce1f9bfbf2e22"
+          },
+          {
+            "idCau": "nhom:3809:ct:31#1",
+            "trich": "(c) Các thuốc màu, chất màu đã điều chế, sơn,... (Chương 32).",
+            "vanTay": "58481362b4c2fe389bbb000948c19d2323ebd1e79f398c0f7254269306af1ceb"
+          }
+        ]
+      },
+      {
+        "moTa": "Các chất hoặc chế phẩm hữu cơ hoạt động bề mặt (ví dụ chất trợ nhuộm thuộc nhóm 34.02); tinh bột biến tính, hồ tinh bột đơn thuần thuộc nhóm 35.05.",
+        "dich": "bieu:3402",
+        "canCu": [
+          {
+            "idCau": "nhom:3809:ct:32#1",
+            "trich": "(d) Các chất hoặc các chế phẩm hữu cơ hoạt động bề mặt, ví dụ, chất trợ nhuộm, thuộc nhóm 34.02",
+            "vanTay": "617482183b909f48fea3c0fe6467953b957e20152d465914b5a4edfb856eb1c3"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "3505",
+        "tenNhom": "Dextrin và các dạng tinh bột biến tính khác (ví dụ, tinh bột đã tiền gelatin hóa hoặc este hóa); các loại keo dựa trên tinh bột, hoặc dextrin hoặc các dạng tinh bột biến tính khác",
+        "phanRanh": "Nhóm 38.09 bao gồm: Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác; phân biệt với nhóm 35.05 (Dextrin và các dạng tinh bột biến tính khác (ví dụ, tinh bột đã tiền gelatin hóa hoặc este hóa); các loại keo dựa trên tinh bột, hoặc dextrin hoặc các dạng tinh bột biến tính khác) theo bản chất hóa học, mức độ chế biến/pha trộn, tỷ lệ thành phần hoặc quy tắc ưu tiên tại Chú giải Phần VI và Chú giải Chương 38.",
+        "canCu": [
+          {
+            "idCau": "bieu:3809#1",
+            "trich": "Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
+            "vanTay": "9b9af3ebf02e4ee374267b4e2dd253dcf8d583fba2dfe22b743e3356b06adc57"
+          },
+          {
+            "idCau": "bieu:3505#1",
+            "trich": "Dextrin và các dạng tinh bột biến tính khác (ví dụ, tinh bột đã tiền gelatin hóa hoặc este hóa); các loại keo dựa trên tinh bột, hoặc dextrin hoặc các dạng tinh bột biến tính khác",
+            "vanTay": "32679993e9e67e4e8543478592d16bb9d7e95e586cf445128bf8a175c5c743ac"
+          }
+        ]
+      },
+      {
+        "nhom": "3402",
+        "tenNhom": "Chất hữu cơ hoạt động bề mặt (trừ xà phòng); các chế phẩm hoạt động bề mặt, các chế phẩm dùng để giặt, rửa (kể cả các chế phẩm dùng để giặt, rửa phụ trợ) và các chế phẩm làm sạch, có hoặc không chứa xà phòng, trừ các loại thuộc nhóm 34.01",
+        "phanRanh": "Nhóm 38.09 bao gồm: Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác; phân biệt với nhóm 34.02 (Chất hữu cơ hoạt động bề mặt (trừ xà phòng); các chế phẩm hoạt động bề mặt, các chế phẩm dùng để giặt, rửa (kể cả các chế phẩm dùng để giặt, rửa phụ trợ) và các chế phẩm làm sạch, có hoặc không chứa xà phòng, trừ các loại thuộc nhóm 34.01) theo bản chất hóa học, mức độ chế biến/pha trộn, tỷ lệ thành phần hoặc quy tắc ưu tiên tại Chú giải Phần VI và Chú giải Chương 38.",
+        "canCu": [
+          {
+            "idCau": "bieu:3809#1",
+            "trich": "Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
+            "vanTay": "9b9af3ebf02e4ee374267b4e2dd253dcf8d583fba2dfe22b743e3356b06adc57"
+          },
+          {
+            "idCau": "bieu:3402#1",
+            "trich": "Chất hữu cơ hoạt động bề mặt (trừ xà phòng); các chế phẩm hoạt động bề mặt, các chế phẩm dùng để giặt, rửa (kể cả các chế phẩm dùng để giặt, rửa phụ trợ) và các chế phẩm làm sạch, có hoặc không chứa xà phòng, trừ các loại thuộc nhóm 34.01",
+            "vanTay": "c3d4efd295e4fc04a5df2abb694da4d5a25843693dd59450676b2ef528250a55"
+          }
+        ]
+      },
+      {
+        "nhom": "3204",
+        "tenNhom": "Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học",
+        "phanRanh": "Nhóm 38.09 bao gồm: Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác; phân biệt với nhóm 32.04 (Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học) theo bản chất hóa học, mức độ chế biến/pha trộn, tỷ lệ thành phần hoặc quy tắc ưu tiên tại Chú giải Phần VI và Chú giải Chương 38.",
+        "canCu": [
+          {
+            "idCau": "bieu:3809#1",
+            "trich": "Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
+            "vanTay": "9b9af3ebf02e4ee374267b4e2dd253dcf8d583fba2dfe22b743e3356b06adc57"
+          },
+          {
+            "idCau": "bieu:3204#1",
+            "trich": "Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học",
+            "vanTay": "f910e7d099b8896045e03c531587b7157b4172f1e7685d7a4f58a93366bed231"
+          }
+        ]
+      },
+      {
+        "nhom": "3208",
+        "tenNhom": "Sơn và vecni (kể cả men tráng (enamels) và dầu bóng) làm từ các loại polyme tổng hợp hoặc các polyme tự nhiên đã biến đổi về mặt hóa học, đã phân tán hoặc hòa tan trong môi trường không chứa nước; các dung dịch như đã ghi trong Chú giải 4 của Chương này",
+        "phanRanh": "Nhóm 38.09 bao gồm: Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác; phân biệt với nhóm 32.08 (Sơn và vecni (kể cả men tráng (enamels) và dầu bóng) làm từ các loại polyme tổng hợp hoặc các polyme tự nhiên đã biến đổi về mặt hóa học, đã phân tán hoặc hòa tan trong môi trường không chứa nước; các dung dịch như đã ghi trong Chú giải 4 của Chương này) theo bản chất hóa học, mức độ chế biến/pha trộn, tỷ lệ thành phần hoặc quy tắc ưu tiên tại Chú giải Phần VI và Chú giải Chương 38.",
+        "canCu": [
+          {
+            "idCau": "bieu:3809#1",
+            "trich": "Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
+            "vanTay": "9b9af3ebf02e4ee374267b4e2dd253dcf8d583fba2dfe22b743e3356b06adc57"
+          },
+          {
+            "idCau": "bieu:3208#1",
+            "trich": "Sơn và vecni (kể cả men tráng (enamels) và dầu bóng) làm từ các loại polyme tổng hợp hoặc các polyme tự nhiên đã biến đổi về mặt hóa học, đã phân tán hoặc hòa tan trong môi trường không chứa nước; các dung dịch như đã ghi trong Chú giải 4 của Chương này",
+            "vanTay": "8963c0539aed3d3a7f0ecedd42166a9eb0f7d334a1f2e01086e8200a0a0066e4"
+          }
+        ]
+      },
+      {
+        "nhom": "3403",
+        "tenNhom": "Các chế phẩm bôi trơn (kể cả các chế phẩm dầu cắt, các chế phẩm dùng cho việc tháo bu lông hoặc đai ốc, các chế phẩm chống gỉ hoặc chống mài mòn và các chế phẩm dùng cho việc tách khuôn đúc, có thành phần cơ bản là dầu bôi trơn) và các chế phẩm dùng để xử lý bằng dầu hoặc mỡ cho các vật liệu dệt, da thuộc, da lông hoặc các vật liệu khác, nhưng trừ các chế phẩm có thành phần cơ bản chứa từ 70% trở lên tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum",
+        "phanRanh": "Nhóm 38.09 bao gồm: Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác; phân biệt với nhóm 34.03 (Các chế phẩm bôi trơn (kể cả các chế phẩm dầu cắt, các chế phẩm dùng cho việc tháo bu lông hoặc đai ốc, các chế phẩm chống gỉ hoặc chống mài mòn và các chế phẩm dùng cho việc tách khuôn đúc, có thành phần cơ bản là dầu bôi trơn) và các chế phẩm dùng để xử lý bằng dầu hoặc mỡ cho các vật liệu dệt, da thuộc, da lông hoặc các vật liệu khác, nhưng trừ các chế phẩm có thành phần cơ bản chứa từ 70% trở lên tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum) theo bản chất hóa học, mức độ chế biến/pha trộn, tỷ lệ thành phần hoặc quy tắc ưu tiên tại Chú giải Phần VI và Chú giải Chương 38.",
+        "canCu": [
+          {
+            "idCau": "bieu:3809#1",
+            "trich": "Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
+            "vanTay": "9b9af3ebf02e4ee374267b4e2dd253dcf8d583fba2dfe22b743e3356b06adc57"
+          },
+          {
+            "idCau": "bieu:3403#1",
+            "trich": "Các chế phẩm bôi trơn (kể cả các chế phẩm dầu cắt, các chế phẩm dùng cho việc tháo bu lông hoặc đai ốc, các chế phẩm chống gỉ hoặc chống mài mòn và các chế phẩm dùng cho việc tách khuôn đúc, có thành phần cơ bản là dầu bôi trơn) và các chế phẩm dùng để xử lý bằng dầu hoặc mỡ cho các vật liệu dệt, da thuộc, da lông hoặc các vật liệu khác, nhưng trừ các chế phẩm có thành phần cơ bản chứa từ 70% trở lên tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum",
+            "vanTay": "8063479d747cf70f38eb7ff48f01542d83f11ad06564e70f5f36bf9ba2bb0b90"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [
+      {
+        "nhom": "3401",
+        "tenNhom": "Xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng như xà phòng, ở dạng thanh, bánh, được nén thành miếng hoặc hình dạng nhất định, có hoặc không chứa xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng để làm sạch da, ở dạng lỏng hoặc ở dạng kem và đã được đóng gói để bán lẻ, có hoặc không chứa xà phòng; giấy, mền xơ, nỉ và sản phẩm không dệt, đã thấm tẩm, tráng hoặc phủ xà phòng hoặc chất tẩy",
+        "lyDo": "Nhóm 3401 (Xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng như xà phòng, ở dạng thanh, bánh, được nén thành miếng hoặc hình dạng nhất định, có hoặc không chứa xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng để làm sạch da, ở dạng lỏng hoặc ở dạng kem và đã được đóng gói để bán lẻ, có hoặc không chứa xà phòng; giấy, mền xơ, nỉ và sản phẩm không dệt, đã thấm tẩm, tráng hoặc phủ xà phòng hoặc chất tẩy) có bản chất hàng hóa và phạm vi định danh khác biệt rõ rệt với nhóm 3809 (Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác), chỉ trùng từ khóa bề mặt trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:3809#1",
+            "trich": "Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
+            "vanTay": "9b9af3ebf02e4ee374267b4e2dd253dcf8d583fba2dfe22b743e3356b06adc57"
+          },
+          {
+            "idCau": "bieu:3401#1",
+            "trich": "Xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng như xà phòng, ở dạng thanh, bánh, được nén thành miếng hoặc hình dạng nhất định, có hoặc không chứa xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng để làm sạch da, ở dạng lỏng hoặc ở dạng kem và đã được đóng gói để bán lẻ, có hoặc không chứa xà phòng; giấy, mền xơ, nỉ và sản phẩm không dệt, đã thấm tẩm, tráng hoặc phủ xà phòng hoặc chất tẩy",
+            "vanTay": "5a20c23730c49f9f31902568ab8bff36e08f16dfe863a6f905621e481dc82b66"
+          }
+        ]
+      },
+      {
+        "nhom": "3808",
+        "tenNhom": "Thuốc trừ côn trùng, thuốc diệt loài gặm nhấm, thuốc trừ nấm, thuốc diệt cỏ, thuốc chống nẩy mầm và thuốc điều hòa sinh trưởng cây trồng, thuốc khử trùng và các sản phẩm tương tự, được làm thành dạng nhất định hoặc đóng gói để bán lẻ hoặc như các chế phẩm hoặc sản phẩm (ví dụ, băng, bấc và nến đã xử lý lưu huỳnh và giấy bẫy ruồi)",
+        "lyDo": "Nhóm 3808 (Thuốc trừ côn trùng, thuốc diệt loài gặm nhấm, thuốc trừ nấm, thuốc diệt cỏ, thuốc chống nẩy mầm và thuốc điều hòa sinh trưởng cây trồng, thuốc khử trùng và các sản phẩm tương tự, được làm thành dạng nhất định hoặc đóng gói để bán lẻ hoặc như các chế phẩm hoặc sản phẩm (ví dụ, băng, bấc và nến đã xử lý lưu huỳnh và giấy bẫy ruồi)) có bản chất hàng hóa và phạm vi định danh khác biệt rõ rệt với nhóm 3809 (Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác), chỉ trùng từ khóa bề mặt trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:3809#1",
+            "trich": "Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
+            "vanTay": "9b9af3ebf02e4ee374267b4e2dd253dcf8d583fba2dfe22b743e3356b06adc57"
+          },
+          {
+            "idCau": "bieu:3808#1",
+            "trich": "Thuốc trừ côn trùng, thuốc diệt loài gặm nhấm, thuốc trừ nấm, thuốc diệt cỏ, thuốc chống nẩy mầm và thuốc điều hòa sinh trưởng cây trồng, thuốc khử trùng và các sản phẩm tương tự, được làm thành dạng nhất định hoặc đóng gói để bán lẻ hoặc như các chế phẩm hoặc sản phẩm (ví dụ, băng, bấc và nến đã xử lý lưu huỳnh và giấy bẫy ruồi)",
+            "vanTay": "0b3f8a69b196788ab5e66554436363635facad4e4bb32948aa1340f2a8439327"
+          }
+        ]
+      },
+      {
+        "nhom": "3825",
+        "tenNhom": "Các sản phẩm còn lại của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan, chưa được chi tiết hoặc ghi ở nơi khác; rác thải đô thị; bùn cặn của nước thải; các chất thải khác được nêu ở Chú giải 6 của Chương này",
+        "lyDo": "Nhóm 3825 (Các sản phẩm còn lại của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan, chưa được chi tiết hoặc ghi ở nơi khác; rác thải đô thị; bùn cặn của nước thải; các chất thải khác được nêu ở Chú giải 6 của Chương này) có bản chất hàng hóa và phạm vi định danh khác biệt rõ rệt với nhóm 3809 (Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác), chỉ trùng từ khóa bề mặt trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:3809#1",
+            "trich": "Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
+            "vanTay": "9b9af3ebf02e4ee374267b4e2dd253dcf8d583fba2dfe22b743e3356b06adc57"
+          },
+          {
+            "idCau": "bieu:3825#1",
+            "trich": "Các sản phẩm còn lại của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan, chưa được chi tiết hoặc ghi ở nơi khác; rác thải đô thị; bùn cặn của nước thải; các chất thải khác được nêu ở Chú giải 6 của Chương này",
+            "vanTay": "b43b435edb0081dca2ddcc9b7b72ec03f0f2157d2f8db610d730dbd4241df739"
+          }
+        ]
+      },
+      {
+        "nhom": "4504",
+        "tenNhom": "Lie kết dính (có hoặc không có chất gắn) và các sản phẩm bằng lie kết dính",
+        "lyDo": "Nhóm 4504 (Lie kết dính (có hoặc không có chất gắn) và các sản phẩm bằng lie kết dính) có bản chất hàng hóa và phạm vi định danh khác biệt rõ rệt với nhóm 3809 (Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác), chỉ trùng từ khóa bề mặt trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:3809#1",
+            "trich": "Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
+            "vanTay": "9b9af3ebf02e4ee374267b4e2dd253dcf8d583fba2dfe22b743e3356b06adc57"
+          },
+          {
+            "idCau": "bieu:4504#1",
+            "trich": "Lie kết dính (có hoặc không có chất gắn) và các sản phẩm bằng lie kết dính",
+            "vanTay": "90370b5c2dc85baa7be443a9ffac7e7b41d4dce21abb644a414ab9323ca23c23"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:3809",
+        "truc": "Phân nhánh cấp dưới của bieu:3809 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:380910",
+          "bieu:38099"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:380910#1",
+            "trich": "- Dựa trên thành phần cơ bản là tinh bột",
+            "vanTay": "b134fbca552a3847ab1d3637a76a624ab05dc936e9d99b4e943448bf14bd39db"
+          },
+          {
+            "idCau": "bieu:38099#1",
+            "trich": "- Loại khác:",
+            "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:380910",
+        "truc": "Phân nhánh cấp dưới của bieu:380910 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38091000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38091000#1",
+            "trich": "- Dựa trên thành phần cơ bản là tinh bột",
+            "vanTay": "b134fbca552a3847ab1d3637a76a624ab05dc936e9d99b4e943448bf14bd39db"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:38099",
+        "truc": "Phân nhánh cấp dưới của bieu:38099 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:380991",
+          "bieu:380992",
+          "bieu:380993"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:380991#1",
+            "trich": "- - Loại dùng trong công nghiệp dệt hoặc các ngành công nghiệp tương tự:",
+            "vanTay": "e29553bfc3189841dd327faa5d8cef57154f120f62284a05c69dd45dc7d3c05c"
+          },
+          {
+            "idCau": "bieu:380992#1",
+            "trich": "- - Loại dùng trong công nghiệp giấy hoặc các ngành công nghiệp tương tự",
+            "vanTay": "d47456b9086fd95944b8b244fb03f95cc4feff3b126c01395a2658fd630c4857"
+          },
+          {
+            "idCau": "bieu:380993#1",
+            "trich": "- - Loại dùng trong công nghiệp thuộc da hoặc các ngành công nghiệp tương tự",
+            "vanTay": "9f3c52019f4765baeffe562b7f810f16db3e716d99cc2527f279ebed0639a158"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:380991",
+        "truc": "Phân nhánh cấp dưới của bieu:380991 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38099110",
+          "bieu:38099190"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38099110#1",
+            "trich": "- - - Tác nhân làm mềm (softening agents)",
+            "vanTay": "ce8c54602eb414c692b17307184b0bc10603dc331f10562edbdbd7da16225310"
+          },
+          {
+            "idCau": "bieu:38099190#1",
+            "trich": "- - - Loại khác",
+            "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:380992",
+        "truc": "Phân nhánh cấp dưới của bieu:380992 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38099200"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38099200#1",
+            "trich": "- - Loại dùng trong công nghiệp giấy hoặc các ngành công nghiệp tương tự",
+            "vanTay": "d47456b9086fd95944b8b244fb03f95cc4feff3b126c01395a2658fd630c4857"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:380993",
+        "truc": "Phân nhánh cấp dưới của bieu:380993 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38099300"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38099300#1",
+            "trich": "- - Loại dùng trong công nghiệp thuộc da hoặc các ngành công nghiệp tương tự",
+            "vanTay": "9f3c52019f4765baeffe562b7f810f16db3e716d99cc2527f279ebed0639a158"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:3809:8101",
+      "nut": "bieu:3809",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38",
+      "daTri": false,
+      "tap": [
+        "Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác\" tại bieu:3809 không?",
+      "nguon": "bieu:3809#1",
+      "trich": "Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
+      "vanTay": "9b9af3ebf02e4ee374267b4e2dd253dcf8d583fba2dfe22b743e3356b06adc57"
+    },
+    {
+      "id": "hs:bieu:380910:8101",
+      "nut": "bieu:380910",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3809",
+      "daTri": false,
+      "tap": [
+        "Dựa trên thành phần cơ bản là tinh bột"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Dựa trên thành phần cơ bản là tinh bột\" tại bieu:380910 không?",
+      "nguon": "bieu:380910#1",
+      "trich": "- Dựa trên thành phần cơ bản là tinh bột",
+      "vanTay": "b134fbca552a3847ab1d3637a76a624ab05dc936e9d99b4e943448bf14bd39db"
+    },
+    {
+      "id": "hs:bieu:38091000:8101",
+      "nut": "bieu:38091000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_380910",
+      "daTri": false,
+      "tap": [
+        "Dựa trên thành phần cơ bản là tinh bột"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Dựa trên thành phần cơ bản là tinh bột\" tại bieu:38091000 không?",
+      "nguon": "bieu:38091000#1",
+      "trich": "- Dựa trên thành phần cơ bản là tinh bột",
+      "vanTay": "b134fbca552a3847ab1d3637a76a624ab05dc936e9d99b4e943448bf14bd39db"
+    },
+    {
+      "id": "hs:bieu:38099:8101",
+      "nut": "bieu:38099",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3809",
+      "daTri": false,
+      "tap": [
+        "Dựa trên thành phần cơ bản là tinh bột"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Dựa trên thành phần cơ bản là tinh bột\" (bị loại trừ khỏi nhánh Loại khác bieu:38099) không?",
+      "nguon": "bieu:380910#1",
+      "trich": "- Dựa trên thành phần cơ bản là tinh bột",
+      "vanTay": "b134fbca552a3847ab1d3637a76a624ab05dc936e9d99b4e943448bf14bd39db"
+    },
+    {
+      "id": "hs:bieu:380991:8101",
+      "nut": "bieu:380991",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38099",
+      "daTri": false,
+      "tap": [
+        "Loại dùng trong công nghiệp dệt hoặc các ngành công nghiệp tương tự"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Loại dùng trong công nghiệp dệt hoặc các ngành công nghiệp tương tự\" tại bieu:380991 không?",
+      "nguon": "bieu:380991#1",
+      "trich": "- - Loại dùng trong công nghiệp dệt hoặc các ngành công nghiệp tương tự:",
+      "vanTay": "e29553bfc3189841dd327faa5d8cef57154f120f62284a05c69dd45dc7d3c05c"
+    },
+    {
+      "id": "hs:bieu:38099110:8101",
+      "nut": "bieu:38099110",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_380991",
+      "daTri": false,
+      "tap": [
+        "Tác nhân làm mềm (softening agents)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Tác nhân làm mềm (softening agents)\" tại bieu:38099110 không?",
+      "nguon": "bieu:38099110#1",
+      "trich": "- - - Tác nhân làm mềm (softening agents)",
+      "vanTay": "ce8c54602eb414c692b17307184b0bc10603dc331f10562edbdbd7da16225310"
+    },
+    {
+      "id": "hs:bieu:38099190:8101",
+      "nut": "bieu:38099190",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_380991",
+      "daTri": false,
+      "tap": [
+        "Tác nhân làm mềm (softening agents)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Tác nhân làm mềm (softening agents)\" (bị loại trừ khỏi nhánh Loại khác bieu:38099190) không?",
+      "nguon": "bieu:38099110#1",
+      "trich": "- - - Tác nhân làm mềm (softening agents)",
+      "vanTay": "ce8c54602eb414c692b17307184b0bc10603dc331f10562edbdbd7da16225310"
+    },
+    {
+      "id": "hs:bieu:380992:8101",
+      "nut": "bieu:380992",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38099",
+      "daTri": false,
+      "tap": [
+        "Loại dùng trong công nghiệp giấy hoặc các ngành công nghiệp tương tự"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Loại dùng trong công nghiệp giấy hoặc các ngành công nghiệp tương tự\" tại bieu:380992 không?",
+      "nguon": "bieu:380992#1",
+      "trich": "- - Loại dùng trong công nghiệp giấy hoặc các ngành công nghiệp tương tự",
+      "vanTay": "d47456b9086fd95944b8b244fb03f95cc4feff3b126c01395a2658fd630c4857"
+    },
+    {
+      "id": "hs:bieu:38099200:8101",
+      "nut": "bieu:38099200",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_380992",
+      "daTri": false,
+      "tap": [
+        "Loại dùng trong công nghiệp giấy hoặc các ngành công nghiệp tương tự"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Loại dùng trong công nghiệp giấy hoặc các ngành công nghiệp tương tự\" tại bieu:38099200 không?",
+      "nguon": "bieu:38099200#1",
+      "trich": "- - Loại dùng trong công nghiệp giấy hoặc các ngành công nghiệp tương tự",
+      "vanTay": "d47456b9086fd95944b8b244fb03f95cc4feff3b126c01395a2658fd630c4857"
+    },
+    {
+      "id": "hs:bieu:380993:8101",
+      "nut": "bieu:380993",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38099",
+      "daTri": false,
+      "tap": [
+        "Loại dùng trong công nghiệp thuộc da hoặc các ngành công nghiệp tương tự"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Loại dùng trong công nghiệp thuộc da hoặc các ngành công nghiệp tương tự\" tại bieu:380993 không?",
+      "nguon": "bieu:380993#1",
+      "trich": "- - Loại dùng trong công nghiệp thuộc da hoặc các ngành công nghiệp tương tự",
+      "vanTay": "9f3c52019f4765baeffe562b7f810f16db3e716d99cc2527f279ebed0639a158"
+    },
+    {
+      "id": "hs:bieu:38099300:8101",
+      "nut": "bieu:38099300",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_380993",
+      "daTri": false,
+      "tap": [
+        "Loại dùng trong công nghiệp thuộc da hoặc các ngành công nghiệp tương tự"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Loại dùng trong công nghiệp thuộc da hoặc các ngành công nghiệp tương tự\" tại bieu:38099300 không?",
+      "nguon": "bieu:38099300#1",
+      "trich": "- - Loại dùng trong công nghiệp thuộc da hoặc các ngành công nghiệp tương tự",
+      "vanTay": "9f3c52019f4765baeffe562b7f810f16db3e716d99cc2527f279ebed0639a158"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:380910",
+      "maSo": "380910",
+      "cap": 6,
+      "ten": "- Dựa trên thành phần cơ bản là tinh bột",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3809 thỏa mãn trực tiếp mô tả của mã 380910: Dựa trên thành phần cơ bản là tinh bột.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:380910:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:380910#1",
+          "trich": "- Dựa trên thành phần cơ bản là tinh bột",
+          "vanTay": "b134fbca552a3847ab1d3637a76a624ab05dc936e9d99b4e943448bf14bd39db"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:380991",
+      "maSo": "380991",
+      "cap": 6,
+      "ten": "- - Loại dùng trong công nghiệp dệt hoặc các ngành công nghiệp tương tự:",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3809 thỏa mãn trực tiếp mô tả của mã 380991: Loại dùng trong công nghiệp dệt hoặc các ngành công nghiệp tương tự.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38099:8101",
+        "hs:bieu:380991:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:380991#1",
+          "trich": "- - Loại dùng trong công nghiệp dệt hoặc các ngành công nghiệp tương tự:",
+          "vanTay": "e29553bfc3189841dd327faa5d8cef57154f120f62284a05c69dd45dc7d3c05c"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:380992",
+      "maSo": "380992",
+      "cap": 6,
+      "ten": "- - Loại dùng trong công nghiệp giấy hoặc các ngành công nghiệp tương tự",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3809 thỏa mãn trực tiếp mô tả của mã 380992: Loại dùng trong công nghiệp giấy hoặc các ngành công nghiệp tương tự.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38099:8101",
+        "hs:bieu:380992:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:380992#1",
+          "trich": "- - Loại dùng trong công nghiệp giấy hoặc các ngành công nghiệp tương tự",
+          "vanTay": "d47456b9086fd95944b8b244fb03f95cc4feff3b126c01395a2658fd630c4857"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:380993",
+      "maSo": "380993",
+      "cap": 6,
+      "ten": "- - Loại dùng trong công nghiệp thuộc da hoặc các ngành công nghiệp tương tự",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3809 thỏa mãn trực tiếp mô tả của mã 380993: Loại dùng trong công nghiệp thuộc da hoặc các ngành công nghiệp tương tự.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38099:8101",
+        "hs:bieu:380993:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:380993#1",
+          "trich": "- - Loại dùng trong công nghiệp thuộc da hoặc các ngành công nghiệp tương tự",
+          "vanTay": "9f3c52019f4765baeffe562b7f810f16db3e716d99cc2527f279ebed0639a158"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:38091000",
+      "maSo": "38091000",
+      "cap": 8,
+      "ten": "- Dựa trên thành phần cơ bản là tinh bột",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3809 thỏa mãn trực tiếp mô tả của mã 38091000: Dựa trên thành phần cơ bản là tinh bột.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38091000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38091000#1",
+          "trich": "- Dựa trên thành phần cơ bản là tinh bột",
+          "vanTay": "b134fbca552a3847ab1d3637a76a624ab05dc936e9d99b4e943448bf14bd39db"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38099110",
+      "maSo": "38099110",
+      "cap": 8,
+      "ten": "- - - Tác nhân làm mềm (softening agents)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3809 thỏa mãn trực tiếp mô tả của mã 38099110: Tác nhân làm mềm (softening agents).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38099110:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38099110#1",
+          "trich": "- - - Tác nhân làm mềm (softening agents)",
+          "vanTay": "ce8c54602eb414c692b17307184b0bc10603dc331f10562edbdbd7da16225310"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38099190",
+      "maSo": "38099190",
+      "cap": 8,
+      "ten": "- - - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (38099190) cho các sản phẩm thuộc bieu:380991 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38099190:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:38099110",
+          "maSo": "38099110",
+          "lyDo": "Không thuộc loại: Tác nhân làm mềm (softening agents)",
+          "canCu": [
+            {
+              "idCau": "bieu:38099110#1",
+              "trich": "- - - Tác nhân làm mềm (softening agents)",
+              "vanTay": "ce8c54602eb414c692b17307184b0bc10603dc331f10562edbdbd7da16225310"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:38099190#1",
+          "trich": "- - - Loại khác",
+          "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38099200",
+      "maSo": "38099200",
+      "cap": 8,
+      "ten": "- - Loại dùng trong công nghiệp giấy hoặc các ngành công nghiệp tương tự",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3809 thỏa mãn trực tiếp mô tả của mã 38099200: Loại dùng trong công nghiệp giấy hoặc các ngành công nghiệp tương tự.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38099200:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38099200#1",
+          "trich": "- - Loại dùng trong công nghiệp giấy hoặc các ngành công nghiệp tương tự",
+          "vanTay": "d47456b9086fd95944b8b244fb03f95cc4feff3b126c01395a2658fd630c4857"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38099300",
+      "maSo": "38099300",
+      "cap": 8,
+      "ten": "- - Loại dùng trong công nghiệp thuộc da hoặc các ngành công nghiệp tương tự",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3809 thỏa mãn trực tiếp mô tả của mã 38099300: Loại dùng trong công nghiệp thuộc da hoặc các ngành công nghiệp tương tự.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38099300:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38099300#1",
+          "trich": "- - Loại dùng trong công nghiệp thuộc da hoặc các ngành công nghiệp tương tự",
+          "vanTay": "9f3c52019f4765baeffe562b7f810f16db3e716d99cc2527f279ebed0639a158"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

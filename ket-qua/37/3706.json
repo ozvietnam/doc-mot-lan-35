@@ -1,0 +1,869 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "3706",
+    "nut": "bieu:3706",
+    "chuong": "37",
+    "ten": "Phim dùng trong điện ảnh, đã phơi sáng và đã tráng, đã hoặc chưa có rãnh tiếng hoặc chỉ có duy nhất rãnh tiếng",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "ba22fbe4fdd9291eaaf7fd8707ed3668dde3be6cecdeb1edcc265f847a1cdfdd",
+    "canCu": [
+      {
+        "idCau": "bieu:3706#1",
+        "trich": "Phim dùng trong điện ảnh, đã phơi sáng và đã tráng, đã hoặc chưa có rãnh tiếng hoặc chỉ có duy nhất rãnh tiếng",
+        "vanTay": "d5fb638a2207067f4836c8e16002e44f49296cab1e1e005d2f414dad8329b9a5"
+      },
+      {
+        "idCau": "chuong:37:cg:2#1",
+        "trich": "2. Trong Chương này từ “tạo ảnh” liên quan đến quá trình tạo các ảnh có thể nhìn thấy được, bằng cách chiếu tia sáng hoặc các dạng tia phát xạ khác lên bề mặt nhạy sáng, kể cả bề mặt cảm ứng nhiệt, trực tiếp hoặc gián tiếp.",
+        "vanTay": "a2b891fe5e52e35b512512b81cf9adce6b2328b3ac7e7f3473b97fb7a8027429"
+      },
+      {
+        "idCau": "nhom:3706:ct:1#1",
+        "trich": "Nhóm này bao gồm phim dùng trong điện ảnh với chiều rộng tiêu chuẩn hoặc tiêu chuẩn phụ đã tráng dùng để chiếu ảnh động, âm bản hoặc dương bản, chỉ chứa hình ảnh nhìn tương quan, hoặc cả hình ảnh nhìn tương quan và âm thanh (có hoặc không được thực hiện bằng phương pháp nhiếp ảnh, ví dụ, có từ tính, đã ghi).",
+        "vanTay": "0b8b6c80a0a1124a1b38daf5ff40dfde54657bcbf26d9864480ab24c21a94953"
+      },
+      {
+        "idCau": "nhom:3706:ct:2#1",
+        "trich": "Nhóm này cũng bao gồm phim dùng trong điện ảnh có chiều rộng theo tiêu chuẩn hoặc chiều rộng theo tiêu chuẩn phụ đã tráng, âm bản hoặc dương bản, không chứa hình ảnh trực quan, nhưng chỉ gồm một hoặc nhiều rãnh tiếng.",
+        "vanTay": "3549868d3d474ca33d450df5bdd229d2504d4115463ca75028e67fc72906ea8c"
+      },
+      {
+        "idCau": "nhom:3706:ct:2#2",
+        "trich": "Rãnh trên phim chứa duy nhất một bản âm thanh phải được ghi bằng quang điện.",
+        "vanTay": "cfed24bcb76cf182b10f72d59adaa7984c4ebafd0f0c738476d4bbe5bfac4cd6"
+      },
+      {
+        "idCau": "nhom:3706:ct:2#3",
+        "trich": "Phim chứa nhiều hơn một bản âm thanh có thể có bản được ghi bằng từ tính nhưng ít nhất phải có một bản phải ghi bằng quang điện.",
+        "vanTay": "3c9f2ca059a67579962a1521dbe7150c04c35d7923ba6bb17b1a6e2a66d0039b"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Phim dùng trong điện ảnh, đã phơi sáng và đã tráng, đã hoặc chưa lồng tiếng hoặc chỉ có rãnh tiếng (trong đó ít nhất một bản âm thanh được ghi bằng quang điện).",
+        "canCu": [
+          {
+            "idCau": "bieu:3706#1",
+            "trich": "Phim dùng trong điện ảnh, đã phơi sáng và đã tráng, đã hoặc chưa có rãnh tiếng hoặc chỉ có duy nhất rãnh tiếng",
+            "vanTay": "d5fb638a2207067f4836c8e16002e44f49296cab1e1e005d2f414dad8329b9a5"
+          },
+          {
+            "idCau": "chuong:37:cg:2#1",
+            "trich": "2. Trong Chương này từ “tạo ảnh” liên quan đến quá trình tạo các ảnh có thể nhìn thấy được, bằng cách chiếu tia sáng hoặc các dạng tia phát xạ khác lên bề mặt nhạy sáng, kể cả bề mặt cảm ứng nhiệt, trực tiếp hoặc gián tiếp.",
+            "vanTay": "a2b891fe5e52e35b512512b81cf9adce6b2328b3ac7e7f3473b97fb7a8027429"
+          },
+          {
+            "idCau": "nhom:3706:ct:1#1",
+            "trich": "Nhóm này bao gồm phim dùng trong điện ảnh với chiều rộng tiêu chuẩn hoặc tiêu chuẩn phụ đã tráng dùng để chiếu ảnh động, âm bản hoặc dương bản, chỉ chứa hình ảnh nhìn tương quan, hoặc cả hình ảnh nhìn tương quan và âm thanh (có hoặc không được thực hiện bằng phương pháp nhiếp ảnh, ví dụ, có từ tính, đã ghi).",
+            "vanTay": "0b8b6c80a0a1124a1b38daf5ff40dfde54657bcbf26d9864480ab24c21a94953"
+          },
+          {
+            "idCau": "nhom:3706:ct:2#2",
+            "trich": "Rãnh trên phim chứa duy nhất một bản âm thanh phải được ghi bằng quang điện.",
+            "vanTay": "cfed24bcb76cf182b10f72d59adaa7984c4ebafd0f0c738476d4bbe5bfac4cd6"
+          },
+          {
+            "idCau": "nhom:3706:ct:2#3",
+            "trich": "Phim chứa nhiều hơn một bản âm thanh có thể có bản được ghi bằng từ tính nhưng ít nhất phải có một bản phải ghi bằng quang điện.",
+            "vanTay": "3c9f2ca059a67579962a1521dbe7150c04c35d7923ba6bb17b1a6e2a66d0039b"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Phim có rãnh tiếng được tạo ra đơn lẻ thông qua xử lý trừ quang điện (ví dụ, bằng cách khắc máy hoặc ghi băng từ).",
+        "dich": "bieu:8523",
+        "canCu": [
+          {
+            "idCau": "nhom:3706:ct:3#1",
+            "trich": "Phim có rãnh tiếng được tạo ra đơn lẻ thông qua xử lý trừ quang điện (ví dụ, bằng cách khắc máy hoặc ghi băng từ) không thuộc nhóm này (nhóm 85.23).",
+            "vanTay": "80ab26d23f9d4a3fe17cbf617c63bfdd01b81c87bb6b2453eaf7483791e3691e"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [],
+    "khongCanhTranh": [
+      {
+        "nhom": "7219",
+        "tenNhom": "Các sản phẩm của thép không gỉ cán phẳng, có chiều rộng từ 600 mm trở lên",
+        "lyDo": "Nhóm 72.19 là sản phẩm thép không gỉ cán phẳng thuộc Chương 72; nhóm 37.06 là phim dùng trong điện ảnh đã phơi sáng và đã tráng.",
+        "canCu": [
+          {
+            "idCau": "bieu:7219#1",
+            "trich": "Các sản phẩm của thép không gỉ cán phẳng, có chiều rộng từ 600 mm trở lên",
+            "vanTay": "817d85fc23ac9c2d12f31ead0596bf3def67ac5432dc63a49a6aef84e81adf67"
+          },
+          {
+            "idCau": "bieu:3706#1",
+            "trich": "Phim dùng trong điện ảnh, đã phơi sáng và đã tráng, đã hoặc chưa có rãnh tiếng hoặc chỉ có duy nhất rãnh tiếng",
+            "vanTay": "d5fb638a2207067f4836c8e16002e44f49296cab1e1e005d2f414dad8329b9a5"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:3706",
+        "truc": "Chiều rộng của phim điện ảnh (từ 35 mm trở lên hay dưới 35 mm)",
+        "cacNhanh": [
+          "bieu:370610",
+          "bieu:370690"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:370610#1",
+            "trich": "- Loại chiều rộng từ 35 mm trở lên:",
+            "vanTay": "0711def7f71779440dd7182479c02251dab366cca7e52b8d7425fce2c60a4071"
+          },
+          {
+            "idCau": "bieu:370690#1",
+            "trich": "- Loại khác:",
+            "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:370610",
+        "truc": "Thể loại nội dung phim hoặc cấu tạo chỉ có rãnh tiếng",
+        "cacNhanh": [
+          "bieu:37061010",
+          "bieu:37061030",
+          "bieu:37061040",
+          "bieu:37061090"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:37061010#1",
+            "trich": "- - Phim thời sự, phim du lịch, phim kỹ thuật và phim khoa học (SEN)",
+            "vanTay": "81fd0106f41f1a7a312932674f11b169e8910efb4d5f4efbee771760f3c3fa71"
+          },
+          {
+            "idCau": "bieu:37061030#1",
+            "trich": "- - Phim tài liệu khác",
+            "vanTay": "64d6c9d679cb07f12edf7658de13968bbd0d21c00bd904ecc59fd5ea9a6cf2c3"
+          },
+          {
+            "idCau": "bieu:37061040#1",
+            "trich": "- - Loại khác, chỉ có duy nhất rãnh tiếng",
+            "vanTay": "b9f8395b1d19a763822e498a358e170b691a23b4ede78e71f945229bd50d1fc2"
+          },
+          {
+            "idCau": "bieu:37061090#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:370690",
+        "truc": "Thể loại nội dung phim hoặc cấu tạo chỉ có rãnh tiếng",
+        "cacNhanh": [
+          "bieu:37069010",
+          "bieu:37069030",
+          "bieu:37069040",
+          "bieu:37069090"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:37069010#1",
+            "trich": "- - Phim thời sự, phim du lịch, phim kỹ thuật và phim khoa học (SEN)",
+            "vanTay": "81fd0106f41f1a7a312932674f11b169e8910efb4d5f4efbee771760f3c3fa71"
+          },
+          {
+            "idCau": "bieu:37069030#1",
+            "trich": "- - Phim tài liệu khác",
+            "vanTay": "64d6c9d679cb07f12edf7658de13968bbd0d21c00bd904ecc59fd5ea9a6cf2c3"
+          },
+          {
+            "idCau": "bieu:37069040#1",
+            "trich": "- - Loại khác, chỉ có duy nhất rãnh tiếng",
+            "vanTay": "b9f8395b1d19a763822e498a358e170b691a23b4ede78e71f945229bd50d1fc2"
+          },
+          {
+            "idCau": "bieu:37069090#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:3706:8101",
+      "nut": "bieu:3706",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loai_phim",
+      "daTri": false,
+      "tap": [
+        "phim dùng trong điện ảnh"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:37:cg:2#1",
+      "moNguonVanTay": "a2b891fe5e52e35b512512b81cf9adce6b2328b3ac7e7f3473b97fb7a8027429",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Phim dùng trong điện ảnh, đã phơi sáng và đã tráng, đã hoặc chưa có rãnh tiếng hoặc chỉ có duy nhất rãnh tiếng\" (bắt buộc) tại bieu:3706 không?",
+      "nguon": "bieu:3706#1",
+      "trich": "Phim dùng trong điện ảnh, đã phơi sáng và đã tráng, đã hoặc chưa có rãnh tiếng hoặc chỉ có duy nhất rãnh tiếng",
+      "vanTay": "d5fb638a2207067f4836c8e16002e44f49296cab1e1e005d2f414dad8329b9a5"
+    },
+    {
+      "id": "hs:bieu:3706:8102",
+      "nut": "bieu:3706",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "trang_thai_xu_ly",
+      "daTri": false,
+      "tap": [
+        "đã phơi sáng và đã tráng"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Phim dùng trong điện ảnh, đã phơi sáng và đã tráng, đã hoặc chưa có rãnh tiếng hoặc chỉ có duy nhất rãnh tiếng\" (bắt buộc) tại bieu:3706 không?",
+      "nguon": "bieu:3706#1",
+      "trich": "Phim dùng trong điện ảnh, đã phơi sáng và đã tráng, đã hoặc chưa có rãnh tiếng hoặc chỉ có duy nhất rãnh tiếng",
+      "vanTay": "d5fb638a2207067f4836c8e16002e44f49296cab1e1e005d2f414dad8329b9a5"
+    },
+    {
+      "id": "hs:bieu:3706:8103",
+      "nut": "bieu:3706",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3706:ct:3#1",
+      "moNguonVanTay": "80ab26d23f9d4a3fe17cbf617c63bfdd01b81c87bb6b2453eaf7483791e3691e",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Phim có rãnh tiếng được tạo ra đơn lẻ thông qua xử lý trừ quang điện (ví dụ, bằng cách khắc máy hoặc ghi băng từ) không thuộc nhóm này (nhóm 85.23).\" (loại trừ) tại bieu:3706 không?",
+      "nguon": "nhom:3706:ct:3#1",
+      "trich": "Phim có rãnh tiếng được tạo ra đơn lẻ thông qua xử lý trừ quang điện (ví dụ, bằng cách khắc máy hoặc ghi băng từ) không thuộc nhóm này (nhóm 85.23).",
+      "vanTay": "80ab26d23f9d4a3fe17cbf617c63bfdd01b81c87bb6b2453eaf7483791e3691e"
+    },
+    {
+      "id": "hs:bieu:370610:8101",
+      "nut": "bieu:370610",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "SO",
+      "nguong": "hs:bieu:370610:7401",
+      "mo": "NGUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"chiều rộng từ 35 mm trở lên\" (bắt buộc) tại bieu:370610 không?",
+      "nguon": "bieu:370610#1",
+      "trich": "chiều rộng từ 35 mm trở lên",
+      "vanTay": "0711def7f71779440dd7182479c02251dab366cca7e52b8d7425fce2c60a4071"
+    },
+    {
+      "id": "hs:bieu:37061010:8101",
+      "nut": "bieu:37061010",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "the_loai_hoac_cau_tao_phim",
+      "daTri": false,
+      "tap": [
+        "phim thời sự",
+        "phim du lịch",
+        "phim kỹ thuật",
+        "phim khoa học"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "sen:37061010:1#1",
+      "moNguonVanTay": "978994ede17d6de692c059a899c6499115c82b0db0440f8878b39a2a45321239",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"- - Phim thời sự, phim du lịch, phim kỹ thuật và phim khoa học (SEN)\" (bắt buộc) tại bieu:37061010 không?",
+      "nguon": "bieu:37061010#1",
+      "trich": "- - Phim thời sự, phim du lịch, phim kỹ thuật và phim khoa học (SEN)",
+      "vanTay": "81fd0106f41f1a7a312932674f11b169e8910efb4d5f4efbee771760f3c3fa71"
+    },
+    {
+      "id": "hs:bieu:37061030:8101",
+      "nut": "bieu:37061030",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "the_loai_hoac_cau_tao_phim",
+      "daTri": false,
+      "tap": [
+        "phim tài liệu khác"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"- - Phim tài liệu khác\" (bắt buộc) tại bieu:37061030 không?",
+      "nguon": "bieu:37061030#1",
+      "trich": "- - Phim tài liệu khác",
+      "vanTay": "64d6c9d679cb07f12edf7658de13968bbd0d21c00bd904ecc59fd5ea9a6cf2c3"
+    },
+    {
+      "id": "hs:bieu:37061040:8101",
+      "nut": "bieu:37061040",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "the_loai_hoac_cau_tao_phim",
+      "daTri": false,
+      "tap": [
+        "chỉ có duy nhất rãnh tiếng"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"- - Loại khác, chỉ có duy nhất rãnh tiếng\" (bắt buộc) tại bieu:37061040 không?",
+      "nguon": "bieu:37061040#1",
+      "trich": "- - Loại khác, chỉ có duy nhất rãnh tiếng",
+      "vanTay": "b9f8395b1d19a763822e498a358e170b691a23b4ede78e71f945229bd50d1fc2"
+    },
+    {
+      "id": "hs:bieu:37061090:8101",
+      "nut": "bieu:37061090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "the_loai_hoac_cau_tao_phim",
+      "daTri": false,
+      "tap": [
+        "phim thời sự",
+        "phim du lịch",
+        "phim kỹ thuật",
+        "phim khoa học",
+        "phim tài liệu khác",
+        "chỉ có duy nhất rãnh tiếng"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"- - Loại khác\" (loại trừ) tại bieu:37061090 không?",
+      "nguon": "bieu:37061090#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:370690:8101",
+      "nut": "bieu:370690",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "SO",
+      "nguong": "hs:bieu:370690:7401",
+      "mo": "NGUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Loại khác\" (loại trừ) tại bieu:370690 không?",
+      "nguon": "bieu:370690#1",
+      "trich": "Loại khác",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:37069010:8101",
+      "nut": "bieu:37069010",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "the_loai_hoac_cau_tao_phim",
+      "daTri": false,
+      "tap": [
+        "phim thời sự",
+        "phim du lịch",
+        "phim kỹ thuật",
+        "phim khoa học"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "sen:37069010:1#1",
+      "moNguonVanTay": "978994ede17d6de692c059a899c6499115c82b0db0440f8878b39a2a45321239",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"- - Phim thời sự, phim du lịch, phim kỹ thuật và phim khoa học (SEN)\" (bắt buộc) tại bieu:37069010 không?",
+      "nguon": "bieu:37069010#1",
+      "trich": "- - Phim thời sự, phim du lịch, phim kỹ thuật và phim khoa học (SEN)",
+      "vanTay": "81fd0106f41f1a7a312932674f11b169e8910efb4d5f4efbee771760f3c3fa71"
+    },
+    {
+      "id": "hs:bieu:37069030:8101",
+      "nut": "bieu:37069030",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "the_loai_hoac_cau_tao_phim",
+      "daTri": false,
+      "tap": [
+        "phim tài liệu khác"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"- - Phim tài liệu khác\" (bắt buộc) tại bieu:37069030 không?",
+      "nguon": "bieu:37069030#1",
+      "trich": "- - Phim tài liệu khác",
+      "vanTay": "64d6c9d679cb07f12edf7658de13968bbd0d21c00bd904ecc59fd5ea9a6cf2c3"
+    },
+    {
+      "id": "hs:bieu:37069040:8101",
+      "nut": "bieu:37069040",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "the_loai_hoac_cau_tao_phim",
+      "daTri": false,
+      "tap": [
+        "chỉ có duy nhất rãnh tiếng"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"- - Loại khác, chỉ có duy nhất rãnh tiếng\" (bắt buộc) tại bieu:37069040 không?",
+      "nguon": "bieu:37069040#1",
+      "trich": "- - Loại khác, chỉ có duy nhất rãnh tiếng",
+      "vanTay": "b9f8395b1d19a763822e498a358e170b691a23b4ede78e71f945229bd50d1fc2"
+    },
+    {
+      "id": "hs:bieu:37069090:8101",
+      "nut": "bieu:37069090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "the_loai_hoac_cau_tao_phim",
+      "daTri": false,
+      "tap": [
+        "phim thời sự",
+        "phim du lịch",
+        "phim kỹ thuật",
+        "phim khoa học",
+        "phim tài liệu khác",
+        "chỉ có duy nhất rãnh tiếng"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"- - Loại khác\" (loại trừ) tại bieu:37069090 không?",
+      "nguon": "bieu:37069090#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:370610",
+      "maSo": "370610",
+      "cap": 6,
+      "ten": "- Loại chiều rộng từ 35 mm trở lên:",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phim dùng trong điện ảnh đã phơi sáng và đã tráng có chiều rộng từ 35 mm trở lên.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:370610:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:370610#1",
+          "trich": "- Loại chiều rộng từ 35 mm trở lên:",
+          "vanTay": "0711def7f71779440dd7182479c02251dab366cca7e52b8d7425fce2c60a4071"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:370690",
+      "maSo": "370690",
+      "cap": 6,
+      "ten": "- Loại khác:",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù cho phim dùng trong điện ảnh đã phơi sáng và đã tráng có chiều rộng dưới 35 mm.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:370690:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:370610",
+          "maSo": "370610",
+          "lyDo": "Không phải loại có chiều rộng từ 35 mm trở lên.",
+          "canCu": [
+            {
+              "idCau": "bieu:370610#1",
+              "trich": "- Loại chiều rộng từ 35 mm trở lên:",
+              "vanTay": "0711def7f71779440dd7182479c02251dab366cca7e52b8d7425fce2c60a4071"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:370690#1",
+          "trich": "- Loại khác:",
+          "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:37061010",
+      "maSo": "37061010",
+      "cap": 8,
+      "ten": "- - Phim thời sự, phim du lịch, phim kỹ thuật và phim khoa học (SEN)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phim điện ảnh thuộc phân nhóm 3706.10 là phim thời sự, phim du lịch, phim kỹ thuật và phim khoa học.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:37061010:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:37061010#1",
+          "trich": "- - Phim thời sự, phim du lịch, phim kỹ thuật và phim khoa học (SEN)",
+          "vanTay": "81fd0106f41f1a7a312932674f11b169e8910efb4d5f4efbee771760f3c3fa71"
+        },
+        {
+          "idCau": "sen:37061010:1#1",
+          "trich": "3706.10.10 3706.90.10\nPHIM THỜI SỰ, PHIM DU LỊCH, PHIM KỸ THUẬT VÀ PHIM KHOA HỌC\nPhim thời sự là một dạng phim tài liệu ngắn về các sự kiện hiện thời và các tin tức mang tính thời sự.",
+          "vanTay": "978994ede17d6de692c059a899c6499115c82b0db0440f8878b39a2a45321239"
+        },
+        {
+          "idCau": "sen:37061010:1#3",
+          "trich": "Phim du lịch là phim tài liệu mô tả hoặc ghi lại những trải nghiệm về các chuyến du lịch.",
+          "vanTay": "0f938f91cfe29a3f08ddb6110fcda0d506a6df3a30b38858789d1a9badc618a8"
+        },
+        {
+          "idCau": "sen:37061010:1#4",
+          "trich": "Phim kỹ thuật và khoa học là phim tài liệu mô tả hoặc giải thích những vấn đề/lĩnh vực về công nghệ và khoa học theo các chủ đề khác nhau.\n(Nguồn: Phi-líp-pin)",
+          "vanTay": "4a89c0aeab1c78f6e294b85a4da3312f043cdd60c04147dbae33b990ec6183e1"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:37061030",
+      "maSo": "37061030",
+      "cap": 8,
+      "ten": "- - Phim tài liệu khác",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phim điện ảnh thuộc phân nhóm 3706.10 là phim tài liệu khác (ngoài phim thời sự, du lịch, kỹ thuật, khoa học).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:37061030:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:37061010",
+          "maSo": "37061010",
+          "lyDo": "Không phải phim thời sự, phim du lịch, phim kỹ thuật và phim khoa học.",
+          "canCu": [
+            {
+              "idCau": "bieu:37061010#1",
+              "trich": "- - Phim thời sự, phim du lịch, phim kỹ thuật và phim khoa học (SEN)",
+              "vanTay": "81fd0106f41f1a7a312932674f11b169e8910efb4d5f4efbee771760f3c3fa71"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:37061030#1",
+          "trich": "- - Phim tài liệu khác",
+          "vanTay": "64d6c9d679cb07f12edf7658de13968bbd0d21c00bd904ecc59fd5ea9a6cf2c3"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:37061040",
+      "maSo": "37061040",
+      "cap": 8,
+      "ten": "- - Loại khác, chỉ có duy nhất rãnh tiếng",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phim điện ảnh thuộc phân nhóm 3706.10 chỉ có duy nhất rãnh tiếng.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:37061040:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:37061010",
+          "maSo": "37061010",
+          "lyDo": "Không phải phim thời sự, phim du lịch, phim kỹ thuật và phim khoa học.",
+          "canCu": [
+            {
+              "idCau": "bieu:37061010#1",
+              "trich": "- - Phim thời sự, phim du lịch, phim kỹ thuật và phim khoa học (SEN)",
+              "vanTay": "81fd0106f41f1a7a312932674f11b169e8910efb4d5f4efbee771760f3c3fa71"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:37061030",
+          "maSo": "37061030",
+          "lyDo": "Không phải phim tài liệu khác.",
+          "canCu": [
+            {
+              "idCau": "bieu:37061030#1",
+              "trich": "- - Phim tài liệu khác",
+              "vanTay": "64d6c9d679cb07f12edf7658de13968bbd0d21c00bd904ecc59fd5ea9a6cf2c3"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:37061040#1",
+          "trich": "- - Loại khác, chỉ có duy nhất rãnh tiếng",
+          "vanTay": "b9f8395b1d19a763822e498a358e170b691a23b4ede78e71f945229bd50d1fc2"
+        },
+        {
+          "idCau": "nhom:3706:ct:2#1",
+          "trich": "Nhóm này cũng bao gồm phim dùng trong điện ảnh có chiều rộng theo tiêu chuẩn hoặc chiều rộng theo tiêu chuẩn phụ đã tráng, âm bản hoặc dương bản, không chứa hình ảnh trực quan, nhưng chỉ gồm một hoặc nhiều rãnh tiếng.",
+          "vanTay": "3549868d3d474ca33d450df5bdd229d2504d4115463ca75028e67fc72906ea8c"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:37061090",
+      "maSo": "37061090",
+      "cap": 8,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù cho phim điện ảnh thuộc phân nhóm 3706.10 không thuộc các mã 3706.10.10, 3706.10.30, 3706.10.40.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:37061090:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:37061010",
+          "maSo": "37061010",
+          "lyDo": "Không phải phim thời sự, phim du lịch, phim kỹ thuật và phim khoa học.",
+          "canCu": [
+            {
+              "idCau": "bieu:37061010#1",
+              "trich": "- - Phim thời sự, phim du lịch, phim kỹ thuật và phim khoa học (SEN)",
+              "vanTay": "81fd0106f41f1a7a312932674f11b169e8910efb4d5f4efbee771760f3c3fa71"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:37061030",
+          "maSo": "37061030",
+          "lyDo": "Không phải phim tài liệu khác.",
+          "canCu": [
+            {
+              "idCau": "bieu:37061030#1",
+              "trich": "- - Phim tài liệu khác",
+              "vanTay": "64d6c9d679cb07f12edf7658de13968bbd0d21c00bd904ecc59fd5ea9a6cf2c3"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:37061040",
+          "maSo": "37061040",
+          "lyDo": "Không phải loại chỉ có duy nhất rãnh tiếng.",
+          "canCu": [
+            {
+              "idCau": "bieu:37061040#1",
+              "trich": "- - Loại khác, chỉ có duy nhất rãnh tiếng",
+              "vanTay": "b9f8395b1d19a763822e498a358e170b691a23b4ede78e71f945229bd50d1fc2"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:37061090#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:37069010",
+      "maSo": "37069010",
+      "cap": 8,
+      "ten": "- - Phim thời sự, phim du lịch, phim kỹ thuật và phim khoa học (SEN)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phim điện ảnh thuộc phân nhóm 3706.90 là phim thời sự, phim du lịch, phim kỹ thuật và phim khoa học.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:37069010:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:37069010#1",
+          "trich": "- - Phim thời sự, phim du lịch, phim kỹ thuật và phim khoa học (SEN)",
+          "vanTay": "81fd0106f41f1a7a312932674f11b169e8910efb4d5f4efbee771760f3c3fa71"
+        },
+        {
+          "idCau": "sen:37069010:1#1",
+          "trich": "3706.10.10 3706.90.10\nPHIM THỜI SỰ, PHIM DU LỊCH, PHIM KỸ THUẬT VÀ PHIM KHOA HỌC\nPhim thời sự là một dạng phim tài liệu ngắn về các sự kiện hiện thời và các tin tức mang tính thời sự.",
+          "vanTay": "978994ede17d6de692c059a899c6499115c82b0db0440f8878b39a2a45321239"
+        },
+        {
+          "idCau": "sen:37069010:1#3",
+          "trich": "Phim du lịch là phim tài liệu mô tả hoặc ghi lại những trải nghiệm về các chuyến du lịch.",
+          "vanTay": "0f938f91cfe29a3f08ddb6110fcda0d506a6df3a30b38858789d1a9badc618a8"
+        },
+        {
+          "idCau": "sen:37069010:1#4",
+          "trich": "Phim kỹ thuật và khoa học là phim tài liệu mô tả hoặc giải thích những vấn đề/lĩnh vực về công nghệ và khoa học theo các chủ đề khác nhau.\n(Nguồn: Phi-líp-pin)",
+          "vanTay": "4a89c0aeab1c78f6e294b85a4da3312f043cdd60c04147dbae33b990ec6183e1"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:37069030",
+      "maSo": "37069030",
+      "cap": 8,
+      "ten": "- - Phim tài liệu khác",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phim điện ảnh thuộc phân nhóm 3706.90 là phim tài liệu khác (ngoài phim thời sự, du lịch, kỹ thuật, khoa học).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:37069030:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:37069010",
+          "maSo": "37069010",
+          "lyDo": "Không phải phim thời sự, phim du lịch, phim kỹ thuật và phim khoa học.",
+          "canCu": [
+            {
+              "idCau": "bieu:37069010#1",
+              "trich": "- - Phim thời sự, phim du lịch, phim kỹ thuật và phim khoa học (SEN)",
+              "vanTay": "81fd0106f41f1a7a312932674f11b169e8910efb4d5f4efbee771760f3c3fa71"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:37069030#1",
+          "trich": "- - Phim tài liệu khác",
+          "vanTay": "64d6c9d679cb07f12edf7658de13968bbd0d21c00bd904ecc59fd5ea9a6cf2c3"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:37069040",
+      "maSo": "37069040",
+      "cap": 8,
+      "ten": "- - Loại khác, chỉ có duy nhất rãnh tiếng",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phim điện ảnh thuộc phân nhóm 3706.90 chỉ có duy nhất rãnh tiếng.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:37069040:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:37069010",
+          "maSo": "37069010",
+          "lyDo": "Không phải phim thời sự, phim du lịch, phim kỹ thuật và phim khoa học.",
+          "canCu": [
+            {
+              "idCau": "bieu:37069010#1",
+              "trich": "- - Phim thời sự, phim du lịch, phim kỹ thuật và phim khoa học (SEN)",
+              "vanTay": "81fd0106f41f1a7a312932674f11b169e8910efb4d5f4efbee771760f3c3fa71"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:37069030",
+          "maSo": "37069030",
+          "lyDo": "Không phải phim tài liệu khác.",
+          "canCu": [
+            {
+              "idCau": "bieu:37069030#1",
+              "trich": "- - Phim tài liệu khác",
+              "vanTay": "64d6c9d679cb07f12edf7658de13968bbd0d21c00bd904ecc59fd5ea9a6cf2c3"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:37069040#1",
+          "trich": "- - Loại khác, chỉ có duy nhất rãnh tiếng",
+          "vanTay": "b9f8395b1d19a763822e498a358e170b691a23b4ede78e71f945229bd50d1fc2"
+        },
+        {
+          "idCau": "nhom:3706:ct:2#1",
+          "trich": "Nhóm này cũng bao gồm phim dùng trong điện ảnh có chiều rộng theo tiêu chuẩn hoặc chiều rộng theo tiêu chuẩn phụ đã tráng, âm bản hoặc dương bản, không chứa hình ảnh trực quan, nhưng chỉ gồm một hoặc nhiều rãnh tiếng.",
+          "vanTay": "3549868d3d474ca33d450df5bdd229d2504d4115463ca75028e67fc72906ea8c"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:37069090",
+      "maSo": "37069090",
+      "cap": 8,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù cho phim điện ảnh thuộc phân nhóm 3706.90 không thuộc các mã 3706.90.10, 3706.90.30, 3706.90.40.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:37069090:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:37069010",
+          "maSo": "37069010",
+          "lyDo": "Không phải phim thời sự, phim du lịch, phim kỹ thuật và phim khoa học.",
+          "canCu": [
+            {
+              "idCau": "bieu:37069010#1",
+              "trich": "- - Phim thời sự, phim du lịch, phim kỹ thuật và phim khoa học (SEN)",
+              "vanTay": "81fd0106f41f1a7a312932674f11b169e8910efb4d5f4efbee771760f3c3fa71"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:37069030",
+          "maSo": "37069030",
+          "lyDo": "Không phải phim tài liệu khác.",
+          "canCu": [
+            {
+              "idCau": "bieu:37069030#1",
+              "trich": "- - Phim tài liệu khác",
+              "vanTay": "64d6c9d679cb07f12edf7658de13968bbd0d21c00bd904ecc59fd5ea9a6cf2c3"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:37069040",
+          "maSo": "37069040",
+          "lyDo": "Không phải loại chỉ có duy nhất rãnh tiếng.",
+          "canCu": [
+            {
+              "idCau": "bieu:37069040#1",
+              "trich": "- - Loại khác, chỉ có duy nhất rãnh tiếng",
+              "vanTay": "b9f8395b1d19a763822e498a358e170b691a23b4ede78e71f945229bd50d1fc2"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:37069090#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

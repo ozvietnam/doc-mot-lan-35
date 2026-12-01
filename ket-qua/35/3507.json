@@ -1,0 +1,597 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "3507",
+    "nut": "bieu:3507",
+    "chuong": "35",
+    "ten": "Enzym; enzym đã chế biến chưa được chi tiết hoặc ghi ở nơi khác",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "9581d0c96e99bbc0ce40008e01a33d506707e7abf7db2c3a986f51fe91ab3e46",
+    "canCu": [
+      {
+        "idCau": "bieu:3507#1",
+        "trich": "Enzym; enzym đã chế biến chưa được chi tiết hoặc ghi ở nơi khác",
+        "vanTay": "6f1a2a389bfebdbc513279a1095efe295c130c0aad34a00269afd698073dae8f"
+      },
+      {
+        "idCau": "nhom:3507:ct:1#1",
+        "trich": "Enzyme là các chất hữu cơ được tạo ra bởi các tế bào sống;",
+        "vanTay": "ea63ff8b02a4deadb48501af067d91432cad61751ca9e1dd363da3984a77ce83"
+      },
+      {
+        "idCau": "nhom:3507:ct:1#2",
+        "trich": "chúng có đặc tính gây ra và điều chỉnh các phản ứng hóa học cụ thể bên trong hoặc bên ngoài tế bào sống, mà không có bất cứ thay đổi nào trong cấu trúc hóa học của chúng.",
+        "vanTay": "708bbbcae4ff115a4110ec02779e2b144812431f22f8beaa807ef77825e826d9"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Hàng hóa là: (A) Các enzym \"tinh khiết\" (biệt lập) ở dạng tinh thể hoặc bột vô định hình, hoặc gắn trên chất mang kết hợp chất bảo quản/chất ổn định; (B) Các dạng enzym cô đặc (thu được bằng chiết xuất với nước hoặc dung môi từ dịch mô động vật, thực vật hoặc dịch nuôi cấy vi sinh vật, có thể chứa chất bảo quản/ổn định hoặc đã chuẩn hóa bằng kết tủa hoặc thấm lọc); hoặc (C) Các enzym đã chế biến (điều chế) chưa được chi tiết hoặc ghi ở nơi khác (thu được bằng cách pha loãng chất cô đặc, trộn lẫn các enzym tách biệt/cô đặc, hoặc thêm các chất phụ trợ cho mục đích cụ thể như chế phẩm enzym làm mềm thịt chứa papain với dextrose, chế phẩm enzym lọc bia/rượu/nước hoa quả chứa enzym pectic với gelatin/bentonite, chế phẩm enzym dùng để tẩy lớp hồ vải với thành phần cơ bản là alpha-amylase hoặc protease).",
+        "canCu": [
+          {
+            "idCau": "bieu:3507#1",
+            "trich": "Enzym; enzym đã chế biến chưa được chi tiết hoặc ghi ở nơi khác",
+            "vanTay": "6f1a2a389bfebdbc513279a1095efe295c130c0aad34a00269afd698073dae8f"
+          },
+          {
+            "idCau": "nhom:3507:ct:10#1",
+            "trich": "(A) Các enzyme \"tinh khiết\" (biệt lập).",
+            "vanTay": "cfdef2c60b499c2539e699df2bcd717629fb30318c1463c3a62d107645508d0e"
+          },
+          {
+            "idCau": "nhom:3507:ct:12#1",
+            "trich": "(B) Enzyme cô đặc.",
+            "vanTay": "5cf30a05ead73ddfabe9f3f32b7ca7bcdfff39a07be7aaef59724c4bc109f585"
+          },
+          {
+            "idCau": "nhom:3507:ct:16#1",
+            "trich": "(C) Enzyme đã điều chế chưa được chi tiết hoặc ghi ở nơi khác.",
+            "vanTay": "f64f6402ba524170183e10e99431cdc34d5ef9a690b072718c3c8b0e3ff636ee"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Dược phẩm (nhóm 30.03 hoặc 30.04).",
+        "dich": "bieu:3003,bieu:3004",
+        "canCu": [
+          {
+            "idCau": "nhom:3507:ct:23#1",
+            "trich": "(a) Dược phẩm (nhóm 30.03 hoặc 30.04).",
+            "vanTay": "2c2a2dbdb3df01e5bdd8fe22dd16abd501638e8e20c7f95153186feacdbd2b24"
+          }
+        ]
+      },
+      {
+        "moTa": "Các chế phẩm enzym dùng cho quá trình tiền thuộc da (nhóm 32.02).",
+        "dich": "bieu:3202",
+        "canCu": [
+          {
+            "idCau": "nhom:3507:ct:24#1",
+            "trich": "(b) Các chế phẩm enzyme dùng quá trình tiền thuộc da (nhóm 32.02).",
+            "vanTay": "75e854d5c7405c190f059735bed11ec7619640554e06117b02fc47a365f7ac4d"
+          }
+        ]
+      },
+      {
+        "moTa": "Các chế phẩm enzym dùng để ngâm hoặc giặt và các sản phẩm khác thuộc Chương 34.",
+        "dich": "chuong:34",
+        "canCu": [
+          {
+            "idCau": "nhom:3507:ct:25#1",
+            "trich": "(c) Các chế phẩm enzyme dùng để ngâm hoặc giặt và các sản phẩm khác thuộc Chương 34.",
+            "vanTay": "8c4ef25b783b5e61aada79382eb92953bf616dae301a1ffc34569e8af7c8a025"
+          }
+        ]
+      },
+      {
+        "moTa": "Chiết xuất từ malt (nhóm 19.01).",
+        "dich": "bieu:1901",
+        "canCu": [
+          {
+            "idCau": "nhom:3507:ct:39#1",
+            "trich": "Chiết xuất từ malt được phân loại vào nhóm 19.01.",
+            "vanTay": "12770bf5c2338e39779793b8023cda84b6dd4beefc7f849b2f2018080d62caf5"
+          }
+        ]
+      },
+      {
+        "moTa": "Papain là nhựa đu đủ đã được làm khô chỉ hòa tan một phần trong nước (nhóm 13.02).",
+        "dich": "bieu:1302",
+        "canCu": [
+          {
+            "idCau": "nhom:3507:ct:43#1",
+            "trich": "Papain là nhựa đã được làm khô chỉ hòa tan một phần trong nước, được xếp vào nhóm 13.02.",
+            "vanTay": "fd3bd8bd638de077523a35adade82ec37dce557f7a6fb9feaeb6aa2cfabd351d"
+          }
+        ]
+      },
+      {
+        "moTa": "Nấm men (nhóm 21.02).",
+        "dich": "bieu:2102",
+        "canCu": [
+          {
+            "idCau": "nhom:3507:ct:71#1",
+            "trich": "Ngoài các loại trừ khác được đề cập ở trên, nhóm này không bao gồm:",
+            "vanTay": "4e8bb1741fdcbd5627d8a1604569031e993d6bf74f55a81177732ae417ff1e8b"
+          },
+          {
+            "idCau": "nhom:3507:ct:72#1",
+            "trich": "(a) Men (nhóm 21.02).",
+            "vanTay": "ad9a2015cdcf0c0deb34cee9ff97a2c0c6be2f6e3e948bd8113c559dc67bea5e"
+          }
+        ]
+      },
+      {
+        "moTa": "Các coenzym như cocarboxylase (aneurine pyrophosphate) và cozymase (nicotinamide-adenine dinucleotide) (Chương 29).",
+        "dich": "chuong:29",
+        "canCu": [
+          {
+            "idCau": "nhom:3507:ct:73#1",
+            "trich": "(b) Coenzymes như cocarboxylase (aneurine pyrophosphate) và cozymase (nicotinamide - adenine dinucleotide) (Chương 29).",
+            "vanTay": "ae0c60aaa9fcbefb2c6d5fae10adc98ad49cda88e91af322fd9d9e171c540b9e"
+          }
+        ]
+      },
+      {
+        "moTa": "Các tuyến ở dạng khô và các sản phẩm khác thuộc nhóm 30.01.",
+        "dich": "bieu:3001",
+        "canCu": [
+          {
+            "idCau": "nhom:3507:ct:74#1",
+            "trich": "(c) Các tuyến ở dạng khô và các sản phẩm khác thuộc nhóm 30.01.",
+            "vanTay": "5452c90d7b9fb35bf9d8d64c41cc76164fce44a06ad9bb30346f1d4b7e46ecc7"
+          }
+        ]
+      },
+      {
+        "moTa": "Các chất nuôi cấy vi sinh vật, enzym máu (ví dụ, thrombin), các phân đoạn của máu và các biến thể bị cắt ngắn (các bộ phận) của chúng với thuộc tính/hoạt động enzym và các sản phẩm khác thuộc nhóm 30.02.",
+        "dich": "bieu:3002",
+        "canCu": [
+          {
+            "idCau": "nhom:3507:ct:75#1",
+            "trich": "(d) Các chất nuôi cấy vi sinh vật, enzyme máu (ví dụ, thrombin), các phân đoạn của máu và các biến thể bị cắt ngắn (các bộ phận) của chúng với thuộc tính/hoạt động enzyme và các sản phẩm khác thuộc nhóm 30.02.",
+            "vanTay": "452fddf71a05e50bbc6b92304b3072898b62165b844b962bbd525f89834626d7"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "3002",
+        "tenNhom": "Máu người; máu động vật đã pha chế dùng cho phòng bệnh, chữa bệnh hoặc chẩn đoán bệnh; huyết thanh miễn dịch, các phân đoạn khác của máu và các sản phẩm miễn dịch, đã hoặc chưa biến đổi hoặc thu được từ quy trình công nghệ sinh học; vắc xin, độc tố, vi sinh vật nuôi cấy (trừ men) và các sản phẩm tương tự; nuôi cấy tế bào, đã hoặc chưa biến đổi",
+        "phanRanh": "Enzym (tinh khiết, cô đặc hoặc đã điều chế) được chiết tách từ tế bào sống thuộc nhóm 35.07; còn bản thân các chất nuôi cấy vi sinh vật, enzym máu (như thrombin), các phân đoạn của máu và các biến thể bị cắt ngắn của chúng có hoạt tính enzym thuộc nhóm 30.02.",
+        "canCu": [
+          {
+            "idCau": "nhom:3507:ct:75#1",
+            "trich": "(d) Các chất nuôi cấy vi sinh vật, enzyme máu (ví dụ, thrombin), các phân đoạn của máu và các biến thể bị cắt ngắn (các bộ phận) của chúng với thuộc tính/hoạt động enzyme và các sản phẩm khác thuộc nhóm 30.02.",
+            "vanTay": "452fddf71a05e50bbc6b92304b3072898b62165b844b962bbd525f89834626d7"
+          }
+        ]
+      },
+      {
+        "nhom": "1901",
+        "tenNhom": "Chiết xuất từ malt; chế phẩm thực phẩm từ bột mịn, tấm, bột thô, tinh bột hoặc từ chiết xuất của malt, không chứa ca cao hoặc chứa dưới 40% tính theo khối lượng là ca cao đã tính theo cơ sở đã khử hoàn toàn chất béo, chưa được chi tiết hoặc ghi ở nơi khác; chế phẩm thực phẩm từ các sản phẩm thuộc các nhóm 04.01 đến 04.04, không chứa ca cao hoặc chứa dưới 5% tính theo khối lượng là ca cao đã tính theo cơ sở đã khử hoàn toàn chất béo, chưa được chi tiết hoặc ghi ở nơi khác",
+        "phanRanh": "Các enzym của malt (malt amylases) đã tách chiết/cô đặc thuộc nhóm 35.07; còn chiết xuất từ malt (malt extract) thuộc nhóm 19.01.",
+        "canCu": [
+          {
+            "idCau": "nhom:3507:ct:37#1",
+            "trich": "(4) Enzyme mạch nha.",
+            "vanTay": "4db0078c3b4ac3eb8ec0cba4444806332d5140348f69098295af19dfa3c67ff0"
+          },
+          {
+            "idCau": "nhom:3507:ct:39#1",
+            "trich": "Chiết xuất từ malt được phân loại vào nhóm 19.01.",
+            "vanTay": "12770bf5c2338e39779793b8023cda84b6dd4beefc7f849b2f2018080d62caf5"
+          }
+        ]
+      },
+      {
+        "nhom": "1302",
+        "tenNhom": "Nhựa cây và các chất chiết xuất từ thực vật khác; các chất pectic, muối của axit pectic và muối của axit pectinic; thạch và chất nhầy và các chất làm đặc khác, đã hoặc chưa biến tính, thu được từ các sản phẩm thực vật",
+        "phanRanh": "Enzym papain đã tinh chế và các chế phẩm enzym chứa papain (như chất làm mềm thịt có thêm dextrose) thuộc nhóm 35.07; còn papain là nhựa đu đủ đã được làm khô thô chỉ hòa tan một phần trong nước thuộc nhóm 13.02.",
+        "canCu": [
+          {
+            "idCau": "nhom:3507:ct:42#1",
+            "trich": "Ví dụ, papain được dùng để sản xuất bia lạnh (chillproof beer), trong chế biến chế phẩm làm mềm thịt (xem phần (C) (i) ở trên) và trong y tế.",
+            "vanTay": "0fe12e2d760a89b3d46253267b49171e7819195ed542264535587f19c22bcb38"
+          },
+          {
+            "idCau": "nhom:3507:ct:43#1",
+            "trich": "Papain là nhựa đã được làm khô chỉ hòa tan một phần trong nước, được xếp vào nhóm 13.02.",
+            "vanTay": "fd3bd8bd638de077523a35adade82ec37dce557f7a6fb9feaeb6aa2cfabd351d"
+          }
+        ]
+      },
+      {
+        "nhom": "3003",
+        "tenNhom": "Thuốc (trừ các mặt hàng thuộc nhóm 30.02, 30.05 hoặc 30.06) gồm hai hay nhiều thành phần đã pha trộn với nhau dùng cho phòng bệnh hoặc chữa bệnh, chưa đóng gói theo liều lượng hoặc đóng gói để bán lẻ",
+        "phanRanh": "Enzym (kể cả các enzym có công dụng y học như pepsin, pancreatin, streptokinase, hyaluronidase) khi chưa pha chế thành dược phẩm thuộc nhóm 35.07; khi đã được điều chế thành dược phẩm dùng để phòng bệnh hoặc chữa bệnh thuộc nhóm 30.03 (hoặc 30.04 nếu đóng gói theo liều lượng/bán lẻ).",
+        "canCu": [
+          {
+            "idCau": "nhom:3507:ct:23#1",
+            "trich": "(a) Dược phẩm (nhóm 30.03 hoặc 30.04).",
+            "vanTay": "2c2a2dbdb3df01e5bdd8fe22dd16abd501638e8e20c7f95153186feacdbd2b24"
+          }
+        ]
+      },
+      {
+        "nhom": "3004",
+        "tenNhom": "Thuốc (trừ các mặt hàng thuộc nhóm 30.02, 30.05 hoặc 30.06) gồm các sản phẩm đã hoặc chưa pha trộn dùng cho phòng bệnh hoặc chữa bệnh, đã được đóng gói theo liều lượng (kể cả các sản phẩm thuộc dạng hệ thống điều trị qua da) hoặc đóng gói để bán lẻ",
+        "phanRanh": "Enzym chưa đóng gói theo liều lượng hoặc đóng gói để bán lẻ như thuốc phòng bệnh/chữa bệnh thuộc nhóm 35.07; khi đã điều chế hoặc đóng gói theo liều lượng/bán lẻ dùng cho phòng bệnh hoặc chữa bệnh thì thuộc nhóm 30.04.",
+        "canCu": [
+          {
+            "idCau": "nhom:3507:ct:23#1",
+            "trich": "(a) Dược phẩm (nhóm 30.03 hoặc 30.04).",
+            "vanTay": "2c2a2dbdb3df01e5bdd8fe22dd16abd501638e8e20c7f95153186feacdbd2b24"
+          }
+        ]
+      },
+      {
+        "nhom": "3202",
+        "tenNhom": "Các chất thuộc da hữu cơ tổng hợp; các chất thuộc da vô cơ; các chế phẩm thuộc da, có hoặc không chứa các chất thuộc da tự nhiên; các chế phẩm có nguồn gốc từ enzym dùng để tiền thuộc da",
+        "phanRanh": "Các chế phẩm enzym dùng để tiền thuộc da (như làm mềm da trước khi thuộc) được định danh riêng tại nhóm 32.02; các enzym và chế phẩm enzym chưa được chi tiết ở nơi khác thuộc nhóm 35.07.",
+        "canCu": [
+          {
+            "idCau": "nhom:3507:ct:24#1",
+            "trich": "(b) Các chế phẩm enzyme dùng quá trình tiền thuộc da (nhóm 32.02).",
+            "vanTay": "75e854d5c7405c190f059735bed11ec7619640554e06117b02fc47a365f7ac4d"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [
+      {
+        "nhom": "1211",
+        "tenNhom": "Cây và các bộ phận của cây (kể cả hạt và quả), chủ yếu dùng làm nước hoa, làm dược phẩm, thuốc trừ sâu, thuốc diệt nấm hoặc các mục đích tương tự, tươi, ướp lạnh, đông lạnh hoặc khô, đã hoặc chưa cắt, nghiền hoặc xay thành bột",
+        "lyDo": "Trùng từ vựng mô tả nguồn gốc thực vật (rễ cây cải ngựa, cây đu đủ, cây dứa) trong chú giải chi tiết nhóm 35.07; nhóm 12.11 là cây và bộ phận của cây ở dạng nguyên liệu thực vật, không phải enzym đã chiết xuất.",
+        "canCu": [
+          {
+            "idCau": "nhom:3507:ct:42#1",
+            "trich": "Ví dụ, papain được dùng để sản xuất bia lạnh (chillproof beer), trong chế biến chế phẩm làm mềm thịt (xem phần (C) (i) ở trên) và trong y tế.",
+            "vanTay": "0fe12e2d760a89b3d46253267b49171e7819195ed542264535587f19c22bcb38"
+          }
+        ]
+      },
+      {
+        "nhom": "3505",
+        "tenNhom": "Dextrin và các dạng tinh bột biến tính khác (ví dụ, tinh bột đã tiền gelatin hóa hoặc este hóa); các loại keo dựa trên tinh bột, hoặc dextrin hoặc các dạng tinh bột biến tính khác",
+        "lyDo": "Trùng từ vựng \"tinh bột\", \"dextrin\", \"diastasa\" vì chú giải nhóm 35.07 mô tả enzym amylase xúc tác quá trình thủy phân tinh bột thành dextrin/đường; nhóm 35.05 là bản thân tinh bột biến tính/dextrin, còn nhóm 35.07 là chất xúc tác enzym.",
+        "canCu": [
+          {
+            "idCau": "nhom:3507:ct:32#1",
+            "trich": "Enzyme cô đặc của tuyến tụy thường thu được từ tuyến tụy tươi hoặc khô.",
+            "vanTay": "5567bd1b43af0fba2291d2cc08d7b2802ac7f9db085185bb4fcb56bd9769c4f3"
+          },
+          {
+            "idCau": "nhom:3507:ct:37#1",
+            "trich": "(4) Enzyme mạch nha.",
+            "vanTay": "4db0078c3b4ac3eb8ec0cba4444806332d5140348f69098295af19dfa3c67ff0"
+          }
+        ]
+      },
+      {
+        "nhom": "3821",
+        "tenNhom": "Môi trường nuôi cấy đã điều chế để phát triển hoặc duy trì các vi sinh vật (kể cả các loại virút và các loại tương tự) hoặc các tế bào thực vật, người hoặc động vật",
+        "lyDo": "Trùng cụm từ \"nuôi cấy\" và \"vi sinh vật\" trong chú giải nhóm 35.07 (mô tả enzym thu được từ chất lỏng nuôi cấy vi sinh vật và loại trừ chất nuôi cấy vi sinh vật nhóm 30.02); nhóm 38.21 là môi trường dinh dưỡng dùng để nuôi cấy, không phải enzym.",
+        "canCu": [
+          {
+            "idCau": "nhom:3507:ct:13#1",
+            "trich": "Các chất cô đặc này thường thu được hoặc từ nước hoặc chiết xuất dung môi của các bộ phận của động vật, của thực vật, của vi sinh vật hoặc của nước cấy (culture – broth)(nước cấy này thu được từ vi khuẩn, nấm mốc, vv..).",
+            "vanTay": "7e3dd560df02c958204eff14f45fab9e4a96c27f636b302211a686c62765f7b4"
+          }
+        ]
+      },
+      {
+        "nhom": "3304",
+        "tenNhom": "Mỹ phẩm hoặc các chế phẩm để trang điểm và các chế phẩm dưỡng da (trừ dược phẩm), kể cả các chế phẩm chống nắng hoặc bắt nắng; các chế phẩm dùng cho móng tay hoặc móng chân",
+        "lyDo": "Trùng từ vựng \"làm mềm\" giữa \"chế phẩm enzyme dùng để làm mềm thịt\" trong nhom:3507:ct:19#1 và các chế phẩm làm mềm da/mỹ phẩm của nhóm 33.04; hai nhóm khác hẳn bản chất và công dụng.",
+        "canCu": [
+          {
+            "idCau": "nhom:3507:ct:19#1",
+            "trich": "(i) Các chế phẩm enzyme dùng để làm mềm thịt, như các chất chứa enzyme proteolytic (ví dụ, papain) với dextrose hoặc các thực phẩm khác được thêm vào.",
+            "vanTay": "48ba68d32c68893fdd5ca154959f71f54b3d7bf6bc41fe980b7688cc7810f584"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:3507",
+        "truc": "Chủng loại enzym (Rennet và dạng cô đặc của nó so với các loại enzym và chế phẩm enzym khác)",
+        "cacNhanh": [
+          "bieu:350710 (- Rennet và dạng cô đặc của nó)",
+          "bieu:350790 (- Loại khác)"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:350710#1",
+            "trich": "- Rennet và dạng cô đặc của nó",
+            "vanTay": "1b4edc115fcca61c949638b53689c554e44f48db054e3f733b7ffdc0e1eaca93"
+          },
+          {
+            "idCau": "bieu:350790#1",
+            "trich": "- Loại khác",
+            "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:3507:8101",
+      "nut": "bieu:3507",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "ban_chat_hang_hoa",
+      "daTri": false,
+      "tap": [
+        "enzym_tinh_khiet_biet_lap",
+        "enzym_co_dac",
+        "enzym_da_che_bien_chua_chi_tiet_noi_khac"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3507:ct:9#1",
+      "moNguonVanTay": "d85f89db0e6942093f3eeca2fa0aae4ebb35c9ce7de2e4454f27edb73705b6d2",
+      "cauHoi": "Hàng hóa có phải là enzym (tinh khiết/biệt lập hoặc cô đặc) hoặc enzym đã chế biến (điều chế) chưa được chi tiết hoặc ghi ở nơi khác (như không phải dược phẩm nhóm 30.03/30.04, chế phẩm enzym tiền thuộc da nhóm 32.02, chế phẩm enzym ngâm/giặt Chương 34, enzym máu/vi sinh vật nuôi cấy nhóm 30.02) không?",
+      "trich": "Enzym; enzym đã chế biến chưa được chi tiết hoặc ghi ở nơi khác",
+      "nguon": "bieu:3507#1",
+      "vanTay": "6f1a2a389bfebdbc513279a1095efe295c130c0aad34a00269afd698073dae8f"
+    },
+    {
+      "id": "hs:bieu:350710:8101",
+      "nut": "bieu:350710",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "chung_loai_enzym",
+      "daTri": false,
+      "tap": [
+        "rennet",
+        "dang_co_dac_cua_rennet"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3507:ct:27#1",
+      "moNguonVanTay": "16a5f14fceceae08e134c7b53046ba14b47c91137448c4d904f1529a4cda1580",
+      "cauHoi": "Hàng hóa có phải là rennet (chymosin, rennin - enzym đông sữa) hoặc dạng cô đặc của nó không?",
+      "trich": "- Rennet và dạng cô đặc của nó",
+      "nguon": "bieu:350710#1",
+      "vanTay": "1b4edc115fcca61c949638b53689c554e44f48db054e3f733b7ffdc0e1eaca93"
+    },
+    {
+      "id": "hs:bieu:35071000:8101",
+      "nut": "bieu:35071000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "chung_loai_enzym",
+      "daTri": false,
+      "tap": [
+        "rennet",
+        "dang_co_dac_cua_rennet"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3507:ct:27#1",
+      "moNguonVanTay": "16a5f14fceceae08e134c7b53046ba14b47c91137448c4d904f1529a4cda1580",
+      "cauHoi": "Hàng hóa có phải là rennet hoặc dạng cô đặc của nó thuộc mã 3507.10.00 không?",
+      "trich": "- Rennet và dạng cô đặc của nó",
+      "nguon": "bieu:35071000#1",
+      "vanTay": "1b4edc115fcca61c949638b53689c554e44f48db054e3f733b7ffdc0e1eaca93"
+    },
+    {
+      "id": "hs:bieu:350790:8101",
+      "nut": "bieu:350790",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "chung_loai_enzym",
+      "daTri": false,
+      "tap": [
+        "rennet",
+        "dang_co_dac_cua_rennet"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3507:ct:32#1",
+      "moNguonVanTay": "5567bd1b43af0fba2291d2cc08d7b2802ac7f9db085185bb4fcb56bd9769c4f3",
+      "cauHoi": "Enzym hoặc chế phẩm enzym đã điều chế thuộc nhóm 35.07 không phải là rennet và dạng cô đặc của nó (mà là các enzym/chế phẩm enzym khác như enzym tuyến tụy, pepsin, malt amylase, papain tinh chế, bromelain, ficin, amylase và protease từ vi khuẩn/nấm mốc, pectic enzym, invertase, glucose isomerase...) phải không?",
+      "trich": "- Loại khác",
+      "nguon": "bieu:350790#1",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:35079000:8101",
+      "nut": "bieu:35079000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "chung_loai_enzym",
+      "daTri": false,
+      "tap": [
+        "rennet",
+        "dang_co_dac_cua_rennet"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3507:ct:32#1",
+      "moNguonVanTay": "5567bd1b43af0fba2291d2cc08d7b2802ac7f9db085185bb4fcb56bd9769c4f3",
+      "cauHoi": "Hàng hóa có phải là enzym hoặc enzym đã chế biến khác (ngoài rennet và dạng cô đặc của nó) thuộc mã 3507.90.00 không?",
+      "trich": "- Loại khác",
+      "nguon": "bieu:35079000#1",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:350710",
+      "maSo": "350710",
+      "cap": 6,
+      "ten": "- Rennet và dạng cô đặc của nó",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Đủ điều kiện xác định là rennet (chymosin, rennin - enzym proteolytic làm đông sữa bằng cách làm đông casein) và dạng cô đặc của nó (ở dạng lỏng, bột hoặc viên nén, có thể chứa muối ăn hoặc chất bảo quản/ổn định).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:3507:8101",
+        "hs:bieu:350710:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:350790",
+          "maSo": "350790",
+          "lyDo": "Loại trừ 3507.90 vì 3507.90 là nhánh Loại khác dành cho các enzym và chế phẩm enzym không phải là rennet và dạng cô đặc của nó.",
+          "canCu": [
+            {
+              "idCau": "bieu:350710#1",
+              "trich": "- Rennet và dạng cô đặc của nó",
+              "vanTay": "1b4edc115fcca61c949638b53689c554e44f48db054e3f733b7ffdc0e1eaca93"
+            },
+            {
+              "idCau": "bieu:350790#1",
+              "trich": "- Loại khác",
+              "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:350710#1",
+          "trich": "- Rennet và dạng cô đặc của nó",
+          "vanTay": "1b4edc115fcca61c949638b53689c554e44f48db054e3f733b7ffdc0e1eaca93"
+        },
+        {
+          "idCau": "nhom:3507:ct:27#1",
+          "trich": "(1) Rennet (chất lên men trong phòng thí nghiệm, chymosin, enzyme đông sữa - rennin).",
+          "vanTay": "16a5f14fceceae08e134c7b53046ba14b47c91137448c4d904f1529a4cda1580"
+        },
+        {
+          "idCau": "nhom:3507:ct:28#2",
+          "trich": "Đó là enzyme proteolytic làm đóng cục sữa bằng cách làm đông casein của nó.",
+          "vanTay": "93572a4e707b2657dd2d355d2aecdd3fba3d7c25640c7666f71853162f883240"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:350790",
+      "maSo": "350790",
+      "cap": 6,
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Đủ điều kiện xác định là các loại enzym và enzym đã chế biến khác (ngoài rennet và dạng cô đặc của nó thuộc 3507.10) chưa được chi tiết hoặc ghi ở nơi khác.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:3507:8101",
+        "hs:bieu:350790:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:350710",
+          "maSo": "350710",
+          "lyDo": "Loại trừ 3507.10 vì hàng hóa không phải là rennet hay dạng cô đặc của rennet.",
+          "canCu": [
+            {
+              "idCau": "bieu:350710#1",
+              "trich": "- Rennet và dạng cô đặc của nó",
+              "vanTay": "1b4edc115fcca61c949638b53689c554e44f48db054e3f733b7ffdc0e1eaca93"
+            },
+            {
+              "idCau": "bieu:350790#1",
+              "trich": "- Loại khác",
+              "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:350790#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:35071000",
+      "maSo": "35071000",
+      "cap": 8,
+      "ten": "- Rennet và dạng cô đặc của nó",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm 3507.10 chỉ có một mã 8 số duy nhất 3507.10.00, đủ điều kiện chốt khi hàng hóa là rennet và dạng cô đặc của nó.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:3507:8101",
+        "hs:bieu:350710:8101",
+        "hs:bieu:35071000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:35071000#1",
+          "trich": "- Rennet và dạng cô đặc của nó",
+          "vanTay": "1b4edc115fcca61c949638b53689c554e44f48db054e3f733b7ffdc0e1eaca93"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:35079000",
+      "maSo": "35079000",
+      "cap": 8,
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm 3507.90 chỉ có một mã 8 số duy nhất 3507.90.00, đủ điều kiện chốt cho mọi loại enzym và enzym đã chế biến chưa được chi tiết ở nơi khác sau khi loại trừ rennet và dạng cô đặc của nó (3507.10.00).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:3507:8101",
+        "hs:bieu:350790:8101",
+        "hs:bieu:35079000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:35079000#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": [
+    {
+      "id": "mo-ho:3507:1",
+      "nut": "bieu:3507",
+      "cauHoi": "Chú giải chi tiết nhóm 35.07 mục (C) quy định \"Các chế phẩm được thêm vào các chất, nhằm làm cho chúng thích hợp với các mục đích cụ thể, cũng bao gồm trong nhóm này, với điều kiện là chúng chưa được chi tiết ở một nhóm cụ thể hơn trong Danh mục hàng hóa\". Trong thực tế, các chế phẩm phụ gia chăn nuôi hoặc phụ gia chế biến thực phẩm chứa enzym (như phytase, xylanase, amylase, protease) phối trộn với chất mang (bột mì, cám, canxi cacbonat), khoáng chất hoặc chất dinh dưỡng khác được phân ranh giữa nhóm 35.07 (enzym đã điều chế) với nhóm 23.09 (chế phẩm dùng trong chăn nuôi động vật) hoặc nhóm 21.06/38.24 như thế nào?",
+      "cachHieu": [
+        "Cách hiểu 1: Nếu các chất thêm vào chỉ đóng vai trò là chất mang, chất pha loãng chuẩn hóa hoạt lực, chất ổn định hoặc chất phụ trợ giúp enzym thực hiện chức năng xúc tác đặc hiệu của nó (tương tự ví dụ papain trộn dextrose làm mềm thịt hay pectic enzym trộn gelatin/bentonite lọc đồ uống tại mục (C)(i)-(ii)) thì vẫn phân loại vào nhóm 35.07; còn nếu phối trộn thêm các dưỡng chất khác (vitamin, axit amin, khoáng vi lượng...) tạo thành chế phẩm thức ăn bổ sung đa chức năng cho vật nuôi thì thuộc nhóm 23.09.",
+        "Cách hiểu 2: Bất kỳ chế phẩm enzym nào đã được pha chế định hướng riêng làm chế phẩm bổ sung trực tiếp vào thức ăn chăn nuôi đều được coi là đã được chi tiết ở nhóm cụ thể hơn (nhóm 23.09), chỉ các enzym công nghiệp đơn thuần mới ở lại nhóm 35.07."
+      ],
+      "canCu": [
+        {
+          "idCau": "nhom:3507:ct:17#2",
+          "trich": "Các chế phẩm được thêm vào các chất, nhằm làm cho chúng thích hợp với các mục đích cụ thể, cũng bao gồm trong nhóm này, với điều kiện là chúng chưa được chi tiết ở một nhóm cụ thể hơn trong Danh mục hàng hóa.",
+          "vanTay": "2e7807665978f0e49e24897bc08db2eab851660df521cbea8ce7ac2f368cb913"
+        },
+        {
+          "idCau": "nhom:3507:ct:19#1",
+          "trich": "(i) Các chế phẩm enzyme dùng để làm mềm thịt, như các chất chứa enzyme proteolytic (ví dụ, papain) với dextrose hoặc các thực phẩm khác được thêm vào.",
+          "vanTay": "48ba68d32c68893fdd5ca154959f71f54b3d7bf6bc41fe980b7688cc7810f584"
+        }
+      ]
+    }
+  ]
+}

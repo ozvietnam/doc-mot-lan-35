@@ -1,0 +1,688 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "3826",
+    "nut": "bieu:3826",
+    "chuong": "38",
+    "ten": "Diesel sinh học và hỗn hợp của chúng, không chứa hoặc chứa dưới 70% trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ các khoáng bi-tum",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "e6b7e588d110bd0c3cf59b7b7f54c4bd23f890a867553c8a8ca35ae943cb58d8",
+    "canCu": [
+      {
+        "idCau": "bieu:3826#1",
+        "trich": "Diesel sinh học và hỗn hợp của chúng, không chứa hoặc chứa dưới 70% trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ các khoáng bi-tum",
+        "vanTay": "6edb93b521fe2c39bdb5137844519d932ad852614a436aa0f6c06b483306043e"
+      },
+      {
+        "idCau": "chuong:38:cg:7#1",
+        "trich": "7. Theo mục đích nhóm 38.26, thuật ngữ \"diesel sinh học\" nghĩa là các este mono-alkyl của các axit béo loại được sử dụng làm nhiên liệu, có nguồn gốc từ chất béo và dầu động vật hoặc thực vật hoặc vi sinh vật, đã hoặc chưa qua sử dụng.",
+        "vanTay": "e62a7aee1b0985bd7c9f5ec21fd2ec0492f7f2ba720583a9120693f00da679ed"
+      },
+      {
+        "idCau": "nhom:3826:ct:1#1",
+        "trich": "Dầu diesel sinh học bao gồm các mono-alkyl este của các axit béo có chiều dài chuỗi khác nhau, không trộn lẫn với nước, có điểm sôi cao, áp suất hơi thấp và độ nhớt tương tự như dầu diesel sản xuất từ dầu mỏ.",
+        "vanTay": "5f12cea733bf43a2864bd5eee7973e3cb18fa8b5fec039269cdf9910ea002760"
+      },
+      {
+        "idCau": "nhom:3826:ct:2#1",
+        "trich": "Nó có thể thu được từ dầu thực vật (ví dụ, hạt cải dầu, đậu tương, cọ, hướng dương, hạt bông, dầu mè), từ mỡ động vật (ví dụ, mỡ lợn, mỡ talow) hoặc từ các loại dầu hoặc chất béo đã qua sử dụng (ví dụ, dầu chiên, dầu mỡ nấu ăn tái chế).",
+        "vanTay": "60f80a0671ccb876b087c3ad798fd4751f54f3488550d931672f74b7e85a8bfd"
+      },
+      {
+        "idCau": "nhom:3826:ct:3#1",
+        "trich": "Bản thân dầu diesel sinh học không chứa dầu có nguồn gốc từ dầu mỏ cũng như dầu thu được từ các khoáng bitum nhưng có thể được trộn lẫn hoặc pha trộn với nhiên liệu chưng cất thu được từ dầu mỏ hoặc các khoáng bitum (ví dụ, dầu diesel, dầu kerosene, dầu đun).",
+        "vanTay": "d48ec51d2c632523b179b16b61ec79db281d9c5ea28463e3932d8062bd95051f"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Diesel sinh học (các este mono-alkyl của các axit béo loại dùng làm nhiên liệu, có nguồn gốc từ chất béo và dầu động vật, thực vật hoặc vi sinh vật) và hỗn hợp của chúng, không chứa hoặc chứa dưới 70% trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc khoáng bi-tum.",
+        "canCu": [
+          {
+            "idCau": "bieu:3826#1",
+            "trich": "Diesel sinh học và hỗn hợp của chúng, không chứa hoặc chứa dưới 70% trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ các khoáng bi-tum",
+            "vanTay": "6edb93b521fe2c39bdb5137844519d932ad852614a436aa0f6c06b483306043e"
+          },
+          {
+            "idCau": "chuong:38:cg:7#1",
+            "trich": "7. Theo mục đích nhóm 38.26, thuật ngữ \"diesel sinh học\" nghĩa là các este mono-alkyl của các axit béo loại được sử dụng làm nhiên liệu, có nguồn gốc từ chất béo và dầu động vật hoặc thực vật hoặc vi sinh vật, đã hoặc chưa qua sử dụng.",
+            "vanTay": "e62a7aee1b0985bd7c9f5ec21fd2ec0492f7f2ba720583a9120693f00da679ed"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Hỗn hợp chứa từ 70% trở lên theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ các khoáng bitum (nhóm 27.10).",
+        "dich": "bieu:2710",
+        "canCu": [
+          {
+            "idCau": "bieu:3826#1",
+            "trich": "Diesel sinh học và hỗn hợp của chúng, không chứa hoặc chứa dưới 70% trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ các khoáng bi-tum",
+            "vanTay": "6edb93b521fe2c39bdb5137844519d932ad852614a436aa0f6c06b483306043e"
+          },
+          {
+            "idCau": "nhom:3826:ct:5#1",
+            "trich": "(a) Hỗn hợp chứa từ 70% trở lên theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ các khoáng bitum (nhóm 27.10).",
+            "vanTay": "cc85086eaca3b53c50f02d06d30cecf09b2fbc07c26e63076e0e31d0dc9a39c8"
+          }
+        ]
+      },
+      {
+        "moTa": "Các sản phẩm có nguồn gốc từ dầu thực vật đã được khử ôxi hoàn toàn và chỉ bao gồm các chuỗi hydrocarbon béo (nhóm 27.10).",
+        "dich": "bieu:2710",
+        "canCu": [
+          {
+            "idCau": "nhom:3826:ct:6#1",
+            "trich": "(b) Các sản phẩm có nguồn gốc từ dầu thực vật đã được khử ôxi hoàn toàn và chỉ bao gồm các chuỗi hydrocarbon béo (nhóm 27.10).",
+            "vanTay": "014692457544585bb0f46433bb1d4be192365d9b8f502b02b90e2a3849ce41c0"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "1513",
+        "tenNhom": "Dầu dừa (copra), dầu hạt cọ hoặc dầu cọ ba-ba-su và các phần phân đoạn của chúng, đã hoặc chưa tinh chế, nhưng không thay đổi về mặt hóa học",
+        "phanRanh": "Nhóm 38.26 bao gồm: Diesel sinh học và hỗn hợp của chúng, không chứa hoặc chứa dưới 70% trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ các khoáng bi-tum; phân biệt với nhóm 15.13 (Dầu dừa (copra), dầu hạt cọ hoặc dầu cọ ba-ba-su và các phần phân đoạn của chúng, đã hoặc chưa tinh chế, nhưng không thay đổi về mặt hóa học) theo bản chất hóa học, mức độ chế biến/pha trộn, tỷ lệ thành phần hoặc quy tắc ưu tiên tại Chú giải Phần VI và Chú giải Chương 38.",
+        "canCu": [
+          {
+            "idCau": "bieu:3826#1",
+            "trich": "Diesel sinh học và hỗn hợp của chúng, không chứa hoặc chứa dưới 70% trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ các khoáng bi-tum",
+            "vanTay": "6edb93b521fe2c39bdb5137844519d932ad852614a436aa0f6c06b483306043e"
+          },
+          {
+            "idCau": "bieu:1513#1",
+            "trich": "Dầu dừa (copra), dầu hạt cọ hoặc dầu cọ ba-ba-su và các phần phân đoạn của chúng, đã hoặc chưa tinh chế, nhưng không thay đổi về mặt hóa học",
+            "vanTay": "b403ca4361b84fc0203addc261efe59e3337ac362977310aa3a51a0823f8f390"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:3826",
+        "truc": "Phân nhánh cấp dưới của bieu:3826 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:382600"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:382600#1",
+            "trich": "Diesel sinh học và hỗn hợp của chúng, không chứa hoặc chứa dưới 70% trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ các khoáng bi-tum",
+            "vanTay": "6edb93b521fe2c39bdb5137844519d932ad852614a436aa0f6c06b483306043e"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:382600",
+        "truc": "Phân nhánh cấp dưới của bieu:382600 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:382600:td1",
+          "bieu:38260090"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:382600:td1#1",
+            "trich": "- Diesel sinh học, không chứa dầu có nguồn gốc từ dầu mỏ:",
+            "vanTay": "a8dabd056869ae7b15d57e8b4afaf70c8cd7199153c0169091a6e8258feb04b6"
+          },
+          {
+            "idCau": "bieu:38260090#1",
+            "trich": "- Loại khác",
+            "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:382600:td1",
+        "truc": "Phân nhánh cấp dưới của bieu:382600:td1 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38260010",
+          "bieu:3826002",
+          "bieu:38260030"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38260010#1",
+            "trich": "- - Este metyl từ dừa (CME) (SEN)",
+            "vanTay": "3529e4917c1f8f72fef2ba08acf9e0cea49e008a4d747f8e9725abf52bede8f8"
+          },
+          {
+            "idCau": "bieu:3826002#1",
+            "trich": "- - Este metyl từ cọ (kể cả methyl este từ hạt cọ):",
+            "vanTay": "796b9e4c752316270fe6e9baa0afd0a64eabc3b2a7a42a74553b2229601ebd08"
+          },
+          {
+            "idCau": "bieu:38260030#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:3826002",
+        "truc": "Phân nhánh cấp dưới của bieu:3826002 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38260021",
+          "bieu:38260022",
+          "bieu:38260029"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38260021#1",
+            "trich": "- - - Có hàm lượng este metyl từ 96,5% trở lên nhưng không quá 98% (SEN)",
+            "vanTay": "72d50799709362203cc10d4cd97657a8285af16519e4a8f6acd0f301f0f526a1"
+          },
+          {
+            "idCau": "bieu:38260022#1",
+            "trich": "- - - Có hàm lượng este metyl trên 98% (SEN)",
+            "vanTay": "0d922ff79647e772602af819ab3bb4341233ada5db17d524df8ff4fa93071bef"
+          },
+          {
+            "idCau": "bieu:38260029#1",
+            "trich": "- - - Loại khác (SEN)",
+            "vanTay": "46264c2309b12a63637ee1d58cfd61a94d931f146c6635fb3f2c066b8a802cde"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:3826:8101",
+      "nut": "bieu:3826",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "SO",
+      "nguong": "hs:bieu:3826:7401",
+      "mo": "NGUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện ngưỡng \"Diesel sinh học và hỗn hợp của chúng, không chứa hoặc chứa dưới 70%\" tại bieu:3826 không?",
+      "nguon": "bieu:3826#1",
+      "trich": "Diesel sinh học và hỗn hợp của chúng, không chứa hoặc chứa dưới 70%",
+      "vanTay": "6edb93b521fe2c39bdb5137844519d932ad852614a436aa0f6c06b483306043e"
+    },
+    {
+      "id": "hs:bieu:3826:8102",
+      "nut": "bieu:3826",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38",
+      "daTri": false,
+      "tap": [
+        "Diesel sinh học và hỗn hợp của chúng, không chứa hoặc chứa dưới 70% trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ các khoáng bi-tum"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Diesel sinh học và hỗn hợp của chúng, không chứa hoặc chứa dưới 70% trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ các khoáng bi-tum\" tại bieu:3826 không?",
+      "nguon": "bieu:3826#1",
+      "trich": "Diesel sinh học và hỗn hợp của chúng, không chứa hoặc chứa dưới 70% trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ các khoáng bi-tum",
+      "vanTay": "6edb93b521fe2c39bdb5137844519d932ad852614a436aa0f6c06b483306043e"
+    },
+    {
+      "id": "hs:bieu:382600:8101",
+      "nut": "bieu:382600",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "SO",
+      "nguong": "hs:bieu:382600:7401",
+      "mo": "NGUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện ngưỡng \"Diesel sinh học và hỗn hợp của chúng, không chứa hoặc chứa dưới 70%\" tại bieu:382600 không?",
+      "nguon": "bieu:382600#1",
+      "trich": "Diesel sinh học và hỗn hợp của chúng, không chứa hoặc chứa dưới 70%",
+      "vanTay": "6edb93b521fe2c39bdb5137844519d932ad852614a436aa0f6c06b483306043e"
+    },
+    {
+      "id": "hs:bieu:382600:8102",
+      "nut": "bieu:382600",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3826",
+      "daTri": false,
+      "tap": [
+        "Diesel sinh học và hỗn hợp của chúng, không chứa hoặc chứa dưới 70% trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ các khoáng bi-tum"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Diesel sinh học và hỗn hợp của chúng, không chứa hoặc chứa dưới 70% trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ các khoáng bi-tum\" tại bieu:382600 không?",
+      "nguon": "bieu:382600#1",
+      "trich": "Diesel sinh học và hỗn hợp của chúng, không chứa hoặc chứa dưới 70% trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ các khoáng bi-tum",
+      "vanTay": "6edb93b521fe2c39bdb5137844519d932ad852614a436aa0f6c06b483306043e"
+    },
+    {
+      "id": "hs:bieu:382600:td1:8101",
+      "nut": "bieu:382600:td1",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382600",
+      "daTri": false,
+      "tap": [
+        "Diesel sinh học, không chứa dầu có nguồn gốc từ dầu mỏ"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Diesel sinh học, không chứa dầu có nguồn gốc từ dầu mỏ\" tại bieu:382600:td1 không?",
+      "nguon": "bieu:382600:td1#1",
+      "trich": "- Diesel sinh học, không chứa dầu có nguồn gốc từ dầu mỏ:",
+      "vanTay": "a8dabd056869ae7b15d57e8b4afaf70c8cd7199153c0169091a6e8258feb04b6"
+    },
+    {
+      "id": "hs:bieu:38260010:8101",
+      "nut": "bieu:38260010",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382600_td1",
+      "daTri": false,
+      "tap": [
+        "Este metyl từ dừa (CME) (SEN)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Este metyl từ dừa (CME) (SEN)\" tại bieu:38260010 không?",
+      "nguon": "bieu:38260010#1",
+      "trich": "- - Este metyl từ dừa (CME) (SEN)",
+      "vanTay": "3529e4917c1f8f72fef2ba08acf9e0cea49e008a4d747f8e9725abf52bede8f8"
+    },
+    {
+      "id": "hs:bieu:3826002:8101",
+      "nut": "bieu:3826002",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382600_td1",
+      "daTri": false,
+      "tap": [
+        "Este metyl từ cọ (kể cả methyl este từ hạt cọ)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Este metyl từ cọ (kể cả methyl este từ hạt cọ)\" tại bieu:3826002 không?",
+      "nguon": "bieu:3826002#1",
+      "trich": "- - Este metyl từ cọ (kể cả methyl este từ hạt cọ):",
+      "vanTay": "796b9e4c752316270fe6e9baa0afd0a64eabc3b2a7a42a74553b2229601ebd08"
+    },
+    {
+      "id": "hs:bieu:38260021:8101",
+      "nut": "bieu:38260021",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "SO",
+      "nguong": "hs:bieu:38260021:7401",
+      "mo": "NGUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện ngưỡng \"hàm lượng este metyl từ 96,5% trở lên nhưng không quá 98%\" tại bieu:38260021 không?",
+      "nguon": "bieu:38260021#1",
+      "trich": "hàm lượng este metyl từ 96,5% trở lên nhưng không quá 98%",
+      "vanTay": "72d50799709362203cc10d4cd97657a8285af16519e4a8f6acd0f301f0f526a1"
+    },
+    {
+      "id": "hs:bieu:38260021:8102",
+      "nut": "bieu:38260021",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3826002",
+      "daTri": false,
+      "tap": [
+        "Có hàm lượng este metyl từ 96,5% trở lên nhưng không quá 98% (SEN)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Có hàm lượng este metyl từ 96,5% trở lên nhưng không quá 98% (SEN)\" tại bieu:38260021 không?",
+      "nguon": "bieu:38260021#1",
+      "trich": "- - - Có hàm lượng este metyl từ 96,5% trở lên nhưng không quá 98% (SEN)",
+      "vanTay": "72d50799709362203cc10d4cd97657a8285af16519e4a8f6acd0f301f0f526a1"
+    },
+    {
+      "id": "hs:bieu:38260022:8101",
+      "nut": "bieu:38260022",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "SO",
+      "nguong": "hs:bieu:38260022:7401",
+      "mo": "NGUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện ngưỡng \"hàm lượng este metyl trên 98%\" tại bieu:38260022 không?",
+      "nguon": "bieu:38260022#1",
+      "trich": "hàm lượng este metyl trên 98%",
+      "vanTay": "0d922ff79647e772602af819ab3bb4341233ada5db17d524df8ff4fa93071bef"
+    },
+    {
+      "id": "hs:bieu:38260022:8102",
+      "nut": "bieu:38260022",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3826002",
+      "daTri": false,
+      "tap": [
+        "Có hàm lượng este metyl trên 98% (SEN)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Có hàm lượng este metyl trên 98% (SEN)\" tại bieu:38260022 không?",
+      "nguon": "bieu:38260022#1",
+      "trich": "- - - Có hàm lượng este metyl trên 98% (SEN)",
+      "vanTay": "0d922ff79647e772602af819ab3bb4341233ada5db17d524df8ff4fa93071bef"
+    },
+    {
+      "id": "hs:bieu:38260029:8101",
+      "nut": "bieu:38260029",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "SO",
+      "nguong": "hs:bieu:38260029:7401",
+      "mo": "NGUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện ngưỡng \"Loại khác\" tại bieu:38260029 không?",
+      "nguon": "bieu:38260029#1",
+      "trich": "Loại khác",
+      "vanTay": "46264c2309b12a63637ee1d58cfd61a94d931f146c6635fb3f2c066b8a802cde"
+    },
+    {
+      "id": "hs:bieu:38260029:8102",
+      "nut": "bieu:38260029",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3826002",
+      "daTri": false,
+      "tap": [
+        "Có hàm lượng este metyl từ 96,5% trở lên nhưng không quá 98% (SEN)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Có hàm lượng este metyl từ 96,5% trở lên nhưng không quá 98% (SEN)\" (bị loại trừ khỏi nhánh Loại khác bieu:38260029) không?",
+      "nguon": "bieu:38260021#1",
+      "trich": "- - - Có hàm lượng este metyl từ 96,5% trở lên nhưng không quá 98% (SEN)",
+      "vanTay": "72d50799709362203cc10d4cd97657a8285af16519e4a8f6acd0f301f0f526a1"
+    },
+    {
+      "id": "hs:bieu:38260029:8103",
+      "nut": "bieu:38260029",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3826002",
+      "daTri": false,
+      "tap": [
+        "Có hàm lượng este metyl trên 98% (SEN)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Có hàm lượng este metyl trên 98% (SEN)\" (bị loại trừ khỏi nhánh Loại khác bieu:38260029) không?",
+      "nguon": "bieu:38260022#1",
+      "trich": "- - - Có hàm lượng este metyl trên 98% (SEN)",
+      "vanTay": "0d922ff79647e772602af819ab3bb4341233ada5db17d524df8ff4fa93071bef"
+    },
+    {
+      "id": "hs:bieu:38260030:8101",
+      "nut": "bieu:38260030",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382600_td1",
+      "daTri": false,
+      "tap": [
+        "Este metyl từ dừa (CME) (SEN)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Este metyl từ dừa (CME) (SEN)\" (bị loại trừ khỏi nhánh Loại khác bieu:38260030) không?",
+      "nguon": "bieu:38260010#1",
+      "trich": "- - Este metyl từ dừa (CME) (SEN)",
+      "vanTay": "3529e4917c1f8f72fef2ba08acf9e0cea49e008a4d747f8e9725abf52bede8f8"
+    },
+    {
+      "id": "hs:bieu:38260030:8102",
+      "nut": "bieu:38260030",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382600_td1",
+      "daTri": false,
+      "tap": [
+        "Este metyl từ cọ (kể cả methyl este từ hạt cọ)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Este metyl từ cọ (kể cả methyl este từ hạt cọ)\" (bị loại trừ khỏi nhánh Loại khác bieu:38260030) không?",
+      "nguon": "bieu:3826002#1",
+      "trich": "- - Este metyl từ cọ (kể cả methyl este từ hạt cọ):",
+      "vanTay": "796b9e4c752316270fe6e9baa0afd0a64eabc3b2a7a42a74553b2229601ebd08"
+    },
+    {
+      "id": "hs:bieu:38260090:8101",
+      "nut": "bieu:38260090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382600",
+      "daTri": false,
+      "tap": [
+        "Diesel sinh học, không chứa dầu có nguồn gốc từ dầu mỏ"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Diesel sinh học, không chứa dầu có nguồn gốc từ dầu mỏ\" (bị loại trừ khỏi nhánh Loại khác bieu:38260090) không?",
+      "nguon": "bieu:382600:td1#1",
+      "trich": "- Diesel sinh học, không chứa dầu có nguồn gốc từ dầu mỏ:",
+      "vanTay": "a8dabd056869ae7b15d57e8b4afaf70c8cd7199153c0169091a6e8258feb04b6"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:382600",
+      "maSo": "382600",
+      "cap": 6,
+      "ten": "Diesel sinh học và hỗn hợp của chúng, không chứa hoặc chứa dưới 70% trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ các khoáng bi-tum",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3826 thỏa mãn trực tiếp mô tả của mã 382600: Diesel sinh học và hỗn hợp của chúng, không chứa hoặc chứa dưới 70% trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ các khoáng bi-tum.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:382600:8101",
+        "hs:bieu:382600:8102"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:382600#1",
+          "trich": "Diesel sinh học và hỗn hợp của chúng, không chứa hoặc chứa dưới 70% trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ các khoáng bi-tum",
+          "vanTay": "6edb93b521fe2c39bdb5137844519d932ad852614a436aa0f6c06b483306043e"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:38260010",
+      "maSo": "38260010",
+      "cap": 8,
+      "ten": "- - Este metyl từ dừa (CME) (SEN)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3826 thỏa mãn trực tiếp mô tả của mã 38260010: Este metyl từ dừa (CME) (SEN).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:382600:td1:8101",
+        "hs:bieu:38260010:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38260010#1",
+          "trich": "- - Este metyl từ dừa (CME) (SEN)",
+          "vanTay": "3529e4917c1f8f72fef2ba08acf9e0cea49e008a4d747f8e9725abf52bede8f8"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38260021",
+      "maSo": "38260021",
+      "cap": 8,
+      "ten": "- - - Có hàm lượng este metyl từ 96,5% trở lên nhưng không quá 98% (SEN)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3826 thỏa mãn trực tiếp mô tả của mã 38260021: Có hàm lượng este metyl từ 96,5% trở lên nhưng không quá 98% (SEN).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:3826002:8101",
+        "hs:bieu:38260021:8101",
+        "hs:bieu:38260021:8102"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38260021#1",
+          "trich": "- - - Có hàm lượng este metyl từ 96,5% trở lên nhưng không quá 98% (SEN)",
+          "vanTay": "72d50799709362203cc10d4cd97657a8285af16519e4a8f6acd0f301f0f526a1"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38260022",
+      "maSo": "38260022",
+      "cap": 8,
+      "ten": "- - - Có hàm lượng este metyl trên 98% (SEN)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3826 thỏa mãn trực tiếp mô tả của mã 38260022: Có hàm lượng este metyl trên 98% (SEN).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:3826002:8101",
+        "hs:bieu:38260022:8101",
+        "hs:bieu:38260022:8102"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38260022#1",
+          "trich": "- - - Có hàm lượng este metyl trên 98% (SEN)",
+          "vanTay": "0d922ff79647e772602af819ab3bb4341233ada5db17d524df8ff4fa93071bef"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38260029",
+      "maSo": "38260029",
+      "cap": 8,
+      "ten": "- - - Loại khác (SEN)",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (38260029) cho các sản phẩm thuộc bieu:3826002 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:3826002:8101",
+        "hs:bieu:38260029:8101",
+        "hs:bieu:38260029:8102",
+        "hs:bieu:38260029:8103"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:38260021",
+          "maSo": "38260021",
+          "lyDo": "Không thuộc loại: Có hàm lượng este metyl từ 96,5% trở lên nhưng không quá 98% (SEN)",
+          "canCu": [
+            {
+              "idCau": "bieu:38260021#1",
+              "trich": "- - - Có hàm lượng este metyl từ 96,5% trở lên nhưng không quá 98% (SEN)",
+              "vanTay": "72d50799709362203cc10d4cd97657a8285af16519e4a8f6acd0f301f0f526a1"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:38260022",
+          "maSo": "38260022",
+          "lyDo": "Không thuộc loại: Có hàm lượng este metyl trên 98% (SEN)",
+          "canCu": [
+            {
+              "idCau": "bieu:38260022#1",
+              "trich": "- - - Có hàm lượng este metyl trên 98% (SEN)",
+              "vanTay": "0d922ff79647e772602af819ab3bb4341233ada5db17d524df8ff4fa93071bef"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:38260029#1",
+          "trich": "- - - Loại khác (SEN)",
+          "vanTay": "46264c2309b12a63637ee1d58cfd61a94d931f146c6635fb3f2c066b8a802cde"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38260030",
+      "maSo": "38260030",
+      "cap": 8,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (38260030) cho các sản phẩm thuộc bieu:382600:td1 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:382600:td1:8101",
+        "hs:bieu:38260030:8101",
+        "hs:bieu:38260030:8102"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:38260010",
+          "maSo": "38260010",
+          "lyDo": "Không thuộc loại: Este metyl từ dừa (CME) (SEN)",
+          "canCu": [
+            {
+              "idCau": "bieu:38260010#1",
+              "trich": "- - Este metyl từ dừa (CME) (SEN)",
+              "vanTay": "3529e4917c1f8f72fef2ba08acf9e0cea49e008a4d747f8e9725abf52bede8f8"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:38260030#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38260090",
+      "maSo": "38260090",
+      "cap": 8,
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (38260090) cho các sản phẩm thuộc bieu:382600 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38260090:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38260090#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

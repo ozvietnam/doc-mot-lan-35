@@ -1,0 +1,213 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "3820",
+    "nut": "bieu:3820",
+    "chuong": "38",
+    "ten": "Chế phẩm chống đông và chất lỏng khử đóng băng đã điều chế",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "298237ce314ae9d00d6077541fa298d39bd369585e97eb9ec8d56ae2fa4d27cb",
+    "canCu": [
+      {
+        "idCau": "bieu:3820#1",
+        "trich": "Chế phẩm chống đông và chất lỏng khử đóng băng đã điều chế",
+        "vanTay": "12927c27cbd1c18fe076f0b871280aaf2a6e2b976738ffdf9633ba416f5df921"
+      },
+      {
+        "idCau": "nhom:3820:ct:1#1",
+        "trich": "Nhóm này bao gồm các chế phẩm chống đông và chất lỏng khử đóng băng (ví dụ, các hỗn hợp với thành phần cơ bản của các dẫn xuất glycol).",
+        "vanTay": "15977a730492e7ed318d2d4f3e875c9e3a28c026caed68dca4e32d08d44221d7"
+      },
+      {
+        "idCau": "nhom:3820:ct:2#1",
+        "trich": "Một số các chế phẩm chống đông cũng có tác dụng như các chất làm lạnh hoặc như các tác nhân trao đổi nhiệt.",
+        "vanTay": "91d7a46401056b9339bcd02aab4537d04d6dcea2f6dbc076a8d038688e088bf4"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Chế phẩm chống đông và chất lỏng khử đóng băng đã điều chế (ví dụ hỗn hợp với thành phần cơ bản là các dẫn xuất glycol).",
+        "canCu": [
+          {
+            "idCau": "bieu:3820#1",
+            "trich": "Chế phẩm chống đông và chất lỏng khử đóng băng đã điều chế",
+            "vanTay": "12927c27cbd1c18fe076f0b871280aaf2a6e2b976738ffdf9633ba416f5df921"
+          },
+          {
+            "idCau": "nhom:3820:ct:1#1",
+            "trich": "Nhóm này bao gồm các chế phẩm chống đông và chất lỏng khử đóng băng (ví dụ, các hỗn hợp với thành phần cơ bản của các dẫn xuất glycol).",
+            "vanTay": "15977a730492e7ed318d2d4f3e875c9e3a28c026caed68dca4e32d08d44221d7"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Các phụ gia đã điều chế cho dầu khoáng hoặc cho các chất lỏng khác được sử dụng cho các mục đích tương tự như dầu khoáng (nhóm 38.11).",
+        "dich": "bieu:3811",
+        "canCu": [
+          {
+            "idCau": "nhom:3820:ct:3#1",
+            "trich": "Tuy nhiên, nhóm này không bao gồm các phụ gia được điều chế cho dầu khoáng hoặc cho các chất lỏng khác được sử dụng cho các mục đích tương tự như dầu khoáng (nhóm 38.11).",
+            "vanTay": "b4fafbb55839f09e547c086b672c36438394f72c80454ff4936a6ef723fea90b"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "3811",
+        "tenNhom": "Chế phẩm chống kích nổ, chất ức chế quá trình oxy hóa, chất chống dính, chất làm tăng độ nhớt, chế phẩm chống ăn mòn và các chất phụ gia đã điều chế khác, dùng cho dầu khoáng (kể cả xăng) hoặc cho các loại chất lỏng dùng như dầu khoáng",
+        "phanRanh": "Nhóm 38.20 bao gồm: Chế phẩm chống đông và chất lỏng khử đóng băng đã điều chế; phân biệt với nhóm 38.11 (Chế phẩm chống kích nổ, chất ức chế quá trình oxy hóa, chất chống dính, chất làm tăng độ nhớt, chế phẩm chống ăn mòn và các chất phụ gia đã điều chế khác, dùng cho dầu khoáng (kể cả xăng) hoặc cho các loại chất lỏng dùng như dầu khoáng) theo bản chất hóa học, mức độ chế biến/pha trộn, tỷ lệ thành phần hoặc quy tắc ưu tiên tại Chú giải Phần VI và Chú giải Chương 38.",
+        "canCu": [
+          {
+            "idCau": "bieu:3820#1",
+            "trich": "Chế phẩm chống đông và chất lỏng khử đóng băng đã điều chế",
+            "vanTay": "12927c27cbd1c18fe076f0b871280aaf2a6e2b976738ffdf9633ba416f5df921"
+          },
+          {
+            "idCau": "bieu:3811#1",
+            "trich": "Chế phẩm chống kích nổ, chất ức chế quá trình oxy hóa, chất chống dính, chất làm tăng độ nhớt, chế phẩm chống ăn mòn và các chất phụ gia đã điều chế khác, dùng cho dầu khoáng (kể cả xăng) hoặc cho các loại chất lỏng dùng như dầu khoáng",
+            "vanTay": "c8b17f4e9985611bd214d01d02e7a5923f74514a6f5d98ed0434661c3eba0735"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:3820",
+        "truc": "Phân nhánh cấp dưới của bieu:3820 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:382000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:382000#1",
+            "trich": "Chế phẩm chống đông và chất lỏng khử đóng băng đã điều chế",
+            "vanTay": "12927c27cbd1c18fe076f0b871280aaf2a6e2b976738ffdf9633ba416f5df921"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:382000",
+        "truc": "Phân nhánh cấp dưới của bieu:382000 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38200000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38200000#1",
+            "trich": "Chế phẩm chống đông và chất lỏng khử đóng băng đã điều chế",
+            "vanTay": "12927c27cbd1c18fe076f0b871280aaf2a6e2b976738ffdf9633ba416f5df921"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:3820:8101",
+      "nut": "bieu:3820",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38",
+      "daTri": false,
+      "tap": [
+        "Chế phẩm chống đông và chất lỏng khử đóng băng đã điều chế"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chế phẩm chống đông và chất lỏng khử đóng băng đã điều chế\" tại bieu:3820 không?",
+      "nguon": "bieu:3820#1",
+      "trich": "Chế phẩm chống đông và chất lỏng khử đóng băng đã điều chế",
+      "vanTay": "12927c27cbd1c18fe076f0b871280aaf2a6e2b976738ffdf9633ba416f5df921"
+    },
+    {
+      "id": "hs:bieu:382000:8101",
+      "nut": "bieu:382000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3820",
+      "daTri": false,
+      "tap": [
+        "Chế phẩm chống đông và chất lỏng khử đóng băng đã điều chế"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chế phẩm chống đông và chất lỏng khử đóng băng đã điều chế\" tại bieu:382000 không?",
+      "nguon": "bieu:382000#1",
+      "trich": "Chế phẩm chống đông và chất lỏng khử đóng băng đã điều chế",
+      "vanTay": "12927c27cbd1c18fe076f0b871280aaf2a6e2b976738ffdf9633ba416f5df921"
+    },
+    {
+      "id": "hs:bieu:38200000:8101",
+      "nut": "bieu:38200000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_382000",
+      "daTri": false,
+      "tap": [
+        "Chế phẩm chống đông và chất lỏng khử đóng băng đã điều chế"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chế phẩm chống đông và chất lỏng khử đóng băng đã điều chế\" tại bieu:38200000 không?",
+      "nguon": "bieu:38200000#1",
+      "trich": "Chế phẩm chống đông và chất lỏng khử đóng băng đã điều chế",
+      "vanTay": "12927c27cbd1c18fe076f0b871280aaf2a6e2b976738ffdf9633ba416f5df921"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:382000",
+      "maSo": "382000",
+      "cap": 6,
+      "ten": "Chế phẩm chống đông và chất lỏng khử đóng băng đã điều chế",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3820 thỏa mãn trực tiếp mô tả của mã 382000: Chế phẩm chống đông và chất lỏng khử đóng băng đã điều chế.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:382000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:382000#1",
+          "trich": "Chế phẩm chống đông và chất lỏng khử đóng băng đã điều chế",
+          "vanTay": "12927c27cbd1c18fe076f0b871280aaf2a6e2b976738ffdf9633ba416f5df921"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:38200000",
+      "maSo": "38200000",
+      "cap": 8,
+      "ten": "Chế phẩm chống đông và chất lỏng khử đóng băng đã điều chế",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3820 thỏa mãn trực tiếp mô tả của mã 38200000: Chế phẩm chống đông và chất lỏng khử đóng băng đã điều chế.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38200000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38200000#1",
+          "trich": "Chế phẩm chống đông và chất lỏng khử đóng băng đã điều chế",
+          "vanTay": "12927c27cbd1c18fe076f0b871280aaf2a6e2b976738ffdf9633ba416f5df921"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

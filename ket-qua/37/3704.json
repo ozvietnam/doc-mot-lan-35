@@ -1,0 +1,264 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "3704",
+    "nut": "bieu:3704",
+    "chuong": "37",
+    "ten": "Tấm, phim, giấy, bìa và vật liệu dệt để tạo ảnh, đã phơi sáng nhưng chưa tráng",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "65e9d31926a04bd145f95ab72d7542e0bb96bc341066bb46c1fe799ca47792a1",
+    "canCu": [
+      {
+        "idCau": "bieu:3704#1",
+        "trich": "Tấm, phim, giấy, bìa và vật liệu dệt để tạo ảnh, đã phơi sáng nhưng chưa tráng",
+        "vanTay": "127ff7199292085b4b8821d8066976515abbc62a589b969f93e0b1190ec0e3de"
+      },
+      {
+        "idCau": "nhom:3704:ct:1#1",
+        "trich": "Nhóm này bao gồm tấm, phim, giấy, bìa và vật liệu dệt để tạo ảnh được đề cập trong nhóm 37.01, 37.02 hoặc 37.03, với điều kiện những loại này đã phơi sáng nhưng chưa tráng.",
+        "vanTay": "d6cd5f06cf980ace4f26d36a824840e95bd401c747fd73295b594912ea8d4bb3"
+      },
+      {
+        "idCau": "nhom:3704:ct:1#2",
+        "trich": "Những loại này có thể là âm bản hoặc dương bản (có thể đảo ngược hoặc không).",
+        "vanTay": "a7c7a62559309b47a36b33a6c08242d726bd3083cabbf27b04948c877706f8b3"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Tấm, phim, giấy, bìa và vật liệu dệt để tạo ảnh đã phơi sáng nhưng chưa tráng.",
+        "canCu": [
+          {
+            "idCau": "bieu:3704#1",
+            "trich": "Tấm, phim, giấy, bìa và vật liệu dệt để tạo ảnh, đã phơi sáng nhưng chưa tráng",
+            "vanTay": "127ff7199292085b4b8821d8066976515abbc62a589b969f93e0b1190ec0e3de"
+          },
+          {
+            "idCau": "nhom:3704:ct:1#1",
+            "trich": "Nhóm này bao gồm tấm, phim, giấy, bìa và vật liệu dệt để tạo ảnh được đề cập trong nhóm 37.01, 37.02 hoặc 37.03, với điều kiện những loại này đã phơi sáng nhưng chưa tráng.",
+            "vanTay": "d6cd5f06cf980ace4f26d36a824840e95bd401c747fd73295b594912ea8d4bb3"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Các tấm, phim, giấy, bìa và vật liệu dệt đã tráng.",
+        "dich": "bieu:3705",
+        "canCu": [
+          {
+            "idCau": "nhom:3704:ct:2#1",
+            "trich": "Các tấm, phim, giấy, bìa và vật liệu dệt đã tráng bị loại trừ (nhóm 37.05, 37.06, Chương 49 hoặc Phần XI).",
+            "vanTay": "bd3a6c1d778b5ee3d4cb26d4a8bf1917b83fb36064c8910ff13c08be505e3bff"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [],
+    "khongCanhTranh": [],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:370400",
+        "truc": "Công dụng và loại vật phẩm (tấm hoặc phim dùng cho chụp X quang hay loại khác)",
+        "cacNhanh": [
+          "bieu:37040010",
+          "bieu:37040090"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:37040010#1",
+            "trich": "- Tấm hoặc phim dùng cho chụp X quang",
+            "vanTay": "e8bb188a5a66a9e334da956e91718a41b0b01eb38508c72c180ee70d2b96002b"
+          },
+          {
+            "idCau": "bieu:37040090#1",
+            "trich": "- Loại khác",
+            "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:3704:8101",
+      "nut": "bieu:3704",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loai_vat_pham",
+      "daTri": false,
+      "tap": [
+        "tấm để tạo ảnh",
+        "phim để tạo ảnh",
+        "giấy để tạo ảnh",
+        "bìa để tạo ảnh",
+        "vật liệu dệt để tạo ảnh"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3704:ct:1#1",
+      "moNguonVanTay": "d6cd5f06cf980ace4f26d36a824840e95bd401c747fd73295b594912ea8d4bb3",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Tấm, phim, giấy, bìa và vật liệu dệt để tạo ảnh, đã phơi sáng nhưng chưa tráng\" (bắt buộc) tại bieu:3704 không?",
+      "nguon": "bieu:3704#1",
+      "trich": "Tấm, phim, giấy, bìa và vật liệu dệt để tạo ảnh, đã phơi sáng nhưng chưa tráng",
+      "vanTay": "127ff7199292085b4b8821d8066976515abbc62a589b969f93e0b1190ec0e3de"
+    },
+    {
+      "id": "hs:bieu:3704:8102",
+      "nut": "bieu:3704",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "trang_thai_xu_ly",
+      "daTri": false,
+      "tap": [
+        "đã phơi sáng nhưng chưa tráng"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"đã phơi sáng nhưng chưa tráng\" (bắt buộc) tại bieu:3704 không?",
+      "nguon": "bieu:3704#1",
+      "trich": "đã phơi sáng nhưng chưa tráng",
+      "vanTay": "127ff7199292085b4b8821d8066976515abbc62a589b969f93e0b1190ec0e3de"
+    },
+    {
+      "id": "hs:bieu:370400:8101",
+      "nut": "bieu:370400",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "trang_thai_xu_ly",
+      "daTri": false,
+      "tap": [
+        "đã phơi sáng nhưng chưa tráng"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Tấm, phim, giấy, bìa và vật liệu dệt để tạo ảnh, đã phơi sáng nhưng chưa tráng\" (bắt buộc) tại bieu:370400 không?",
+      "nguon": "bieu:370400#1",
+      "trich": "Tấm, phim, giấy, bìa và vật liệu dệt để tạo ảnh, đã phơi sáng nhưng chưa tráng",
+      "vanTay": "127ff7199292085b4b8821d8066976515abbc62a589b969f93e0b1190ec0e3de"
+    },
+    {
+      "id": "hs:bieu:37040010:8101",
+      "nut": "bieu:37040010",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loai_vat_pham_va_cong_dung",
+      "daTri": false,
+      "tap": [
+        "tấm hoặc phim dùng cho chụp X quang"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"- Tấm hoặc phim dùng cho chụp X quang\" (bắt buộc) tại bieu:37040010 không?",
+      "nguon": "bieu:37040010#1",
+      "trich": "- Tấm hoặc phim dùng cho chụp X quang",
+      "vanTay": "e8bb188a5a66a9e334da956e91718a41b0b01eb38508c72c180ee70d2b96002b"
+    },
+    {
+      "id": "hs:bieu:37040090:8101",
+      "nut": "bieu:37040090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai_vat_pham_va_cong_dung",
+      "daTri": false,
+      "tap": [
+        "tấm hoặc phim dùng cho chụp X quang"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"- Tấm hoặc phim dùng cho chụp X quang\" (loại trừ) tại bieu:37040090 không?",
+      "nguon": "bieu:37040010#1",
+      "trich": "- Tấm hoặc phim dùng cho chụp X quang",
+      "vanTay": "e8bb188a5a66a9e334da956e91718a41b0b01eb38508c72c180ee70d2b96002b"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:370400",
+      "maSo": "370400",
+      "cap": 6,
+      "ten": "Tấm, phim, giấy, bìa và vật liệu dệt để tạo ảnh, đã phơi sáng nhưng chưa tráng",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm 6 số không chia tách của nhóm 37.04.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:370400:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:370400#1",
+          "trich": "Tấm, phim, giấy, bìa và vật liệu dệt để tạo ảnh, đã phơi sáng nhưng chưa tráng",
+          "vanTay": "127ff7199292085b4b8821d8066976515abbc62a589b969f93e0b1190ec0e3de"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:37040010",
+      "maSo": "37040010",
+      "cap": 8,
+      "ten": "- Tấm hoặc phim dùng cho chụp X quang",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Tấm hoặc phim để tạo ảnh đã phơi sáng nhưng chưa tráng, dùng cho chụp X quang.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:37040010:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:37040010#1",
+          "trich": "- Tấm hoặc phim dùng cho chụp X quang",
+          "vanTay": "e8bb188a5a66a9e334da956e91718a41b0b01eb38508c72c180ee70d2b96002b"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:37040090",
+      "maSo": "37040090",
+      "cap": 8,
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù cho tấm, phim, giấy, bìa và vật liệu dệt để tạo ảnh đã phơi sáng nhưng chưa tráng không phải tấm hoặc phim dùng cho chụp X quang.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:37040090:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:37040010",
+          "maSo": "37040010",
+          "lyDo": "Không phải tấm hoặc phim dùng cho chụp X quang.",
+          "canCu": [
+            {
+              "idCau": "bieu:37040010#1",
+              "trich": "- Tấm hoặc phim dùng cho chụp X quang",
+              "vanTay": "e8bb188a5a66a9e334da956e91718a41b0b01eb38508c72c180ee70d2b96002b"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:37040090#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

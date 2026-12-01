@@ -1,0 +1,585 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "3802",
+    "nut": "bieu:3802",
+    "chuong": "38",
+    "ten": "Carbon hoạt tính; các sản phẩm khoáng chất tự nhiên hoạt tính; muội động vật, kể cả tàn muội động vật",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "3b2a37a0945acc3227b0f2a0eab7b4dcdcb81762477550d5cd3ec1cc05f46223",
+    "canCu": [
+      {
+        "idCau": "bieu:3802#1",
+        "trich": "Carbon hoạt tính; các sản phẩm khoáng chất tự nhiên hoạt tính; muội động vật, kể cả tàn muội động vật",
+        "vanTay": "3a39a2cdb0ccb044d9c2fe8fd7ba8bfc36cf3a493c8e8bb1d5864ca29ccb424c"
+      },
+      {
+        "idCau": "nhom:3802:ct:2#1",
+        "trich": "Carbon và các khoáng chất được xem là hoạt tính khi cấu trúc bề mặt của chúng đã được sửa đổi bởi quá trình xử lý thích hợp (với nhiệt, hóa chất,...) nhằm làm cho chúng phù hợp với các mục đích nhất định, nhu khử màu, hấp thụ khí hoặc độ ẩm, xúc tác, trao đổi ion hoặc lọc.",
+        "vanTay": "9fc8d15b2816bf0c7ade4a99ef6a2dcf67d474f4a709fd238b6a9bee24ea187c"
+      },
+      {
+        "idCau": "nhom:3802:ct:9#1",
+        "trich": "(a) Carbon hoạt tính.",
+        "vanTay": "587bdfab65cb0cbbf81694b7a7cafd88462f43ca074bd9e5d7b0208ce9f2ddd6"
+      },
+      {
+        "idCau": "nhom:3802:ct:23#1",
+        "trich": "(B) MUỘI ĐỘNG VẬT, KẺ CẢ TÀN MUỘI ĐỘNG VẬT",
+        "vanTay": "5ad32cb98853cfcdd0f2dc8712a97c172428b43966f6b4127660475fedacdc4b"
+      },
+      {
+        "idCau": "nhom:3802:ct:24#1",
+        "trich": "Nhóm này bao gồm một số loại muội khác nhau thu được bằng cách carbon hóa các vật liệu nguồn gốc động vật, cụ thể là:",
+        "vanTay": "ce0d53868a90ebde721d2c6523a022db0a8c5e2cef363e7b3fb65f8704a040c0"
+      },
+      {
+        "idCau": "sen:38021010:1#1",
+        "trich": "3802.10.10\nCARBON HOẠT TÍNH TỪ THAN GÁO DỪA\nCarbon hoạt tính từ than gáo dừa là sản phẩm thu được từ than gáo dừa sau quá trình hoạt hóa.",
+        "vanTay": "e06d7e4212dcb6a30d68153592668b57a5cbc05284e8ae53eb979853b6006fe2"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Carbon hoạt tính; các sản phẩm khoáng chất tự nhiên hoạt tính (đã qua xử lý nhiệt hoặc hóa chất làm thay đổi cấu trúc bề mặt như đất sét hoạt tính, bauxit hoạt tính); muội động vật (muội xương, muội máu, muội ngà...), kể cả tàn muội động vật.",
+        "canCu": [
+          {
+            "idCau": "bieu:3802#1",
+            "trich": "Carbon hoạt tính; các sản phẩm khoáng chất tự nhiên hoạt tính; muội động vật, kể cả tàn muội động vật",
+            "vanTay": "3a39a2cdb0ccb044d9c2fe8fd7ba8bfc36cf3a493c8e8bb1d5864ca29ccb424c"
+          },
+          {
+            "idCau": "nhom:3802:ct:2#1",
+            "trich": "Carbon và các khoáng chất được xem là hoạt tính khi cấu trúc bề mặt của chúng đã được sửa đổi bởi quá trình xử lý thích hợp (với nhiệt, hóa chất,...) nhằm làm cho chúng phù hợp với các mục đích nhất định, nhu khử màu, hấp thụ khí hoặc độ ẩm, xúc tác, trao đổi ion hoặc lọc.",
+            "vanTay": "9fc8d15b2816bf0c7ade4a99ef6a2dcf67d474f4a709fd238b6a9bee24ea187c"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Các sản phẩm khoáng hoạt tính tự nhiên (như đất tẩy màu) chưa trải qua quá trình xử lý làm thay đổi cấu trúc bề mặt.",
+        "dich": "chuong:25",
+        "canCu": [
+          {
+            "idCau": "nhom:3802:ct:18#1",
+            "trich": "(a) Các sản phẩm khoáng hoạt tính tự nhiên (ví dụ, đất tẩy màu), chúng chưa trải qua bất kỳ quá trình xử lý nào làm thay đổi cấu trúc bề mặt của chúng (Chương 25).",
+            "vanTay": "022754612b69d259ff5f51d1f9971683dd80b21810eb5234342470fc0c63fbe3"
+          }
+        ]
+      },
+      {
+        "moTa": "Các sản phẩm hóa học hoạt tính như nhôm hoạt tính (28.18), silica gel hoạt tính (28.11 hoặc 38.24), chất trao đổi ion zeolite nhân tạo (28.42 hoặc 38.24).",
+        "dich": "bieu:2818",
+        "canCu": [
+          {
+            "idCau": "nhom:3802:ct:19#1",
+            "trich": "(b) Các sản phẩm hóa học hoạt tính như là nhôm hoạt tính (nhóm 28.18), silica gel hoạt tính (nhóm 28.11 hoặc 38.24), chất trao đổi ion zeolite nhân tạo (nhóm 28.42 hoặc, nếu chứa chất kết dính, nhóm 38.24) và chất trao đổi ion của than đá đã sunphonat hóa (nhóm 38.24).",
+            "vanTay": "d01aa5d0db9b15e4c1290d252df3618d7e5f441bc3272ce849097736facb7bd0"
+          }
+        ]
+      },
+      {
+        "moTa": "Carbon hoạt tính có đặc tính dược học (30.03, 30.04) hoặc đóng gói bán lẻ làm chất khử mùi tủ lạnh, ô tô (33.07); chất xúc tác có nền hoạt tính (38.15); đá trân châu trương nở (68.06).",
+        "dich": "bieu:3004",
+        "canCu": [
+          {
+            "idCau": "nhom:3802:ct:20#1",
+            "trich": "(c) Carbon hoạt tính có đặc tính dược học (nhóm 30.03 hoặc 30.04) hoặc được đóng gói để bán lẻ như các chất khử mùi cho tủ lạnh, ô tô,... (nhóm 33.07).",
+            "vanTay": "7fc9aa09a1b14dca492fc8c3cc7583b67ab01b7a601782a9d7874e7ff5030f43"
+          },
+          {
+            "idCau": "nhom:3802:ct:21#1",
+            "trich": "(d) Chất xúc tác gồm một sản phẩm hóa học (ví dụ, oxit kim loại) được gắn trên nền một vật liệu hoạt tính (ví dụ, carbon hoạt tính hoặc diatomite hoạt tính) (nhóm 38.15).",
+            "vanTay": "ab83aa67d39165cc4c38f1a928ce1864d8f7c4ca10eed72293cb5298e8176834"
+          },
+          {
+            "idCau": "nhom:3802:ct:22#1",
+            "trich": "(e) Đá trân châu trương nở ở dạng hạt nhỏ hình cầu có trọng lượng nhẹ (nhóm 68.06).",
+            "vanTay": "f38bdcb247d2fc4c6c716f307a2e054f31c17ad4f28d126a21dd48c02c3071f1"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "2512",
+        "tenNhom": "Bột hóa thạch silic (ví dụ, đất tảo cát, tripolite và diatomite) và đất silic tương tự, đã hoặc chưa nung, có trọng lượng riêng biểu kiến không quá 1",
+        "phanRanh": "Nhóm 38.02 bao gồm: Carbon hoạt tính; các sản phẩm khoáng chất tự nhiên hoạt tính; muội động vật, kể cả tàn muội động vật; phân biệt với nhóm 25.12 (Bột hóa thạch silic (ví dụ, đất tảo cát, tripolite và diatomite) và đất silic tương tự, đã hoặc chưa nung, có trọng lượng riêng biểu kiến không quá 1) theo bản chất hóa học, mức độ chế biến/pha trộn, tỷ lệ thành phần hoặc quy tắc ưu tiên tại Chú giải Phần VI và Chú giải Chương 38.",
+        "canCu": [
+          {
+            "idCau": "bieu:3802#1",
+            "trich": "Carbon hoạt tính; các sản phẩm khoáng chất tự nhiên hoạt tính; muội động vật, kể cả tàn muội động vật",
+            "vanTay": "3a39a2cdb0ccb044d9c2fe8fd7ba8bfc36cf3a493c8e8bb1d5864ca29ccb424c"
+          },
+          {
+            "idCau": "bieu:2512#1",
+            "trich": "Bột hóa thạch silic (ví dụ, đất tảo cát, tripolite và diatomite) và đất silic tương tự, đã hoặc chưa nung, có trọng lượng riêng biểu kiến không quá 1",
+            "vanTay": "cb5217ab46a27930fac01668e797cd7c8e9a23802eec58bea180bb957ddf3b3a"
+          }
+        ]
+      },
+      {
+        "nhom": "4402",
+        "tenNhom": "Than củi (kể cả than đốt từ vỏ quả hoặc hạt), đã hoặc chưa đóng thành khối",
+        "phanRanh": "Nhóm 38.02 bao gồm: Carbon hoạt tính; các sản phẩm khoáng chất tự nhiên hoạt tính; muội động vật, kể cả tàn muội động vật; phân biệt với nhóm 44.02 (Than củi (kể cả than đốt từ vỏ quả hoặc hạt), đã hoặc chưa đóng thành khối) theo bản chất hóa học, mức độ chế biến/pha trộn, tỷ lệ thành phần hoặc quy tắc ưu tiên tại Chú giải Phần VI và Chú giải Chương 38.",
+        "canCu": [
+          {
+            "idCau": "bieu:3802#1",
+            "trich": "Carbon hoạt tính; các sản phẩm khoáng chất tự nhiên hoạt tính; muội động vật, kể cả tàn muội động vật",
+            "vanTay": "3a39a2cdb0ccb044d9c2fe8fd7ba8bfc36cf3a493c8e8bb1d5864ca29ccb424c"
+          },
+          {
+            "idCau": "bieu:4402#1",
+            "trich": "Than củi (kể cả than đốt từ vỏ quả hoặc hạt), đã hoặc chưa đóng thành khối",
+            "vanTay": "dc5d95a31abf54ad57b95e4a4ae0e2442d9775e0c04bedb786ee7fa79bb7e77a"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:3802",
+        "truc": "Phân nhánh cấp dưới của bieu:3802 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:380210",
+          "bieu:380290"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:380210#1",
+            "trich": "- Carbon hoạt tính:",
+            "vanTay": "83fc89cda5ed4ce1fef5d24fdeb06c06b374881110d4219976a70acca3b19505"
+          },
+          {
+            "idCau": "bieu:380290#1",
+            "trich": "- Loại khác:",
+            "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:380210",
+        "truc": "Phân nhánh cấp dưới của bieu:380210 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38021010",
+          "bieu:38021090"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38021010#1",
+            "trich": "- - Từ than gáo dừa (SEN)",
+            "vanTay": "cb50f112f8bb6016b88ce6dcf043f84c466e727c577daafd4c352e24399d7f06"
+          },
+          {
+            "idCau": "bieu:38021090#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:380290",
+        "truc": "Phân nhánh cấp dưới của bieu:380290 theo tiêu chí thành phần, dạng trình bày, quy cách đóng gói hoặc công dụng quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:38029010",
+          "bieu:38029020",
+          "bieu:38029090"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:38029010#1",
+            "trich": "- - Bauxit hoạt tính",
+            "vanTay": "666f297219f76a9cef62b9ca4cb0e62f118c1378953ff9da7dc54b0429ac64e1"
+          },
+          {
+            "idCau": "bieu:38029020#1",
+            "trich": "- - Đất sét hoạt tính hoặc đất hoạt tính",
+            "vanTay": "77ceda2b1532ce3965a1ab014f50bd3cf1627bbb63324e04e1beb70b035ce82e"
+          },
+          {
+            "idCau": "bieu:38029090#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:3802:8101",
+      "nut": "bieu:3802",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_38",
+      "daTri": false,
+      "tap": [
+        "Carbon hoạt tính; các sản phẩm khoáng chất tự nhiên hoạt tính; muội động vật, kể cả tàn muội động vật"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Carbon hoạt tính; các sản phẩm khoáng chất tự nhiên hoạt tính; muội động vật, kể cả tàn muội động vật\" tại bieu:3802 không?",
+      "nguon": "bieu:3802#1",
+      "trich": "Carbon hoạt tính; các sản phẩm khoáng chất tự nhiên hoạt tính; muội động vật, kể cả tàn muội động vật",
+      "vanTay": "3a39a2cdb0ccb044d9c2fe8fd7ba8bfc36cf3a493c8e8bb1d5864ca29ccb424c"
+    },
+    {
+      "id": "hs:bieu:380210:8101",
+      "nut": "bieu:380210",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3802",
+      "daTri": false,
+      "tap": [
+        "Carbon hoạt tính"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Carbon hoạt tính\" tại bieu:380210 không?",
+      "nguon": "bieu:380210#1",
+      "trich": "- Carbon hoạt tính:",
+      "vanTay": "83fc89cda5ed4ce1fef5d24fdeb06c06b374881110d4219976a70acca3b19505"
+    },
+    {
+      "id": "hs:bieu:38021010:8101",
+      "nut": "bieu:38021010",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_380210",
+      "daTri": false,
+      "tap": [
+        "Từ than gáo dừa (SEN)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Từ than gáo dừa (SEN)\" tại bieu:38021010 không?",
+      "nguon": "bieu:38021010#1",
+      "trich": "- - Từ than gáo dừa (SEN)",
+      "vanTay": "cb50f112f8bb6016b88ce6dcf043f84c466e727c577daafd4c352e24399d7f06"
+    },
+    {
+      "id": "hs:bieu:38021090:8101",
+      "nut": "bieu:38021090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_380210",
+      "daTri": false,
+      "tap": [
+        "Từ than gáo dừa (SEN)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Từ than gáo dừa (SEN)\" (bị loại trừ khỏi nhánh Loại khác bieu:38021090) không?",
+      "nguon": "bieu:38021010#1",
+      "trich": "- - Từ than gáo dừa (SEN)",
+      "vanTay": "cb50f112f8bb6016b88ce6dcf043f84c466e727c577daafd4c352e24399d7f06"
+    },
+    {
+      "id": "hs:bieu:380290:8101",
+      "nut": "bieu:380290",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_3802",
+      "daTri": false,
+      "tap": [
+        "Carbon hoạt tính"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Carbon hoạt tính\" (bị loại trừ khỏi nhánh Loại khác bieu:380290) không?",
+      "nguon": "bieu:380210#1",
+      "trich": "- Carbon hoạt tính:",
+      "vanTay": "83fc89cda5ed4ce1fef5d24fdeb06c06b374881110d4219976a70acca3b19505"
+    },
+    {
+      "id": "hs:bieu:38029010:8101",
+      "nut": "bieu:38029010",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_380290",
+      "daTri": false,
+      "tap": [
+        "Bauxit hoạt tính"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Bauxit hoạt tính\" tại bieu:38029010 không?",
+      "nguon": "bieu:38029010#1",
+      "trich": "- - Bauxit hoạt tính",
+      "vanTay": "666f297219f76a9cef62b9ca4cb0e62f118c1378953ff9da7dc54b0429ac64e1"
+    },
+    {
+      "id": "hs:bieu:38029020:8101",
+      "nut": "bieu:38029020",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_380290",
+      "daTri": false,
+      "tap": [
+        "Đất sét hoạt tính hoặc đất hoạt tính"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Đất sét hoạt tính hoặc đất hoạt tính\" tại bieu:38029020 không?",
+      "nguon": "bieu:38029020#1",
+      "trich": "- - Đất sét hoạt tính hoặc đất hoạt tính",
+      "vanTay": "77ceda2b1532ce3965a1ab014f50bd3cf1627bbb63324e04e1beb70b035ce82e"
+    },
+    {
+      "id": "hs:bieu:38029090:8101",
+      "nut": "bieu:38029090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_380290",
+      "daTri": false,
+      "tap": [
+        "Bauxit hoạt tính"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Bauxit hoạt tính\" (bị loại trừ khỏi nhánh Loại khác bieu:38029090) không?",
+      "nguon": "bieu:38029010#1",
+      "trich": "- - Bauxit hoạt tính",
+      "vanTay": "666f297219f76a9cef62b9ca4cb0e62f118c1378953ff9da7dc54b0429ac64e1"
+    },
+    {
+      "id": "hs:bieu:38029090:8102",
+      "nut": "bieu:38029090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_380290",
+      "daTri": false,
+      "tap": [
+        "Đất sét hoạt tính hoặc đất hoạt tính"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Đất sét hoạt tính hoặc đất hoạt tính\" (bị loại trừ khỏi nhánh Loại khác bieu:38029090) không?",
+      "nguon": "bieu:38029020#1",
+      "trich": "- - Đất sét hoạt tính hoặc đất hoạt tính",
+      "vanTay": "77ceda2b1532ce3965a1ab014f50bd3cf1627bbb63324e04e1beb70b035ce82e"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:380210",
+      "maSo": "380210",
+      "cap": 6,
+      "ten": "- Carbon hoạt tính:",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3802 thỏa mãn trực tiếp mô tả của mã 380210: Carbon hoạt tính.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:380210:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:380210#1",
+          "trich": "- Carbon hoạt tính:",
+          "vanTay": "83fc89cda5ed4ce1fef5d24fdeb06c06b374881110d4219976a70acca3b19505"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:380290",
+      "maSo": "380290",
+      "cap": 6,
+      "ten": "- Loại khác:",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (380290) cho các sản phẩm thuộc bieu:3802 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:380290:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:380210",
+          "maSo": "380210",
+          "lyDo": "Không thuộc loại: Carbon hoạt tính",
+          "canCu": [
+            {
+              "idCau": "bieu:380210#1",
+              "trich": "- Carbon hoạt tính:",
+              "vanTay": "83fc89cda5ed4ce1fef5d24fdeb06c06b374881110d4219976a70acca3b19505"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:380290#1",
+          "trich": "- Loại khác:",
+          "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:38021010",
+      "maSo": "38021010",
+      "cap": 8,
+      "ten": "- - Từ than gáo dừa (SEN)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3802 thỏa mãn trực tiếp mô tả của mã 38021010: Từ than gáo dừa (SEN).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38021010:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38021010#1",
+          "trich": "- - Từ than gáo dừa (SEN)",
+          "vanTay": "cb50f112f8bb6016b88ce6dcf043f84c466e727c577daafd4c352e24399d7f06"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38021090",
+      "maSo": "38021090",
+      "cap": 8,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (38021090) cho các sản phẩm thuộc bieu:380210 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38021090:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:38021010",
+          "maSo": "38021010",
+          "lyDo": "Không thuộc loại: Từ than gáo dừa (SEN)",
+          "canCu": [
+            {
+              "idCau": "bieu:38021010#1",
+              "trich": "- - Từ than gáo dừa (SEN)",
+              "vanTay": "cb50f112f8bb6016b88ce6dcf043f84c466e727c577daafd4c352e24399d7f06"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:38021090#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38029010",
+      "maSo": "38029010",
+      "cap": 8,
+      "ten": "- - Bauxit hoạt tính",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3802 thỏa mãn trực tiếp mô tả của mã 38029010: Bauxit hoạt tính.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38029010:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38029010#1",
+          "trich": "- - Bauxit hoạt tính",
+          "vanTay": "666f297219f76a9cef62b9ca4cb0e62f118c1378953ff9da7dc54b0429ac64e1"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38029020",
+      "maSo": "38029020",
+      "cap": 8,
+      "ten": "- - Đất sét hoạt tính hoặc đất hoạt tính",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Sản phẩm thuộc nhóm 3802 thỏa mãn trực tiếp mô tả của mã 38029020: Đất sét hoạt tính hoặc đất hoạt tính.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38029020:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:38029020#1",
+          "trich": "- - Đất sét hoạt tính hoặc đất hoạt tính",
+          "vanTay": "77ceda2b1532ce3965a1ab014f50bd3cf1627bbb63324e04e1beb70b035ce82e"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:38029090",
+      "maSo": "38029090",
+      "cap": 8,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (38029090) cho các sản phẩm thuộc bieu:380290 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:38029090:8101",
+        "hs:bieu:38029090:8102"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:38029010",
+          "maSo": "38029010",
+          "lyDo": "Không thuộc loại: Bauxit hoạt tính",
+          "canCu": [
+            {
+              "idCau": "bieu:38029010#1",
+              "trich": "- - Bauxit hoạt tính",
+              "vanTay": "666f297219f76a9cef62b9ca4cb0e62f118c1378953ff9da7dc54b0429ac64e1"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:38029020",
+          "maSo": "38029020",
+          "lyDo": "Không thuộc loại: Đất sét hoạt tính hoặc đất hoạt tính",
+          "canCu": [
+            {
+              "idCau": "bieu:38029020#1",
+              "trich": "- - Đất sét hoạt tính hoặc đất hoạt tính",
+              "vanTay": "77ceda2b1532ce3965a1ab014f50bd3cf1627bbb63324e04e1beb70b035ce82e"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:38029090#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}
