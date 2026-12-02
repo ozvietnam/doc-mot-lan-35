@@ -191,7 +191,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "ban_chat_hang_hoa",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "day_chay_cham",
         "day_no",
@@ -216,7 +216,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "ban_chat_hang_hoa",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "day_chay_cham"
       ],
@@ -236,7 +236,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "ban_chat_hang_hoa",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "day_chay_cham"
       ],
@@ -256,7 +256,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "ban_chat_hang_hoa",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "day_no"
       ],
@@ -276,7 +276,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "ban_chat_hang_hoa",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "day_no"
       ],
@@ -296,7 +296,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "ban_chat_hang_hoa",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "nu_xoe"
       ],
@@ -316,7 +316,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "ban_chat_hang_hoa",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "nu_xoe"
       ],
@@ -336,7 +336,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "ban_chat_hang_hoa",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "kip_no"
       ],
@@ -356,7 +356,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "ban_chat_hang_hoa",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "kip_no"
       ],
@@ -376,7 +376,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "ban_chat_hang_hoa",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "bo_phan_danh_lua"
       ],
@@ -396,7 +396,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "ban_chat_hang_hoa",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "bo_phan_danh_lua"
       ],
@@ -416,7 +416,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "ban_chat_hang_hoa",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "kip_no_dien"
       ],
@@ -436,7 +436,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "ban_chat_hang_hoa",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "kip_no_dien"
       ],
@@ -447,6 +447,96 @@
       "trich": "- Kíp nổ điện",
       "nguon": "bieu:36036000#1",
       "vanTay": "5a7f91f42acc724ce55640c6148aacaa3d7938c8ed2f0c6c55f704a92d46efd2"
+    },
+    {
+      "id": "hs:bieu:3603:8102",
+      "nut": "bieu:3603",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3603:ct:20#1",
+      "moNguonVanTay": "7c62efafb2eea14adccc5ec65cedf8b630a624222253102a7d4c7cc835d1adb2",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3603 (theo chú giải loại trừ) không?",
+      "trich": "Nhóm này không bao gồm:",
+      "nguon": "nhom:3603:ct:20#1",
+      "vanTay": "7c62efafb2eea14adccc5ec65cedf8b630a624222253102a7d4c7cc835d1adb2"
+    },
+    {
+      "id": "hs:bieu:3603:8103",
+      "nut": "bieu:3603",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3603:ct:22#1",
+      "moNguonVanTay": "d258d8221f8346313619c7246e0671031c45785a998ecf3740c6b076aacde97c",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3603 (theo chú giải loại trừ) không?",
+      "trich": "(b) Những hàng hóa không chứa bất kỳ một lượng chất nổ hoặc dễ cháy nào (những nắp nhỏ, ống, thiết bị điện, vv..) chúng được phân loại theo bản chất của chúng vào các nhóm tương ứng.",
+      "nguon": "nhom:3603:ct:22#1",
+      "vanTay": "d258d8221f8346313619c7246e0671031c45785a998ecf3740c6b076aacde97c"
+    },
+    {
+      "id": "hs:bieu:3603:8104",
+      "nut": "bieu:3603",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "phan:VI:cg:1:A#1",
+      "moNguonVanTay": "7f5607e85a7be0dc6f5f295094e9be82574ee20df65f77c2b7f5e2797f5ca174",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3603 (theo chú giải loại trừ) không?",
+      "trich": "(A) Các mặt hàng (trừ quặng phóng xạ) đáp ứng các mô tả trong nhóm 28.44 hoặc 28.45 phải được xếp vào các nhóm đó và không được đưa vào nhóm nào khác của Danh mục.",
+      "nguon": "phan:VI:cg:1:A#1",
+      "vanTay": "7f5607e85a7be0dc6f5f295094e9be82574ee20df65f77c2b7f5e2797f5ca174"
+    },
+    {
+      "id": "hs:bieu:3603:8105",
+      "nut": "bieu:3603",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "phan:VI:cg:1:B#1",
+      "moNguonVanTay": "e8e79adb4eec5a56764e067acda894bca3e2de5b06c68bd47280868ed43613c8",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3603 (theo chú giải loại trừ) không?",
+      "trich": "(B) Theo Chú giải mục (A) trên, các mặt hàng đáp ứng các mô tả trong nhóm 28.43, 28.46 hoặc 28.52 được xếp vào các nhóm đó và không được đưa vào nhóm nào khác của Phần này.",
+      "nguon": "phan:VI:cg:1:B#1",
+      "vanTay": "e8e79adb4eec5a56764e067acda894bca3e2de5b06c68bd47280868ed43613c8"
+    },
+    {
+      "id": "hs:bieu:3603:8106",
+      "nut": "bieu:3603",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:36:cg:1#1",
+      "moNguonVanTay": "2936ef53ff7f45b1efa7b0dfc65447042731f4ec7e03d647aec23039cd8bd25e",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3603 (theo chú giải loại trừ) không?",
+      "trich": "1. Chương này không bao gồm các hợp chất đã được xác định về mặt hóa học riêng biệt trừ những loại được mô tả ở Chú giải 2(a) hoặc 2(b) dưới đây.",
+      "nguon": "chuong:36:cg:1#1",
+      "vanTay": "2936ef53ff7f45b1efa7b0dfc65447042731f4ec7e03d647aec23039cd8bd25e"
+    },
+    {
+      "id": "hs:bieu:3603:8107",
+      "nut": "bieu:3603",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:36:kq:5#2",
+      "moNguonVanTay": "4da3c934d41220af56b7c55c360dc074b186de85c29a8fe87144721463fb7393",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3603 (theo chú giải loại trừ) không?",
+      "trich": "Chương này cũng không bao gồm đạn dược của Chương 93.",
+      "nguon": "chuong:36:kq:5#2",
+      "vanTay": "4da3c934d41220af56b7c55c360dc074b186de85c29a8fe87144721463fb7393"
     }
   ],
   "ma6": [

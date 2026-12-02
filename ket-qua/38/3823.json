@@ -325,7 +325,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit béo monocarboxylic công nghiệp; dầu axit từ quá trình tinh lọc; cồn béo công nghiệp"
       ],
@@ -343,7 +343,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3823",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit béo monocarboxylic công nghiệp; dầu axit từ quá trình tinh lọc"
       ],
@@ -361,7 +361,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38231",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit stearic"
       ],
@@ -379,7 +379,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382311",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit stearic"
       ],
@@ -397,7 +397,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38231",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit oleic"
       ],
@@ -415,7 +415,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382312",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit oleic"
       ],
@@ -433,7 +433,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38231",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit béo dầu tall"
       ],
@@ -451,7 +451,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382313",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit béo dầu tall"
       ],
@@ -469,7 +469,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38231",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit stearic"
       ],
@@ -487,7 +487,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38231",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit oleic"
       ],
@@ -505,7 +505,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38231",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit béo dầu tall"
       ],
@@ -523,7 +523,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382319",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dầu axit từ quá trình tinh lọc"
       ],
@@ -541,7 +541,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3823191",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dầu axit dừa (SEN)"
       ],
@@ -559,7 +559,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3823191",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dầu axit dừa (SEN)"
       ],
@@ -577,7 +577,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382319",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit béo chưng cất từ cọ (SEN)"
       ],
@@ -595,7 +595,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382319",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit béo chưng cất từ nhân hạt cọ (SEN)"
       ],
@@ -613,7 +613,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382319",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dầu axit từ quá trình tinh lọc"
       ],
@@ -631,7 +631,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382319",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit béo chưng cất từ cọ (SEN)"
       ],
@@ -649,7 +649,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382319",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit béo chưng cất từ nhân hạt cọ (SEN)"
       ],
@@ -667,7 +667,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3823",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Cồn béo công nghiệp"
       ],
@@ -685,7 +685,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382370",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dạng sáp"
       ],
@@ -703,7 +703,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382370",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dạng sáp"
       ],
@@ -712,6 +712,245 @@
       "nguon": "bieu:38237010#1",
       "trich": "- - Dạng sáp",
       "vanTay": "aa24f2beeea0e28e0f0ed9cb290bc26c433ebdd0478c7a84ccfeedad315143f6"
+    },
+    {
+      "id": "hs:bieu:3823:8102",
+      "nut": "bieu:3823",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3823:ct:12#1",
+      "moNguonVanTay": "198b35e6916834dc0deefdb55fef7f17b59abb7f58fa7de078cf9cc8ddcb01c1",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3823 (theo chú giải loại trừ) không?",
+      "trich": "(a) Axit oleic, có độ tinh khiết từ 85% trở lên (tính theo trọng lượng của sản phẩm khô) (nhóm 29.16)",
+      "nguon": "nhom:3823:ct:12#1",
+      "vanTay": "198b35e6916834dc0deefdb55fef7f17b59abb7f58fa7de078cf9cc8ddcb01c1"
+    },
+    {
+      "id": "hs:bieu:3823:8103",
+      "nut": "bieu:3823",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3823:ct:25#1",
+      "moNguonVanTay": "15c0b04bb733804b00ef3cb52eaeb181bb2939a6bf55e119bc7dd13d4fd27f68",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3823 (theo chú giải loại trừ) không?",
+      "trich": "Nhóm này không bao gồm các cồn béo đã xác định về mặt hóa học, có độ tinh khiết từ 90% trở lên (tính theo trọng lượng của các sản phẩm khô) (thường thuộc nhóm 29.05).",
+      "nguon": "nhom:3823:ct:25#1",
+      "vanTay": "15c0b04bb733804b00ef3cb52eaeb181bb2939a6bf55e119bc7dd13d4fd27f68"
+    },
+    {
+      "id": "hs:bieu:3823:8104",
+      "nut": "bieu:3823",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:1:a#1",
+      "moNguonVanTay": "85a0162a92f7fa2a7cbd0340e27f9637af77c82cefa564f7dc2f322be03550c0",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3823 (theo chú giải loại trừ) không?",
+      "trich": "(a) Các nguyên tố hoặc các hợp chất được xác định về mặt hóa học riêng biệt trừ những trường hợp sau:",
+      "nguon": "chuong:38:cg:1:a#1",
+      "vanTay": "85a0162a92f7fa2a7cbd0340e27f9637af77c82cefa564f7dc2f322be03550c0"
+    },
+    {
+      "id": "hs:bieu:3823:8105",
+      "nut": "bieu:3823",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:1:b#1",
+      "moNguonVanTay": "6ca40b4c506e237741ca5186e2b527620c88444d9006d8b56b1027faa4a99b84",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3823 (theo chú giải loại trừ) không?",
+      "trich": "(b) Hỗn hợp hóa chất với thực phẩm hoặc các chất có giá trị dinh dưỡng khác, dùng trong quá trình chế biến thực phẩm cho người (thường thuộc nhóm 21.06);",
+      "nguon": "chuong:38:cg:1:b#1",
+      "vanTay": "6ca40b4c506e237741ca5186e2b527620c88444d9006d8b56b1027faa4a99b84"
+    },
+    {
+      "id": "hs:bieu:3823:8106",
+      "nut": "bieu:3823",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:1:c#1",
+      "moNguonVanTay": "2936489c38dad98fd81353d1053c1f9002a73f6ac6c38c7ac5b55cef8802612f",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3823 (theo chú giải loại trừ) không?",
+      "trich": "c) Các sản phẩm của nhóm 24.04",
+      "nguon": "chuong:38:cg:1:c#1",
+      "vanTay": "2936489c38dad98fd81353d1053c1f9002a73f6ac6c38c7ac5b55cef8802612f"
+    },
+    {
+      "id": "hs:bieu:3823:8107",
+      "nut": "bieu:3823",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:1:d#1",
+      "moNguonVanTay": "9a75544f4ae30b1053fba72497b2d227fd4b21bd59ae7040683d7774e03ab4e8",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3823 (theo chú giải loại trừ) không?",
+      "trich": "(d) Xỉ, tro và cặn (kể cả bùn cặn, trừ bùn cặn của nước thải), chứa kim loại, arsen hoặc hỗn hợp của chúng và thoả mãn các yêu cầu của Chú giải 3(a) hoặc 3(b) thuộc Chương 26 (nhóm 26.20);",
+      "nguon": "chuong:38:cg:1:d#1",
+      "vanTay": "9a75544f4ae30b1053fba72497b2d227fd4b21bd59ae7040683d7774e03ab4e8"
+    },
+    {
+      "id": "hs:bieu:3823:8108",
+      "nut": "bieu:3823",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:1:e#1",
+      "moNguonVanTay": "5e9bd3acafb65f9f66b45293d16b451dc6738d09c2dce634df6dc23f0e8a78e9",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3823 (theo chú giải loại trừ) không?",
+      "trich": "(e) Dược phẩm (nhóm 30.03 hoặc 30.04); ",
+      "nguon": "chuong:38:cg:1:e#1",
+      "vanTay": "5e9bd3acafb65f9f66b45293d16b451dc6738d09c2dce634df6dc23f0e8a78e9"
+    },
+    {
+      "id": "hs:bieu:3823:8109",
+      "nut": "bieu:3823",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:1:f#1",
+      "moNguonVanTay": "6fc79ba414173792ffd237e7c7dc195937c0e7ac514bb8e53f6200056087a8db",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3823 (theo chú giải loại trừ) không?",
+      "trich": "(f) Chất xúc tác đã qua sử dụng của loại dùng cho tách kim loại cơ bản hoặc dùng cho sản xuất các hợp chất hóa học của kim loại cơ bản (nhóm 26.20), chất xúc tác đã qua sử dụng của loại dùng chủ yếu cho việc thu hồi kim loại quý (nhóm 71.12) hoặc chất xúc tác gồm các kim loại hoặc các hợp kim kim loại ở dạng, ví dụ, dạng bột mịn hoặc dạng lưới dệt (Phần XIV hoặc XV).",
+      "nguon": "chuong:38:cg:1:f#1",
+      "vanTay": "6fc79ba414173792ffd237e7c7dc195937c0e7ac514bb8e53f6200056087a8db"
+    },
+    {
+      "id": "hs:bieu:3823:8110",
+      "nut": "bieu:3823",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:5#2",
+      "moNguonVanTay": "a56b2c7d5636f492d40a0c972e0593e57dd81b3f11fa5aeac62b3e95a8aa174f",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3823 (theo chú giải loại trừ) không?",
+      "trich": "Bùn cặn đã làm ổn định khi thích hợp để sử dụng như phân bón bị loại trừ (Chương 31).",
+      "nguon": "chuong:38:cg:5#2",
+      "vanTay": "a56b2c7d5636f492d40a0c972e0593e57dd81b3f11fa5aeac62b3e95a8aa174f"
+    },
+    {
+      "id": "hs:bieu:38231:8201",
+      "nut": "bieu:38231",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:382311",
+        "bieu:382319"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác:",
+      "nguon": "bieu:382319#1",
+      "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+    },
+    {
+      "id": "hs:bieu:38231:8202",
+      "nut": "bieu:38231",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:382312",
+        "bieu:382319"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác:",
+      "nguon": "bieu:382319#1",
+      "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+    },
+    {
+      "id": "hs:bieu:38231:8203",
+      "nut": "bieu:38231",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:382313",
+        "bieu:382319"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác:",
+      "nguon": "bieu:382319#1",
+      "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+    },
+    {
+      "id": "hs:bieu:382319:8201",
+      "nut": "bieu:382319",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:3823191",
+        "bieu:38231990"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:38231990#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:382319:8202",
+      "nut": "bieu:382319",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38231920",
+        "bieu:38231990"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:38231990#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:382319:8203",
+      "nut": "bieu:382319",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38231930",
+        "bieu:38231990"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:38231990#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:3823191:8201",
+      "nut": "bieu:3823191",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38231911",
+        "bieu:38231919"
+      ],
+      "cach": "TRU",
+      "trich": "- - - - Loại khác (SEN)",
+      "nguon": "bieu:38231919#1",
+      "vanTay": "c74f19ed65aa4ff569c1040b1da5a77f4e9c165957c22e47c84d521bcb8024e6"
+    },
+    {
+      "id": "hs:bieu:382370:8201",
+      "nut": "bieu:382370",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38237010",
+        "bieu:38237090"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:38237090#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
     }
   ],
   "ma6": [

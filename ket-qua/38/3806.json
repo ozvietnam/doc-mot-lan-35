@@ -338,7 +338,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Colophan và axit nhựa cây, và các dẫn xuất của chúng; tinh dầu colophan và dầu colophan; gôm nấu chảy lại"
       ],
@@ -356,7 +356,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3806",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Colophan và axit nhựa cây"
       ],
@@ -374,7 +374,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380610",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Colophan và axit nhựa cây"
       ],
@@ -392,7 +392,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3806",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Muối colophan, muối của axit nhựa cây hoặc muối của các dẫn xuất của colophan hoặc axit nhựa cây, trừ các muối của sản phẩm cộng của colophan"
       ],
@@ -410,7 +410,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380620",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Muối colophan, muối của axit nhựa cây hoặc muối của các dẫn xuất của colophan hoặc axit nhựa cây, trừ các muối của sản phẩm cộng của colophan"
       ],
@@ -428,7 +428,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3806",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Gôm este"
       ],
@@ -446,7 +446,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380630",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dạng khối"
       ],
@@ -464,7 +464,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380630",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dạng khối"
       ],
@@ -482,7 +482,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3806",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Colophan và axit nhựa cây"
       ],
@@ -500,7 +500,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3806",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Muối colophan, muối của axit nhựa cây hoặc muối của các dẫn xuất của colophan hoặc axit nhựa cây, trừ các muối của sản phẩm cộng của colophan"
       ],
@@ -518,7 +518,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3806",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Gôm este"
       ],
@@ -536,7 +536,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380690",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Gôm nấu chảy lại ở dạng khối"
       ],
@@ -554,7 +554,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380690",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Gôm nấu chảy lại ở dạng khối"
       ],
@@ -563,6 +563,221 @@
       "nguon": "bieu:38069010#1",
       "trich": "- - Gôm nấu chảy lại ở dạng khối",
       "vanTay": "665ad10391bce62c62c7bf412157f6be292ef442bc3e659bb0f139a8c5fedbbe"
+    },
+    {
+      "id": "hs:bieu:3806:8102",
+      "nut": "bieu:3806",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3806:ct:32#1",
+      "moNguonVanTay": "fbc0e2063738b09396c8e815acece6b11154b1b178f15c5aa2e7c64ced076a04",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3806 (theo chú giải loại trừ) không?",
+      "trich": "(a) Dầu colophan đã sulphonate hóa (nhóm 34.02).",
+      "nguon": "nhom:3806:ct:32#1",
+      "vanTay": "fbc0e2063738b09396c8e815acece6b11154b1b178f15c5aa2e7c64ced076a04"
+    },
+    {
+      "id": "hs:bieu:3806:8103",
+      "nut": "bieu:3806",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3806:ct:33#1",
+      "moNguonVanTay": "677f8f80a90c59b535c370dd622f7ec47978ebc2555d24a8183292079b992d2b",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3806 (theo chú giải loại trừ) không?",
+      "trich": "(b) Các thành phần dễ bay hơi của quá trình chưng cất các chất chiết nhựa dầu (oleoresinous) từ cây thông còn sống hoặc các cây lá kim còn sống khác (nhóm 38.05).",
+      "nguon": "nhom:3806:ct:33#1",
+      "vanTay": "677f8f80a90c59b535c370dd622f7ec47978ebc2555d24a8183292079b992d2b"
+    },
+    {
+      "id": "hs:bieu:3806:8104",
+      "nut": "bieu:3806",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3806:ct:34#1",
+      "moNguonVanTay": "e7b7bf0ac793cec572189fc37838d3f1af7be6223de5eab53386bd7aca9a250c",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3806 (theo chú giải loại trừ) không?",
+      "trich": "(c) Hắc ín colophan (nhóm 38.07)",
+      "nguon": "nhom:3806:ct:34#1",
+      "vanTay": "e7b7bf0ac793cec572189fc37838d3f1af7be6223de5eab53386bd7aca9a250c"
+    },
+    {
+      "id": "hs:bieu:3806:8105",
+      "nut": "bieu:3806",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:1:a#1",
+      "moNguonVanTay": "85a0162a92f7fa2a7cbd0340e27f9637af77c82cefa564f7dc2f322be03550c0",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3806 (theo chú giải loại trừ) không?",
+      "trich": "(a) Các nguyên tố hoặc các hợp chất được xác định về mặt hóa học riêng biệt trừ những trường hợp sau:",
+      "nguon": "chuong:38:cg:1:a#1",
+      "vanTay": "85a0162a92f7fa2a7cbd0340e27f9637af77c82cefa564f7dc2f322be03550c0"
+    },
+    {
+      "id": "hs:bieu:3806:8106",
+      "nut": "bieu:3806",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:1:b#1",
+      "moNguonVanTay": "6ca40b4c506e237741ca5186e2b527620c88444d9006d8b56b1027faa4a99b84",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3806 (theo chú giải loại trừ) không?",
+      "trich": "(b) Hỗn hợp hóa chất với thực phẩm hoặc các chất có giá trị dinh dưỡng khác, dùng trong quá trình chế biến thực phẩm cho người (thường thuộc nhóm 21.06);",
+      "nguon": "chuong:38:cg:1:b#1",
+      "vanTay": "6ca40b4c506e237741ca5186e2b527620c88444d9006d8b56b1027faa4a99b84"
+    },
+    {
+      "id": "hs:bieu:3806:8107",
+      "nut": "bieu:3806",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:1:c#1",
+      "moNguonVanTay": "2936489c38dad98fd81353d1053c1f9002a73f6ac6c38c7ac5b55cef8802612f",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3806 (theo chú giải loại trừ) không?",
+      "trich": "c) Các sản phẩm của nhóm 24.04",
+      "nguon": "chuong:38:cg:1:c#1",
+      "vanTay": "2936489c38dad98fd81353d1053c1f9002a73f6ac6c38c7ac5b55cef8802612f"
+    },
+    {
+      "id": "hs:bieu:3806:8108",
+      "nut": "bieu:3806",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:1:d#1",
+      "moNguonVanTay": "9a75544f4ae30b1053fba72497b2d227fd4b21bd59ae7040683d7774e03ab4e8",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3806 (theo chú giải loại trừ) không?",
+      "trich": "(d) Xỉ, tro và cặn (kể cả bùn cặn, trừ bùn cặn của nước thải), chứa kim loại, arsen hoặc hỗn hợp của chúng và thoả mãn các yêu cầu của Chú giải 3(a) hoặc 3(b) thuộc Chương 26 (nhóm 26.20);",
+      "nguon": "chuong:38:cg:1:d#1",
+      "vanTay": "9a75544f4ae30b1053fba72497b2d227fd4b21bd59ae7040683d7774e03ab4e8"
+    },
+    {
+      "id": "hs:bieu:3806:8109",
+      "nut": "bieu:3806",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:1:e#1",
+      "moNguonVanTay": "5e9bd3acafb65f9f66b45293d16b451dc6738d09c2dce634df6dc23f0e8a78e9",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3806 (theo chú giải loại trừ) không?",
+      "trich": "(e) Dược phẩm (nhóm 30.03 hoặc 30.04); ",
+      "nguon": "chuong:38:cg:1:e#1",
+      "vanTay": "5e9bd3acafb65f9f66b45293d16b451dc6738d09c2dce634df6dc23f0e8a78e9"
+    },
+    {
+      "id": "hs:bieu:3806:8110",
+      "nut": "bieu:3806",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:1:f#1",
+      "moNguonVanTay": "6fc79ba414173792ffd237e7c7dc195937c0e7ac514bb8e53f6200056087a8db",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3806 (theo chú giải loại trừ) không?",
+      "trich": "(f) Chất xúc tác đã qua sử dụng của loại dùng cho tách kim loại cơ bản hoặc dùng cho sản xuất các hợp chất hóa học của kim loại cơ bản (nhóm 26.20), chất xúc tác đã qua sử dụng của loại dùng chủ yếu cho việc thu hồi kim loại quý (nhóm 71.12) hoặc chất xúc tác gồm các kim loại hoặc các hợp kim kim loại ở dạng, ví dụ, dạng bột mịn hoặc dạng lưới dệt (Phần XIV hoặc XV).",
+      "nguon": "chuong:38:cg:1:f#1",
+      "vanTay": "6fc79ba414173792ffd237e7c7dc195937c0e7ac514bb8e53f6200056087a8db"
+    },
+    {
+      "id": "hs:bieu:3806:8111",
+      "nut": "bieu:3806",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:5#2",
+      "moNguonVanTay": "a56b2c7d5636f492d40a0c972e0593e57dd81b3f11fa5aeac62b3e95a8aa174f",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3806 (theo chú giải loại trừ) không?",
+      "trich": "Bùn cặn đã làm ổn định khi thích hợp để sử dụng như phân bón bị loại trừ (Chương 31).",
+      "nguon": "chuong:38:cg:5#2",
+      "vanTay": "a56b2c7d5636f492d40a0c972e0593e57dd81b3f11fa5aeac62b3e95a8aa174f"
+    },
+    {
+      "id": "hs:bieu:3806:8201",
+      "nut": "bieu:3806",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:380610",
+        "bieu:380690"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác:",
+      "nguon": "bieu:380690#1",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:3806:8202",
+      "nut": "bieu:3806",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:380620",
+        "bieu:380690"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác:",
+      "nguon": "bieu:380690#1",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:3806:8203",
+      "nut": "bieu:3806",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:380630",
+        "bieu:380690"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác:",
+      "nguon": "bieu:380690#1",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:380630:8201",
+      "nut": "bieu:380630",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38063010",
+        "bieu:38063090"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:38063090#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:380690:8201",
+      "nut": "bieu:380690",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38069010",
+        "bieu:38069090"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:38069090#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
     }
   ],
   "ma6": [

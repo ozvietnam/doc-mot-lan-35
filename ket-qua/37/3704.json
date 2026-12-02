@@ -88,7 +88,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "loai_vat_pham",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "tấm để tạo ảnh",
         "phim để tạo ảnh",
@@ -112,7 +112,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "trang_thai_xu_ly",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "đã phơi sáng nhưng chưa tráng"
       ],
@@ -130,7 +130,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "trang_thai_xu_ly",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "đã phơi sáng nhưng chưa tráng"
       ],
@@ -148,7 +148,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "loai_vat_pham_va_cong_dung",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "tấm hoặc phim dùng cho chụp X quang"
       ],
@@ -166,7 +166,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "loai_vat_pham_va_cong_dung",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "tấm hoặc phim dùng cho chụp X quang"
       ],
@@ -175,6 +175,94 @@
       "nguon": "bieu:37040010#1",
       "trich": "- Tấm hoặc phim dùng cho chụp X quang",
       "vanTay": "e8bb188a5a66a9e334da956e91718a41b0b01eb38508c72c180ee70d2b96002b"
+    },
+    {
+      "id": "hs:bieu:3704:8103",
+      "nut": "bieu:3704",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3704:ct:2#1",
+      "moNguonVanTay": "bd3a6c1d778b5ee3d4cb26d4a8bf1917b83fb36064c8910ff13c08be505e3bff",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3704 (theo chú giải loại trừ) không?",
+      "trich": "Các tấm, phim, giấy, bìa và vật liệu dệt đã tráng bị loại trừ (nhóm 37.05, 37.06, Chương 49 hoặc Phần XI).",
+      "nguon": "nhom:3704:ct:2#1",
+      "vanTay": "bd3a6c1d778b5ee3d4cb26d4a8bf1917b83fb36064c8910ff13c08be505e3bff"
+    },
+    {
+      "id": "hs:bieu:3704:8104",
+      "nut": "bieu:3704",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "phan:VI:cg:1:A#1",
+      "moNguonVanTay": "7f5607e85a7be0dc6f5f295094e9be82574ee20df65f77c2b7f5e2797f5ca174",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3704 (theo chú giải loại trừ) không?",
+      "trich": "(A) Các mặt hàng (trừ quặng phóng xạ) đáp ứng các mô tả trong nhóm 28.44 hoặc 28.45 phải được xếp vào các nhóm đó và không được đưa vào nhóm nào khác của Danh mục.",
+      "nguon": "phan:VI:cg:1:A#1",
+      "vanTay": "7f5607e85a7be0dc6f5f295094e9be82574ee20df65f77c2b7f5e2797f5ca174"
+    },
+    {
+      "id": "hs:bieu:3704:8105",
+      "nut": "bieu:3704",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "phan:VI:cg:1:B#1",
+      "moNguonVanTay": "e8e79adb4eec5a56764e067acda894bca3e2de5b06c68bd47280868ed43613c8",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3704 (theo chú giải loại trừ) không?",
+      "trich": "(B) Theo Chú giải mục (A) trên, các mặt hàng đáp ứng các mô tả trong nhóm 28.43, 28.46 hoặc 28.52 được xếp vào các nhóm đó và không được đưa vào nhóm nào khác của Phần này.",
+      "nguon": "phan:VI:cg:1:B#1",
+      "vanTay": "e8e79adb4eec5a56764e067acda894bca3e2de5b06c68bd47280868ed43613c8"
+    },
+    {
+      "id": "hs:bieu:3704:8106",
+      "nut": "bieu:3704",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:37:cg:1#1",
+      "moNguonVanTay": "25d5ba38bbf13b75983e03308fef8877efa6e0e40c79ffc5dbef3e4e1de75e83",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3704 (theo chú giải loại trừ) không?",
+      "trich": "1. Chương này không bao gồm các phế liệu hoặc phế thải.",
+      "nguon": "chuong:37:cg:1#1",
+      "vanTay": "25d5ba38bbf13b75983e03308fef8877efa6e0e40c79ffc5dbef3e4e1de75e83"
+    },
+    {
+      "id": "hs:bieu:3704:8107",
+      "nut": "bieu:3704",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:37:kq:8#2",
+      "moNguonVanTay": "8c483211e2c83e96431ed147476f1c024803c473016cdbb15b8556428daa19df",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3704 (theo chú giải loại trừ) không?",
+      "trich": "sau khi tráng, chúng được xếp vào Chương 49 hoặc Phần XI.",
+      "nguon": "chuong:37:kq:8#2",
+      "vanTay": "8c483211e2c83e96431ed147476f1c024803c473016cdbb15b8556428daa19df"
+    },
+    {
+      "id": "hs:bieu:370400:8201",
+      "nut": "bieu:370400",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:37040010",
+        "bieu:37040090"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác",
+      "nguon": "bieu:37040090#1",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
     }
   ],
   "ma6": [

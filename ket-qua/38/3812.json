@@ -171,6 +171,54 @@
             "vanTay": "391f85d8a9f09fff183835f1daf2eb2ba76134b606a2d83d5d59b6e5f02a2f58"
           }
         ]
+      },
+      {
+        "nhom": "2843",
+        "tieuChiTach": "Theo Chú giải 1(A) và 1(B) Phần VI, mọi sản phẩm phù hợp với mô tả của nhóm 28.43 (hợp chất kim loại quý) phải ưu tiên phân loại vào nhóm 28.43 trước mọi nhóm khác của Phần VI (kể cả nhóm 38.12).",
+        "cauHoiPhu": "Hợp chất điều chế thuộc diện xét nhóm 38.12 có chứa kim loại quý thuộc nhóm 28.43 không?",
+        "canCu": [
+          {
+            "idCau": "phan:VI:cg:1:A#1",
+            "trich": "(A) Các mặt hàng (trừ quặng phóng xạ) đáp ứng các mô tả trong nhóm 28.44 hoặc 28.45 phải được xếp vào các nhóm đó và không được đưa vào nhóm nào khác của Danh mục."
+          },
+          {
+            "idCau": "phan:VI:cg:1:B#1",
+            "trich": "(B) Theo Chú giải mục (A) trên, các mặt hàng đáp ứng các mô tả trong nhóm 28.43, 28.46 hoặc 28.52 được xếp vào các nhóm đó và không được đưa vào nhóm nào khác của Phần này."
+          }
+        ]
+      },
+      {
+        "nhom": "2844",
+        "tieuChiTach": "Theo Chú giải 1(A) Phần VI, mọi sản phẩm phù hợp với mô tả của nhóm 28.44 (nguyên tố/đồng vị phóng xạ và hợp chất của chúng) phải ưu tiên phân loại vào nhóm 28.44 trước mọi nhóm khác của Phần VI.",
+        "cauHoiPhu": "Sản phẩm có chứa nguyên tố hoặc đồng vị phóng xạ thuộc nhóm 28.44 không?",
+        "canCu": [
+          {
+            "idCau": "phan:VI:cg:1:A#1",
+            "trich": "(A) Các mặt hàng (trừ quặng phóng xạ) đáp ứng các mô tả trong nhóm 28.44 hoặc 28.45 phải được xếp vào các nhóm đó và không được đưa vào nhóm nào khác của Danh mục."
+          }
+        ]
+      },
+      {
+        "nhom": "2845",
+        "tieuChiTach": "Theo Chú giải 1(A) Phần VI, mọi sản phẩm phù hợp với mô tả của nhóm 28.45 (đồng vị khác và hợp chất của chúng) phải ưu tiên phân loại vào nhóm 28.45 trước mọi nhóm khác của Phần VI.",
+        "cauHoiPhu": "Sản phẩm có phải là đồng vị hoặc hợp chất của đồng vị thuộc nhóm 28.45 không?",
+        "canCu": [
+          {
+            "idCau": "phan:VI:cg:1:A#1",
+            "trich": "(A) Các mặt hàng (trừ quặng phóng xạ) đáp ứng các mô tả trong nhóm 28.44 hoặc 28.45 phải được xếp vào các nhóm đó và không được đưa vào nhóm nào khác của Danh mục."
+          }
+        ]
+      },
+      {
+        "nhom": "2852",
+        "tieuChiTach": "Theo Chú giải 1(B) Phần VI, mọi sản phẩm phù hợp với mô tả của nhóm 28.52 (hợp chất của thủy ngân) phải ưu tiên phân loại vào nhóm 28.52 trước các nhóm khác của Phần VI.",
+        "cauHoiPhu": "Sản phẩm có phải là hợp chất vô cơ hoặc hữu cơ của thủy ngân thuộc nhóm 28.52 không?",
+        "canCu": [
+          {
+            "idCau": "phan:VI:cg:1:B#1",
+            "trich": "(B) Theo Chú giải mục (A) trên, các mặt hàng đáp ứng các mô tả trong nhóm 28.43, 28.46 hoặc 28.52 được xếp vào các nhóm đó và không được đưa vào nhóm nào khác của Phần này."
+          }
+        ]
       }
     ],
     "khongCanhTranh": [
@@ -222,23 +270,6 @@
             "idCau": "bieu:6812#1",
             "trich": "Sợi amiăng đã được gia công; các hỗn hợp với thành phần cơ bản là amiăng hoặc thành phần cơ bản là amiăng và magie carbonat; các sản phẩm làm từ hỗn hợp đó hoặc làm từ amiăng (ví dụ, chỉ, vải dệt thoi, quần áo, mũ và vật đội đầu khác, giày dép, các miếng đệm), đã hoặc chưa được gia cố, trừ các loại thuộc nhóm 68.11 hoặc 68.13",
             "vanTay": "3dcef9fad01a464c88f9afa4e95b795d4eb952f24704fb4f152a2ae4ee2b3be4"
-          }
-        ]
-      },
-      {
-        "nhom": "2845",
-        "tenNhom": "Chất đồng vị trừ các đồng vị thuộc nhóm 28.44; các hợp chất, vô cơ hoặc hữu cơ, của các đồng vị này, đã hoặc chưa xác định về mặt hóa học",
-        "lyDo": "Nhóm 2845 (Chất đồng vị trừ các đồng vị thuộc nhóm 28.44; các hợp chất, vô cơ hoặc hữu cơ, của các đồng vị này, đã hoặc chưa xác định về mặt hóa học) có bản chất hàng hóa và phạm vi định danh khác biệt rõ rệt với nhóm 3812 (Hỗn hợp xúc tiến lưu hóa cao su đã điều chế; các hợp chất hóa dẻo cao su hoặc plastic, chưa được chi tiết hoặc ghi ở nơi khác; các chế phẩm chống oxy hóa và các hợp chất khác làm ổn định cao su hoặc plastic), chỉ trùng từ khóa bề mặt trong tài liệu tra cứu.",
-        "canCu": [
-          {
-            "idCau": "bieu:3812#1",
-            "trich": "Hỗn hợp xúc tiến lưu hóa cao su đã điều chế; các hợp chất hóa dẻo cao su hoặc plastic, chưa được chi tiết hoặc ghi ở nơi khác; các chế phẩm chống oxy hóa và các hợp chất khác làm ổn định cao su hoặc plastic",
-            "vanTay": "c0914aa5a2c1d16c49f691673492f92dbb9f1777e6ebded4bd4d0732b64e9cad"
-          },
-          {
-            "idCau": "bieu:2845#1",
-            "trich": "Chất đồng vị trừ các đồng vị thuộc nhóm 28.44; các hợp chất, vô cơ hoặc hữu cơ, của các đồng vị này, đã hoặc chưa xác định về mặt hóa học",
-            "vanTay": "7c95fe68c6cddc9a47b99e336cbbe61c618c742e37f5e0143eaedc8fd57bc385"
           }
         ]
       },
@@ -311,23 +342,6 @@
         ]
       },
       {
-        "nhom": "2843",
-        "tenNhom": "Kim loại quý dạng keo; hợp chất hữu cơ hoặc vô cơ của kim loại quý, đã hoặc chưa xác định về mặt hóa học; hỗn hống của kim loại quý",
-        "lyDo": "Nhóm 2843 (Kim loại quý dạng keo; hợp chất hữu cơ hoặc vô cơ của kim loại quý, đã hoặc chưa xác định về mặt hóa học; hỗn hống của kim loại quý) có bản chất hàng hóa và phạm vi định danh khác biệt rõ rệt với nhóm 3812 (Hỗn hợp xúc tiến lưu hóa cao su đã điều chế; các hợp chất hóa dẻo cao su hoặc plastic, chưa được chi tiết hoặc ghi ở nơi khác; các chế phẩm chống oxy hóa và các hợp chất khác làm ổn định cao su hoặc plastic), chỉ trùng từ khóa bề mặt trong tài liệu tra cứu.",
-        "canCu": [
-          {
-            "idCau": "bieu:3812#1",
-            "trich": "Hỗn hợp xúc tiến lưu hóa cao su đã điều chế; các hợp chất hóa dẻo cao su hoặc plastic, chưa được chi tiết hoặc ghi ở nơi khác; các chế phẩm chống oxy hóa và các hợp chất khác làm ổn định cao su hoặc plastic",
-            "vanTay": "c0914aa5a2c1d16c49f691673492f92dbb9f1777e6ebded4bd4d0732b64e9cad"
-          },
-          {
-            "idCau": "bieu:2843#1",
-            "trich": "Kim loại quý dạng keo; hợp chất hữu cơ hoặc vô cơ của kim loại quý, đã hoặc chưa xác định về mặt hóa học; hỗn hống của kim loại quý",
-            "vanTay": "343a6d428e8db7abd8383c5fb0f55644241de5470997b7c1423dcbb3ed49f50a"
-          }
-        ]
-      },
-      {
         "nhom": "6809",
         "tenNhom": "Các sản phẩm làm bằng thạch cao hoặc bằng các hỗn hợp có thành phần cơ bản là thạch cao",
         "lyDo": "Nhóm 6809 (Các sản phẩm làm bằng thạch cao hoặc bằng các hỗn hợp có thành phần cơ bản là thạch cao) có bản chất hàng hóa và phạm vi định danh khác biệt rõ rệt với nhóm 3812 (Hỗn hợp xúc tiến lưu hóa cao su đã điều chế; các hợp chất hóa dẻo cao su hoặc plastic, chưa được chi tiết hoặc ghi ở nơi khác; các chế phẩm chống oxy hóa và các hợp chất khác làm ổn định cao su hoặc plastic), chỉ trùng từ khóa bề mặt trong tài liệu tra cứu.",
@@ -341,40 +355,6 @@
             "idCau": "bieu:6809#1",
             "trich": "Các sản phẩm làm bằng thạch cao hoặc bằng các hỗn hợp có thành phần cơ bản là thạch cao",
             "vanTay": "fa4d899339e8b51325f8e6934993fab9bbae0d64dc83400eaa9e2e8907275ab9"
-          }
-        ]
-      },
-      {
-        "nhom": "2844",
-        "tenNhom": "Các nguyên tố hóa học phóng xạ và các đồng vị phóng xạ (kể cả các nguyên tố hóa học và các đồng vị có khả năng phân hạch hoặc làm giầu) và các hợp chất của chúng; hỗn hợp và các phế liệu có chứa các sản phẩm trên",
-        "lyDo": "Nhóm 2844 (Các nguyên tố hóa học phóng xạ và các đồng vị phóng xạ (kể cả các nguyên tố hóa học và các đồng vị có khả năng phân hạch hoặc làm giầu) và các hợp chất của chúng; hỗn hợp và các phế liệu có chứa các sản phẩm trên) có bản chất hàng hóa và phạm vi định danh khác biệt rõ rệt với nhóm 3812 (Hỗn hợp xúc tiến lưu hóa cao su đã điều chế; các hợp chất hóa dẻo cao su hoặc plastic, chưa được chi tiết hoặc ghi ở nơi khác; các chế phẩm chống oxy hóa và các hợp chất khác làm ổn định cao su hoặc plastic), chỉ trùng từ khóa bề mặt trong tài liệu tra cứu.",
-        "canCu": [
-          {
-            "idCau": "bieu:3812#1",
-            "trich": "Hỗn hợp xúc tiến lưu hóa cao su đã điều chế; các hợp chất hóa dẻo cao su hoặc plastic, chưa được chi tiết hoặc ghi ở nơi khác; các chế phẩm chống oxy hóa và các hợp chất khác làm ổn định cao su hoặc plastic",
-            "vanTay": "c0914aa5a2c1d16c49f691673492f92dbb9f1777e6ebded4bd4d0732b64e9cad"
-          },
-          {
-            "idCau": "bieu:2844#1",
-            "trich": "Các nguyên tố hóa học phóng xạ và các đồng vị phóng xạ (kể cả các nguyên tố hóa học và các đồng vị có khả năng phân hạch hoặc làm giầu) và các hợp chất của chúng; hỗn hợp và các phế liệu có chứa các sản phẩm trên",
-            "vanTay": "32bc5cba7b95e63eb1c4df7448d4e28e71dec100e3fcb02655d4ace204a43ba9"
-          }
-        ]
-      },
-      {
-        "nhom": "2852",
-        "tenNhom": "Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống",
-        "lyDo": "Nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống) có bản chất hàng hóa và phạm vi định danh khác biệt rõ rệt với nhóm 3812 (Hỗn hợp xúc tiến lưu hóa cao su đã điều chế; các hợp chất hóa dẻo cao su hoặc plastic, chưa được chi tiết hoặc ghi ở nơi khác; các chế phẩm chống oxy hóa và các hợp chất khác làm ổn định cao su hoặc plastic), chỉ trùng từ khóa bề mặt trong tài liệu tra cứu.",
-        "canCu": [
-          {
-            "idCau": "bieu:3812#1",
-            "trich": "Hỗn hợp xúc tiến lưu hóa cao su đã điều chế; các hợp chất hóa dẻo cao su hoặc plastic, chưa được chi tiết hoặc ghi ở nơi khác; các chế phẩm chống oxy hóa và các hợp chất khác làm ổn định cao su hoặc plastic",
-            "vanTay": "c0914aa5a2c1d16c49f691673492f92dbb9f1777e6ebded4bd4d0732b64e9cad"
-          },
-          {
-            "idCau": "bieu:2852#1",
-            "trich": "Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống",
-            "vanTay": "366a62e891c784dc2cd0f4f20f70e90aea2ef3982ab40a189ede04a1cde0c279"
           }
         ]
       },
@@ -544,7 +524,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hỗn hợp xúc tiến lưu hóa cao su đã điều chế; các hợp chất hóa dẻo cao su hoặc plastic, chưa được chi tiết hoặc ghi ở nơi khác; các chế phẩm chống oxy hóa và các hợp chất khác làm ổn định cao su hoặc plastic"
       ],
@@ -562,7 +542,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3812",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hỗn hợp xúc tiến lưu hóa cao su đã điều chế"
       ],
@@ -580,7 +560,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_381210",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hỗn hợp xúc tiến lưu hóa cao su đã điều chế"
       ],
@@ -598,7 +578,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3812",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hợp chất hóa dẻo dùng cho cao su hoặc plastic"
       ],
@@ -616,7 +596,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_381220",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hợp chất hóa dẻo dùng cho cao su hoặc plastic"
       ],
@@ -634,7 +614,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3812",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các chế phẩm chống oxy hóa và các hợp chất khác làm ổn định cao su hoặc plastic"
       ],
@@ -652,7 +632,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38123",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hỗn hợp oligome của 2,2,4-trimethyl-1,2-dihydroquinoline (TMQ)"
       ],
@@ -670,7 +650,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_381231",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hỗn hợp oligome của 2,2,4-trimethyl-1,2-dihydroquinoline (TMQ)"
       ],
@@ -688,7 +668,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38123",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hỗn hợp oligome của 2,2,4-trimethyl-1,2-dihydroquinoline (TMQ)"
       ],
@@ -709,6 +689,208 @@
       "cauHoi": "Hàng hóa có thuộc phạm vi \"- - Loại khác\" tại bieu:38123900 không?",
       "nguon": "bieu:38123900#1",
       "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:3812:8102",
+      "nut": "bieu:3812",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3812:ct:14#1",
+      "moNguonVanTay": "f193b5a38e4aaaae0b70f61f56412ca104e8bca4c36bb3a518e4ef01f7e39c49",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3812 (theo chú giải loại trừ) không?",
+      "trich": "(a) Dầu có nguồn gốc từ dầu mỏ, vazơlin vàng (petroleum jelly), sáp parafin và asphalt của Chương 27.",
+      "nguon": "nhom:3812:ct:14#1",
+      "vanTay": "f193b5a38e4aaaae0b70f61f56412ca104e8bca4c36bb3a518e4ef01f7e39c49"
+    },
+    {
+      "id": "hs:bieu:3812:8103",
+      "nut": "bieu:3812",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3812:ct:15#1",
+      "moNguonVanTay": "08ebc75c0af3277e03dfac77a84fa3b66cc98634d67d4a1afc01fc6c0c6e76ff",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3812 (theo chú giải loại trừ) không?",
+      "trich": "(b) Các hợp chất đã được xác định về mặt hóa học riêng biệt thuộc Chương 28 hoặc 29, ví dụ, dioctylphthalate.",
+      "nguon": "nhom:3812:ct:15#1",
+      "vanTay": "08ebc75c0af3277e03dfac77a84fa3b66cc98634d67d4a1afc01fc6c0c6e76ff"
+    },
+    {
+      "id": "hs:bieu:3812:8104",
+      "nut": "bieu:3812",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3812:ct:16#1",
+      "moNguonVanTay": "973e84ea13d31e79b5f83733a99a8a5cc3a5faba6868606730887e2c5a30e777",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3812 (theo chú giải loại trừ) không?",
+      "trich": "(c) Các chất chống oxy hóa đã điều chế như các chất phụ gia cho dầu khoáng hoặc cho các chất lỏng khác được sử dụng cho các mục đích tương tự như dầu khoáng (nhóm 38.11).",
+      "nguon": "nhom:3812:ct:16#1",
+      "vanTay": "973e84ea13d31e79b5f83733a99a8a5cc3a5faba6868606730887e2c5a30e777"
+    },
+    {
+      "id": "hs:bieu:3812:8105",
+      "nut": "bieu:3812",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:1:a#1",
+      "moNguonVanTay": "85a0162a92f7fa2a7cbd0340e27f9637af77c82cefa564f7dc2f322be03550c0",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3812 (theo chú giải loại trừ) không?",
+      "trich": "(a) Các nguyên tố hoặc các hợp chất được xác định về mặt hóa học riêng biệt trừ những trường hợp sau:",
+      "nguon": "chuong:38:cg:1:a#1",
+      "vanTay": "85a0162a92f7fa2a7cbd0340e27f9637af77c82cefa564f7dc2f322be03550c0"
+    },
+    {
+      "id": "hs:bieu:3812:8106",
+      "nut": "bieu:3812",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:1:b#1",
+      "moNguonVanTay": "6ca40b4c506e237741ca5186e2b527620c88444d9006d8b56b1027faa4a99b84",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3812 (theo chú giải loại trừ) không?",
+      "trich": "(b) Hỗn hợp hóa chất với thực phẩm hoặc các chất có giá trị dinh dưỡng khác, dùng trong quá trình chế biến thực phẩm cho người (thường thuộc nhóm 21.06);",
+      "nguon": "chuong:38:cg:1:b#1",
+      "vanTay": "6ca40b4c506e237741ca5186e2b527620c88444d9006d8b56b1027faa4a99b84"
+    },
+    {
+      "id": "hs:bieu:3812:8107",
+      "nut": "bieu:3812",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:1:c#1",
+      "moNguonVanTay": "2936489c38dad98fd81353d1053c1f9002a73f6ac6c38c7ac5b55cef8802612f",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3812 (theo chú giải loại trừ) không?",
+      "trich": "c) Các sản phẩm của nhóm 24.04",
+      "nguon": "chuong:38:cg:1:c#1",
+      "vanTay": "2936489c38dad98fd81353d1053c1f9002a73f6ac6c38c7ac5b55cef8802612f"
+    },
+    {
+      "id": "hs:bieu:3812:8108",
+      "nut": "bieu:3812",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:1:d#1",
+      "moNguonVanTay": "9a75544f4ae30b1053fba72497b2d227fd4b21bd59ae7040683d7774e03ab4e8",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3812 (theo chú giải loại trừ) không?",
+      "trich": "(d) Xỉ, tro và cặn (kể cả bùn cặn, trừ bùn cặn của nước thải), chứa kim loại, arsen hoặc hỗn hợp của chúng và thoả mãn các yêu cầu của Chú giải 3(a) hoặc 3(b) thuộc Chương 26 (nhóm 26.20);",
+      "nguon": "chuong:38:cg:1:d#1",
+      "vanTay": "9a75544f4ae30b1053fba72497b2d227fd4b21bd59ae7040683d7774e03ab4e8"
+    },
+    {
+      "id": "hs:bieu:3812:8109",
+      "nut": "bieu:3812",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:1:e#1",
+      "moNguonVanTay": "5e9bd3acafb65f9f66b45293d16b451dc6738d09c2dce634df6dc23f0e8a78e9",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3812 (theo chú giải loại trừ) không?",
+      "trich": "(e) Dược phẩm (nhóm 30.03 hoặc 30.04); ",
+      "nguon": "chuong:38:cg:1:e#1",
+      "vanTay": "5e9bd3acafb65f9f66b45293d16b451dc6738d09c2dce634df6dc23f0e8a78e9"
+    },
+    {
+      "id": "hs:bieu:3812:8110",
+      "nut": "bieu:3812",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:1:f#1",
+      "moNguonVanTay": "6fc79ba414173792ffd237e7c7dc195937c0e7ac514bb8e53f6200056087a8db",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3812 (theo chú giải loại trừ) không?",
+      "trich": "(f) Chất xúc tác đã qua sử dụng của loại dùng cho tách kim loại cơ bản hoặc dùng cho sản xuất các hợp chất hóa học của kim loại cơ bản (nhóm 26.20), chất xúc tác đã qua sử dụng của loại dùng chủ yếu cho việc thu hồi kim loại quý (nhóm 71.12) hoặc chất xúc tác gồm các kim loại hoặc các hợp kim kim loại ở dạng, ví dụ, dạng bột mịn hoặc dạng lưới dệt (Phần XIV hoặc XV).",
+      "nguon": "chuong:38:cg:1:f#1",
+      "vanTay": "6fc79ba414173792ffd237e7c7dc195937c0e7ac514bb8e53f6200056087a8db"
+    },
+    {
+      "id": "hs:bieu:3812:8111",
+      "nut": "bieu:3812",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:5#2",
+      "moNguonVanTay": "a56b2c7d5636f492d40a0c972e0593e57dd81b3f11fa5aeac62b3e95a8aa174f",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3812 (theo chú giải loại trừ) không?",
+      "trich": "Bùn cặn đã làm ổn định khi thích hợp để sử dụng như phân bón bị loại trừ (Chương 31).",
+      "nguon": "chuong:38:cg:5#2",
+      "vanTay": "a56b2c7d5636f492d40a0c972e0593e57dd81b3f11fa5aeac62b3e95a8aa174f"
+    },
+    {
+      "id": "hs:bieu:38123:8102",
+      "nut": "bieu:38123",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc các phân nhóm cụ thể đứng trước cùng cấp (381210, 381220) không?",
+      "trich": "- Các chế phẩm chống oxy hóa và các hợp chất khác làm ổn định cao su hoặc plastic:",
+      "nguon": "bieu:38123#1",
+      "vanTay": "f2f7d684602405bffc9449ce6974d33b05744f4f26c2b52a961f96e9bd600f40"
+    },
+    {
+      "id": "hs:bieu:3812:8201",
+      "nut": "bieu:3812",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:381210",
+        "bieu:38123"
+      ],
+      "cach": "TRU",
+      "trich": "- Các chế phẩm chống oxy hóa và các hợp chất khác làm ổn định cao su hoặc plastic:",
+      "nguon": "bieu:38123#1",
+      "vanTay": "f2f7d684602405bffc9449ce6974d33b05744f4f26c2b52a961f96e9bd600f40"
+    },
+    {
+      "id": "hs:bieu:3812:8202",
+      "nut": "bieu:3812",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:381220",
+        "bieu:38123"
+      ],
+      "cach": "TRU",
+      "trich": "- Các chế phẩm chống oxy hóa và các hợp chất khác làm ổn định cao su hoặc plastic:",
+      "nguon": "bieu:38123#1",
+      "vanTay": "f2f7d684602405bffc9449ce6974d33b05744f4f26c2b52a961f96e9bd600f40"
+    },
+    {
+      "id": "hs:bieu:38123:8201",
+      "nut": "bieu:38123",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:381231",
+        "bieu:381239"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:381239#1",
       "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
     }
   ],

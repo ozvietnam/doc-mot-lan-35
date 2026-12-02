@@ -291,7 +291,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "ban_chat_hang_hoa",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "nhien_lieu_long_hoac_khi_hoa_long_trong_vat_chua_nap_bat_lua",
         "nhien_lieu_ran_hoac_ban_ran_con_ran_metaldehyt_hexamin_dang_vien_que",
@@ -315,7 +315,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "ban_chat_hang_hoa",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "nhien_lieu_long_hoac_khi_hoa_long_trong_vat_chua_nap_bat_lua"
       ],
@@ -349,7 +349,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "ban_chat_hang_hoa",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "nhien_lieu_long_hoac_khi_hoa_long_trong_vat_chua_nap_bat_lua"
       ],
@@ -383,7 +383,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "ban_chat_hang_hoa",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "nhien_lieu_long_hoac_khi_hoa_long_trong_vat_chua_nap_bat_lua"
       ],
@@ -403,7 +403,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "ban_chat_hang_hoa",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "nhien_lieu_ran_hoac_ban_ran_con_ran_metaldehyt_hexamin_dang_vien_que"
       ],
@@ -423,7 +423,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "ban_chat_hang_hoa",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "da_lua_dung_cho_bat_lua"
       ],
@@ -443,7 +443,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "ban_chat_hang_hoa",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "hop_kim_xeri_sat_va_hop_kim_tu_chay_khac"
       ],
@@ -463,7 +463,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "ban_chat_hang_hoa",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "nhien_lieu_ran_hoac_ban_ran_con_ran_metaldehyt_hexamin_dang_vien_que",
         "da_lua_dung_cho_bat_lua",
@@ -473,6 +473,231 @@
       "moNguon": "chuong:36:cg:2:c#1",
       "moNguonVanTay": "9262e7665988f143e420949e72631a25963969d9eed46b24f7a2fc87d7f6cd4c",
       "cauHoi": "Hàng hóa thuộc phân nhóm 3606.90 không phải là nhiên liệu rắn/bán rắn/cồn rắn (3606.90.10), đá lửa dùng cho bật lửa (3606.90.20) hay hợp kim xeri-sắt và hợp kim tự cháy khác (3606.90.30) (mà là đuốc nhựa cây, chất nhóm lửa và các loại tương tự theo Chú giải 2(c) Chương 36) phải không?",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:36069090#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:3606:8102",
+      "nut": "bieu:3606",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3606:ct:7#1",
+      "moNguonVanTay": "bc7e59cf63756f040493856e5c6fb8d8894b3f5d73c090c0df799c60d2099481",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3606 (theo chú giải loại trừ) không?",
+      "trich": "Hộp hoặc ống đựng khác có thể nạp lại (đã được nạp hoặc chưa được nạp) tạo thành những bộ phận của bật lửa dùng để châm thuốc lá hoặc các loại bật lửa tương tự không bao gồm trong nhóm này (nhóm 96.13).",
+      "nguon": "nhom:3606:ct:7#1",
+      "vanTay": "bc7e59cf63756f040493856e5c6fb8d8894b3f5d73c090c0df799c60d2099481"
+    },
+    {
+      "id": "hs:bieu:3606:8103",
+      "nut": "bieu:3606",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:36:cg:1#1",
+      "moNguonVanTay": "2936ef53ff7f45b1efa7b0dfc65447042731f4ec7e03d647aec23039cd8bd25e",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3606 (theo chú giải loại trừ) không?",
+      "trich": "1. Chương này không bao gồm các hợp chất đã được xác định về mặt hóa học riêng biệt trừ những loại được mô tả ở Chú giải 2(a) hoặc 2(b) dưới đây.",
+      "nguon": "chuong:36:cg:1#1",
+      "vanTay": "2936ef53ff7f45b1efa7b0dfc65447042731f4ec7e03d647aec23039cd8bd25e"
+    },
+    {
+      "id": "hs:bieu:3606:8104",
+      "nut": "bieu:3606",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3606:ct:14#1",
+      "moNguonVanTay": "c9586f268775a1819425b15d1b8dffd93a71c9d708210f71ae089ccce5de82a8",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3606 (theo chú giải loại trừ) không?",
+      "trich": "Tuy nhiên nhóm này không bao gồm dụng cụ sưởi ấm tay hoặc chân dùng một lần mà chúng tạo nhiệt bằng phản ứng toả nhiệt không tạo ra tia lửa hoặc ngọn lửa (ví dụ: ôxy hóa của bột sắt thông qua chất xúc tác là ôxy) (nhóm 38.24).",
+      "nguon": "nhom:3606:ct:14#1",
+      "vanTay": "c9586f268775a1819425b15d1b8dffd93a71c9d708210f71ae089ccce5de82a8"
+    },
+    {
+      "id": "hs:bieu:3606:8105",
+      "nut": "bieu:3606",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3606:ct:19#1",
+      "moNguonVanTay": "5841a558d95f43e5e5bad310c1d0d7bd38e46f6ebd52067e3120bc78872542bd",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3606 (theo chú giải loại trừ) không?",
+      "trich": "Tuy nhiên, việc mô tả này không bao gồm nhiên liệu như mùn cưa đã đóng thành bánh (nhóm 44.01).",
+      "nguon": "nhom:3606:ct:19#1",
+      "vanTay": "5841a558d95f43e5e5bad310c1d0d7bd38e46f6ebd52067e3120bc78872542bd"
+    },
+    {
+      "id": "hs:bieu:3606:8106",
+      "nut": "bieu:3606",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "phan:VI:cg:1:A#1",
+      "moNguonVanTay": "7f5607e85a7be0dc6f5f295094e9be82574ee20df65f77c2b7f5e2797f5ca174",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3606 (theo chú giải loại trừ) không?",
+      "trich": "(A) Các mặt hàng (trừ quặng phóng xạ) đáp ứng các mô tả trong nhóm 28.44 hoặc 28.45 phải được xếp vào các nhóm đó và không được đưa vào nhóm nào khác của Danh mục.",
+      "nguon": "phan:VI:cg:1:A#1",
+      "vanTay": "7f5607e85a7be0dc6f5f295094e9be82574ee20df65f77c2b7f5e2797f5ca174"
+    },
+    {
+      "id": "hs:bieu:3606:8107",
+      "nut": "bieu:3606",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "phan:VI:cg:1:B#1",
+      "moNguonVanTay": "e8e79adb4eec5a56764e067acda894bca3e2de5b06c68bd47280868ed43613c8",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3606 (theo chú giải loại trừ) không?",
+      "trich": "(B) Theo Chú giải mục (A) trên, các mặt hàng đáp ứng các mô tả trong nhóm 28.43, 28.46 hoặc 28.52 được xếp vào các nhóm đó và không được đưa vào nhóm nào khác của Phần này.",
+      "nguon": "phan:VI:cg:1:B#1",
+      "vanTay": "e8e79adb4eec5a56764e067acda894bca3e2de5b06c68bd47280868ed43613c8"
+    },
+    {
+      "id": "hs:bieu:3606:8108",
+      "nut": "bieu:3606",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:36:kq:5#1",
+      "moNguonVanTay": "de4c5591a0ecf064bed43edb0a2832f9143d1f60ab6c32d7d0d8cc4880854b88",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3606 (theo chú giải loại trừ) không?",
+      "trich": "Chương này không bao gồm các hợp chất đã được xác định riêng về mặt hóa học (thường được phân loại ở Chương 28 hoặc 29), trừ một vài nhiên liệu được mô tả trong Phần (II) (A), (II) (B) (1) và (II) (B) (2) của Chú giải Chi tiết nhóm 36.06. ",
+      "nguon": "chuong:36:kq:5#1",
+      "vanTay": "de4c5591a0ecf064bed43edb0a2832f9143d1f60ab6c32d7d0d8cc4880854b88"
+    },
+    {
+      "id": "hs:bieu:3606:8109",
+      "nut": "bieu:3606",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:36:kq:5#2",
+      "moNguonVanTay": "4da3c934d41220af56b7c55c360dc074b186de85c29a8fe87144721463fb7393",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3606 (theo chú giải loại trừ) không?",
+      "trich": "Chương này cũng không bao gồm đạn dược của Chương 93.",
+      "nguon": "chuong:36:kq:5#2",
+      "vanTay": "4da3c934d41220af56b7c55c360dc074b186de85c29a8fe87144721463fb7393"
+    },
+    {
+      "id": "hs:bieu:360610:8103",
+      "nut": "bieu:360610",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "SO",
+      "nguong": "hs:chuong:36:7401",
+      "mo": "NGUONG",
+      "cauHoi": "Dung tích bình chứa nhiên liệu lỏng hoặc khí hóa lỏng dùng cho bật lửa có không quá 300 cm3 không?",
+      "trich": "(b) Nhiên liệu lỏng hoặc nhiên liệu khí hóa lỏng đựng trong các vật chứa loại sử dụng để nạp hoặc nạp lại ga bật lửa châm thuốc hoặc các bật lửa tương tự và có dung tích không quá 300 cm3; ",
+      "nguon": "chuong:36:cg:2:b#1",
+      "vanTay": "8f70d8094e7cd39dc8b70e67c23a6a2d8bfa5fdf5310ac2bfe7511e3c0440e6a"
+    },
+    {
+      "id": "hs:bieu:3606:8201",
+      "nut": "bieu:3606",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:360610",
+        "bieu:360690"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác:",
+      "nguon": "bieu:360690#1",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:36069030:8102",
+      "nut": "bieu:36069030",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc các phân nhóm cụ thể đứng trước cùng cấp (36069010, 36069020) không?",
+      "trich": "- - Hợp kim xeri-sắt và các hợp kim tự cháy khác ở tất cả các dạng",
+      "nguon": "bieu:36069030#1",
+      "vanTay": "c4f295e0fa75525398721751cb44ff22a5b05423eb5654b5794f97a729aaec8a"
+    },
+    {
+      "id": "hs:bieu:360690:8201",
+      "nut": "bieu:360690",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:36069010",
+        "bieu:36069030"
+      ],
+      "cach": "TRU",
+      "trich": "- - Hợp kim xeri-sắt và các hợp kim tự cháy khác ở tất cả các dạng",
+      "nguon": "bieu:36069030#1",
+      "vanTay": "c4f295e0fa75525398721751cb44ff22a5b05423eb5654b5794f97a729aaec8a"
+    },
+    {
+      "id": "hs:bieu:360690:8202",
+      "nut": "bieu:360690",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:36069020",
+        "bieu:36069030"
+      ],
+      "cach": "TRU",
+      "trich": "- - Hợp kim xeri-sắt và các hợp kim tự cháy khác ở tất cả các dạng",
+      "nguon": "bieu:36069030#1",
+      "vanTay": "c4f295e0fa75525398721751cb44ff22a5b05423eb5654b5794f97a729aaec8a"
+    },
+    {
+      "id": "hs:bieu:360690:8203",
+      "nut": "bieu:360690",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:36069010",
+        "bieu:36069090"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:36069090#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:360690:8204",
+      "nut": "bieu:360690",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:36069020",
+        "bieu:36069090"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:36069090#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:360690:8205",
+      "nut": "bieu:360690",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:36069030",
+        "bieu:36069090"
+      ],
+      "cach": "TRU",
       "trich": "- - Loại khác",
       "nguon": "bieu:36069090#1",
       "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
@@ -532,10 +757,10 @@
       "cap": 6,
       "ten": "- Loại khác:",
       "laLoaiKhac": true,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Đủ điều kiện xác định là các sản phẩm còn lại của nhóm 36.06 sau khi loại trừ nhiên liệu lỏng/khí hóa lỏng nạp bật lửa <= 300 cm3 của phân nhóm 3606.10.",
-      "cauHoi": null,
+      "cauHoi": "Chú giải chi tiết nhóm 36.06 phần (I) giải thích hợp kim tự cháy (phổ biến nhất là hợp kim xeri-sắt) \"ở dạng đống hoặc ở dạng thanh hoặc thỏi nhỏ dùng trong bật lửa cơ (bật lửa dùng đá lửa)\". Khi xuống cấp 8 số dưới phân nhóm 3606.90, Biểu thuế tách hai dòng cùng cấp: 3606.90.20 ",
       "dieuKienIds": [
         "hs:bieu:3606:8101",
         "hs:bieu:360690:8101"
@@ -606,10 +831,10 @@
       "cap": 8,
       "ten": "- - Nhiên liệu rắn hoặc bán rắn, cồn rắn và các nhiên liệu được điều chế tương tự",
       "laLoaiKhac": false,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Đủ điều kiện xác định là nhiên liệu rắn hoặc bán rắn, cồn rắn và các nhiên liệu được điều chế tương tự theo Chú giải 2(a) Chương 36 và CGCT 36.06 phần (II)(B)-(C).",
-      "cauHoi": null,
+      "cauHoi": "Chú giải chi tiết nhóm 36.06 phần (I) giải thích hợp kim tự cháy (phổ biến nhất là hợp kim xeri-sắt) \"ở dạng đống hoặc ở dạng thanh hoặc thỏi nhỏ dùng trong bật lửa cơ (bật lửa dùng đá lửa)\". Khi xuống cấp 8 số dưới phân nhóm 3606.90, Biểu thuế tách hai dòng cùng cấp: 3606.90.20 ",
       "dieuKienIds": [
         "hs:bieu:3606:8101",
         "hs:bieu:360690:8101",
@@ -859,10 +1084,10 @@
       "cap": 8,
       "ten": "- - Loại khác",
       "laLoaiKhac": true,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Đủ điều kiện xác định là các sản phẩm còn lại của phân nhóm 3606.90 (như đuốc nhựa cây, chất nhóm lửa và các loại tương tự theo Chú giải 2(c) Chương 36) sau khi loại trừ 3606.90.10, 3606.90.20 và 3606.90.30.",
-      "cauHoi": null,
+      "cauHoi": "Chú giải chi tiết nhóm 36.06 phần (I) giải thích hợp kim tự cháy (phổ biến nhất là hợp kim xeri-sắt) \"ở dạng đống hoặc ở dạng thanh hoặc thỏi nhỏ dùng trong bật lửa cơ (bật lửa dùng đá lửa)\". Khi xuống cấp 8 số dưới phân nhóm 3606.90, Biểu thuế tách hai dòng cùng cấp: 3606.90.20 ",
       "dieuKienIds": [
         "hs:bieu:3606:8101",
         "hs:bieu:360690:8101",

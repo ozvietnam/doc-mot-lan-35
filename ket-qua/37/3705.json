@@ -216,7 +216,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "loai_vat_pham",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "tấm để tạo ảnh",
         "phim để tạo ảnh"
@@ -237,7 +237,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "trang_thai_xu_ly",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "đã phơi sáng và đã tráng"
       ],
@@ -270,7 +270,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "trang_thai_xu_ly",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "đã phơi sáng và đã tráng"
       ],
@@ -288,7 +288,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "cong_dung_hoac_loai_phim",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "dùng cho chụp X quang"
       ],
@@ -306,7 +306,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "cong_dung_hoac_loai_phim",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "vi phim (microfilm)"
       ],
@@ -326,7 +326,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "cong_dung_hoac_loai_phim",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "dùng để tái tạo bản in offset"
       ],
@@ -344,7 +344,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "cong_dung_hoac_loai_phim",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "dùng cho chụp X quang",
         "vi phim (microfilm)",
@@ -354,6 +354,165 @@
       "cauHoi": "Hàng hóa có thỏa điều kiện \"- Loại khác\" (loại trừ) tại bieu:37050090 không?",
       "nguon": "bieu:37050090#1",
       "trich": "- Loại khác",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:3705:8104",
+      "nut": "bieu:3705",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3705:ct:5#1",
+      "moNguonVanTay": "88b61c30c56e5caed34c4a237a7265aa428c097dbbe962b481729091272f5ae1",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3705 (theo chú giải loại trừ) không?",
+      "trich": "(a) Phim đã tráng dùng cho máy chiếu điện ảnh để tạo ra ảnh động (nhóm 37.06).",
+      "nguon": "nhom:3705:ct:5#1",
+      "vanTay": "88b61c30c56e5caed34c4a237a7265aa428c097dbbe962b481729091272f5ae1"
+    },
+    {
+      "id": "hs:bieu:3705:8105",
+      "nut": "bieu:3705",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3705:ct:6#1",
+      "moNguonVanTay": "cc16f44e5c81fb84bd35209848493bc72464f649360cc5c6c4c54846b33ab87a",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3705 (theo chú giải loại trừ) không?",
+      "trich": "(b) Phim chụp ảnh bằng giấy, bìa hoặc vật liệu dệt đã tráng (Chương 49 hoặc Phần XI)",
+      "nguon": "nhom:3705:ct:6#1",
+      "vanTay": "cc16f44e5c81fb84bd35209848493bc72464f649360cc5c6c4c54846b33ab87a"
+    },
+    {
+      "id": "hs:bieu:3705:8106",
+      "nut": "bieu:3705",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3705:ct:7#1",
+      "moNguonVanTay": "0c4d35f1923066c33f39d2bc953f18b39b8bb29f36554817b53f9ea5f8c98387",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3705 (theo chú giải loại trừ) không?",
+      "trich": "(c) Các tấm kính ảnh đã tráng dùng cho mục đích in ấn (ví dụ, offset), dùng ngay (nhóm 84.42).",
+      "nguon": "nhom:3705:ct:7#1",
+      "vanTay": "0c4d35f1923066c33f39d2bc953f18b39b8bb29f36554817b53f9ea5f8c98387"
+    },
+    {
+      "id": "hs:bieu:3705:8107",
+      "nut": "bieu:3705",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "phan:VI:cg:1:A#1",
+      "moNguonVanTay": "7f5607e85a7be0dc6f5f295094e9be82574ee20df65f77c2b7f5e2797f5ca174",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3705 (theo chú giải loại trừ) không?",
+      "trich": "(A) Các mặt hàng (trừ quặng phóng xạ) đáp ứng các mô tả trong nhóm 28.44 hoặc 28.45 phải được xếp vào các nhóm đó và không được đưa vào nhóm nào khác của Danh mục.",
+      "nguon": "phan:VI:cg:1:A#1",
+      "vanTay": "7f5607e85a7be0dc6f5f295094e9be82574ee20df65f77c2b7f5e2797f5ca174"
+    },
+    {
+      "id": "hs:bieu:3705:8108",
+      "nut": "bieu:3705",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "phan:VI:cg:1:B#1",
+      "moNguonVanTay": "e8e79adb4eec5a56764e067acda894bca3e2de5b06c68bd47280868ed43613c8",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3705 (theo chú giải loại trừ) không?",
+      "trich": "(B) Theo Chú giải mục (A) trên, các mặt hàng đáp ứng các mô tả trong nhóm 28.43, 28.46 hoặc 28.52 được xếp vào các nhóm đó và không được đưa vào nhóm nào khác của Phần này.",
+      "nguon": "phan:VI:cg:1:B#1",
+      "vanTay": "e8e79adb4eec5a56764e067acda894bca3e2de5b06c68bd47280868ed43613c8"
+    },
+    {
+      "id": "hs:bieu:3705:8109",
+      "nut": "bieu:3705",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:37:cg:1#1",
+      "moNguonVanTay": "25d5ba38bbf13b75983e03308fef8877efa6e0e40c79ffc5dbef3e4e1de75e83",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3705 (theo chú giải loại trừ) không?",
+      "trich": "1. Chương này không bao gồm các phế liệu hoặc phế thải.",
+      "nguon": "chuong:37:cg:1#1",
+      "vanTay": "25d5ba38bbf13b75983e03308fef8877efa6e0e40c79ffc5dbef3e4e1de75e83"
+    },
+    {
+      "id": "hs:bieu:3705:8110",
+      "nut": "bieu:3705",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:37:kq:8#2",
+      "moNguonVanTay": "8c483211e2c83e96431ed147476f1c024803c473016cdbb15b8556428daa19df",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3705 (theo chú giải loại trừ) không?",
+      "trich": "sau khi tráng, chúng được xếp vào Chương 49 hoặc Phần XI.",
+      "nguon": "chuong:37:kq:8#2",
+      "vanTay": "8c483211e2c83e96431ed147476f1c024803c473016cdbb15b8556428daa19df"
+    },
+    {
+      "id": "hs:bieu:3705:8111",
+      "nut": "bieu:3705",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3701:ct:13#1",
+      "moNguonVanTay": "e6f53de0b072ff019b2ce693a5759b22a007194282c25f74c02298099be8c9ce",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3705 (theo chú giải loại trừ) không?",
+      "trich": "(a) Các tấm và phim ở dạng phẳng chưa được phủ lớp chất nhạy (được phân loại theo vật liệu cấu tạo chúng).",
+      "nguon": "nhom:3701:ct:13#1",
+      "vanTay": "e6f53de0b072ff019b2ce693a5759b22a007194282c25f74c02298099be8c9ce"
+    },
+    {
+      "id": "hs:bieu:370500:8201",
+      "nut": "bieu:370500",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:37050010",
+        "bieu:37050090"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác",
+      "nguon": "bieu:37050090#1",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:370500:8202",
+      "nut": "bieu:370500",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:37050020",
+        "bieu:37050090"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác",
+      "nguon": "bieu:37050090#1",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:370500:8203",
+      "nut": "bieu:370500",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:37050030",
+        "bieu:37050090"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác",
+      "nguon": "bieu:37050090#1",
       "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
     }
   ],

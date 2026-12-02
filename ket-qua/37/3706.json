@@ -200,7 +200,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "loai_phim",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "phim dùng trong điện ảnh"
       ],
@@ -220,7 +220,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "trang_thai_xu_ly",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "đã phơi sáng và đã tráng"
       ],
@@ -267,7 +267,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "the_loai_hoac_cau_tao_phim",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "phim thời sự",
         "phim du lịch",
@@ -290,7 +290,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "the_loai_hoac_cau_tao_phim",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "phim tài liệu khác"
       ],
@@ -308,7 +308,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "the_loai_hoac_cau_tao_phim",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "chỉ có duy nhất rãnh tiếng"
       ],
@@ -326,7 +326,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "the_loai_hoac_cau_tao_phim",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "phim thời sự",
         "phim du lịch",
@@ -363,7 +363,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "the_loai_hoac_cau_tao_phim",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "phim thời sự",
         "phim du lịch",
@@ -386,7 +386,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "the_loai_hoac_cau_tao_phim",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "phim tài liệu khác"
       ],
@@ -404,7 +404,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "the_loai_hoac_cau_tao_phim",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "chỉ có duy nhất rãnh tiếng"
       ],
@@ -422,7 +422,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "the_loai_hoac_cau_tao_phim",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "phim thời sự",
         "phim du lịch",
@@ -435,6 +435,287 @@
       "cauHoi": "Hàng hóa có thỏa điều kiện \"- - Loại khác\" (loại trừ) tại bieu:37069090 không?",
       "nguon": "bieu:37069090#1",
       "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:3706:8104",
+      "nut": "bieu:3706",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "phan:VI:cg:1:A#1",
+      "moNguonVanTay": "7f5607e85a7be0dc6f5f295094e9be82574ee20df65f77c2b7f5e2797f5ca174",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3706 (theo chú giải loại trừ) không?",
+      "trich": "(A) Các mặt hàng (trừ quặng phóng xạ) đáp ứng các mô tả trong nhóm 28.44 hoặc 28.45 phải được xếp vào các nhóm đó và không được đưa vào nhóm nào khác của Danh mục.",
+      "nguon": "phan:VI:cg:1:A#1",
+      "vanTay": "7f5607e85a7be0dc6f5f295094e9be82574ee20df65f77c2b7f5e2797f5ca174"
+    },
+    {
+      "id": "hs:bieu:3706:8105",
+      "nut": "bieu:3706",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "phan:VI:cg:1:B#1",
+      "moNguonVanTay": "e8e79adb4eec5a56764e067acda894bca3e2de5b06c68bd47280868ed43613c8",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3706 (theo chú giải loại trừ) không?",
+      "trich": "(B) Theo Chú giải mục (A) trên, các mặt hàng đáp ứng các mô tả trong nhóm 28.43, 28.46 hoặc 28.52 được xếp vào các nhóm đó và không được đưa vào nhóm nào khác của Phần này.",
+      "nguon": "phan:VI:cg:1:B#1",
+      "vanTay": "e8e79adb4eec5a56764e067acda894bca3e2de5b06c68bd47280868ed43613c8"
+    },
+    {
+      "id": "hs:bieu:3706:8106",
+      "nut": "bieu:3706",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:37:cg:1#1",
+      "moNguonVanTay": "25d5ba38bbf13b75983e03308fef8877efa6e0e40c79ffc5dbef3e4e1de75e83",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3706 (theo chú giải loại trừ) không?",
+      "trich": "1. Chương này không bao gồm các phế liệu hoặc phế thải.",
+      "nguon": "chuong:37:cg:1#1",
+      "vanTay": "25d5ba38bbf13b75983e03308fef8877efa6e0e40c79ffc5dbef3e4e1de75e83"
+    },
+    {
+      "id": "hs:bieu:3706:8107",
+      "nut": "bieu:3706",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:37:kq:8#2",
+      "moNguonVanTay": "8c483211e2c83e96431ed147476f1c024803c473016cdbb15b8556428daa19df",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3706 (theo chú giải loại trừ) không?",
+      "trich": "sau khi tráng, chúng được xếp vào Chương 49 hoặc Phần XI.",
+      "nguon": "chuong:37:kq:8#2",
+      "vanTay": "8c483211e2c83e96431ed147476f1c024803c473016cdbb15b8556428daa19df"
+    },
+    {
+      "id": "hs:bieu:3706:8201",
+      "nut": "bieu:3706",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:370610",
+        "bieu:370690"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác:",
+      "nguon": "bieu:370690#1",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:37061030:8102",
+      "nut": "bieu:37061030",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc các phân nhóm cụ thể đứng trước cùng cấp (37061010) không?",
+      "trich": "- - Phim tài liệu khác",
+      "nguon": "bieu:37061030#1",
+      "vanTay": "64d6c9d679cb07f12edf7658de13968bbd0d21c00bd904ecc59fd5ea9a6cf2c3"
+    },
+    {
+      "id": "hs:bieu:370610:8201",
+      "nut": "bieu:370610",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:37061010",
+        "bieu:37061030"
+      ],
+      "cach": "TRU",
+      "trich": "- - Phim tài liệu khác",
+      "nguon": "bieu:37061030#1",
+      "vanTay": "64d6c9d679cb07f12edf7658de13968bbd0d21c00bd904ecc59fd5ea9a6cf2c3"
+    },
+    {
+      "id": "hs:bieu:37061040:8102",
+      "nut": "bieu:37061040",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc các phân nhóm cụ thể đứng trước cùng cấp (37061010, 37061030) không?",
+      "trich": "- - Loại khác, chỉ có duy nhất rãnh tiếng",
+      "nguon": "bieu:37061040#1",
+      "vanTay": "b9f8395b1d19a763822e498a358e170b691a23b4ede78e71f945229bd50d1fc2"
+    },
+    {
+      "id": "hs:bieu:370610:8202",
+      "nut": "bieu:370610",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:37061010",
+        "bieu:37061040"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác, chỉ có duy nhất rãnh tiếng",
+      "nguon": "bieu:37061040#1",
+      "vanTay": "b9f8395b1d19a763822e498a358e170b691a23b4ede78e71f945229bd50d1fc2"
+    },
+    {
+      "id": "hs:bieu:370610:8203",
+      "nut": "bieu:370610",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:37061030",
+        "bieu:37061040"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác, chỉ có duy nhất rãnh tiếng",
+      "nguon": "bieu:37061040#1",
+      "vanTay": "b9f8395b1d19a763822e498a358e170b691a23b4ede78e71f945229bd50d1fc2"
+    },
+    {
+      "id": "hs:bieu:370610:8204",
+      "nut": "bieu:370610",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:37061010",
+        "bieu:37061090"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:37061090#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:370610:8205",
+      "nut": "bieu:370610",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:37061030",
+        "bieu:37061090"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:37061090#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:370610:8206",
+      "nut": "bieu:370610",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:37061040",
+        "bieu:37061090"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:37061090#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:37069030:8102",
+      "nut": "bieu:37069030",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc các phân nhóm cụ thể đứng trước cùng cấp (37069010) không?",
+      "trich": "- - Phim tài liệu khác",
+      "nguon": "bieu:37069030#1",
+      "vanTay": "64d6c9d679cb07f12edf7658de13968bbd0d21c00bd904ecc59fd5ea9a6cf2c3"
+    },
+    {
+      "id": "hs:bieu:370690:8201",
+      "nut": "bieu:370690",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:37069010",
+        "bieu:37069030"
+      ],
+      "cach": "TRU",
+      "trich": "- - Phim tài liệu khác",
+      "nguon": "bieu:37069030#1",
+      "vanTay": "64d6c9d679cb07f12edf7658de13968bbd0d21c00bd904ecc59fd5ea9a6cf2c3"
+    },
+    {
+      "id": "hs:bieu:37069040:8102",
+      "nut": "bieu:37069040",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc các phân nhóm cụ thể đứng trước cùng cấp (37069010, 37069030) không?",
+      "trich": "- - Loại khác, chỉ có duy nhất rãnh tiếng",
+      "nguon": "bieu:37069040#1",
+      "vanTay": "b9f8395b1d19a763822e498a358e170b691a23b4ede78e71f945229bd50d1fc2"
+    },
+    {
+      "id": "hs:bieu:370690:8202",
+      "nut": "bieu:370690",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:37069010",
+        "bieu:37069040"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác, chỉ có duy nhất rãnh tiếng",
+      "nguon": "bieu:37069040#1",
+      "vanTay": "b9f8395b1d19a763822e498a358e170b691a23b4ede78e71f945229bd50d1fc2"
+    },
+    {
+      "id": "hs:bieu:370690:8203",
+      "nut": "bieu:370690",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:37069030",
+        "bieu:37069040"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác, chỉ có duy nhất rãnh tiếng",
+      "nguon": "bieu:37069040#1",
+      "vanTay": "b9f8395b1d19a763822e498a358e170b691a23b4ede78e71f945229bd50d1fc2"
+    },
+    {
+      "id": "hs:bieu:370690:8204",
+      "nut": "bieu:370690",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:37069010",
+        "bieu:37069090"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:37069090#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:370690:8205",
+      "nut": "bieu:370690",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:37069030",
+        "bieu:37069090"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:37069090#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:370690:8206",
+      "nut": "bieu:370690",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:37069040",
+        "bieu:37069090"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:37069090#1",
       "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
     }
   ],

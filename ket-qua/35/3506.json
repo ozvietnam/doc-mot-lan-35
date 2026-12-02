@@ -289,7 +289,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "ban_chat_hang_hoa",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "san_pham_phu_hop_dung_nhu_keo_hoac_chat_ket_dinh_dong_goi_ban_le_khong_qua_1kg"
       ],
@@ -323,7 +323,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "ban_chat_hang_hoa",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "keo_da_dieu_che_va_chat_ket_dinh_da_dieu_che_khac_chua_chi_tiet_noi_khac"
       ],
@@ -343,7 +343,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "quy_cach_dong_goi",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "dong_goi_ban_le_nhu_keo_hoac_chat_ket_dinh"
       ],
@@ -377,7 +377,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "quy_cach_dong_goi",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "dong_goi_ban_le_nhu_keo_hoac_chat_ket_dinh"
       ],
@@ -411,7 +411,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "quy_cach_dong_goi",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "dong_goi_ban_le_nhu_keo_hoac_chat_ket_dinh_khong_qua_1kg"
       ],
@@ -429,7 +429,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "nguyen_lieu_co_ban",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "polyme_thuoc_cac_nhom_3901_den_3913",
         "cao_su"
@@ -450,7 +450,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "dang_thuc_va_tinh_chat_quang_hoc",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "chat_ket_dinh_dang_free_film_trong_suot_quang_hoc",
         "chat_ket_dinh_dang_long_co_the_dong_ran_trong_suot_quang_hoc"
@@ -471,7 +471,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "cong_dung",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "chi_su_dung_hoac_su_dung_chu_yeu_de_san_xuat_man_hinh_det_hoac_man_hinh_cam_ung"
       ],
@@ -491,7 +491,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "chuyen_dung_man_hinh_quang_hoc",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "free_film_hoac_long_dong_ran_trong_suot_quang_hoc_san_xuat_man_hinh_det_hoac_cam_ung"
       ],
@@ -509,7 +509,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "nguyen_lieu_co_ban",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "polyme_thuoc_cac_nhom_3901_den_3913",
         "cao_su"
@@ -530,7 +530,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "nguyen_lieu_co_ban",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "polyme_thuoc_cac_nhom_3901_den_3913",
         "cao_su"
@@ -542,6 +542,240 @@
       "trich": "- - Loại khác",
       "nguon": "bieu:35069900#1",
       "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:3506:8104",
+      "nut": "bieu:3506",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3506:ct:12#1",
+      "moNguonVanTay": "5cbf40003abee61e7d4af3f3f1bca10a41f2e9a84a3d8045959f64f1d1865787",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3506 (theo chú giải loại trừ) không?",
+      "trich": "Trừ khi chúng phù hợp với điều khoản của phần (A) ở trên, nhóm này loại trừ các sản phẩm thuộc một nhóm cụ thể hơn trong Danh mục hàng hóa, ví dụ:",
+      "nguon": "nhom:3506:ct:12#1",
+      "vanTay": "5cbf40003abee61e7d4af3f3f1bca10a41f2e9a84a3d8045959f64f1d1865787"
+    },
+    {
+      "id": "hs:bieu:3506:8105",
+      "nut": "bieu:3506",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3506:ct:14#1",
+      "moNguonVanTay": "02959e9896f2b59a4108c4ebde4bd2c63067b4a683a3e022c64e5c64fbcb1f5f",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3506 (theo chú giải loại trừ) không?",
+      "trich": "(b) Các sản phẩm khác, có thể được dùng như keo hoặc các chất kết dính khác hoặc trực tiếp hoặc sau khi xử lý, ví dụ, nhựa bẫy chim (nhóm 13.02), silicate, không trộn (nhóm 28.39), caseinat canxi (nhóm 35.01), dextrin (nhóm 35.05), chất phân tán hay hòa tan của polyme thuộc các nhóm từ 39.01 đến 39.13 (Chương 39 hoặc nhóm 32.08) và chất phân tán hay hòa tan của cao su (Chương 40).",
+      "nguon": "nhom:3506:ct:14#1",
+      "vanTay": "02959e9896f2b59a4108c4ebde4bd2c63067b4a683a3e022c64e5c64fbcb1f5f"
+    },
+    {
+      "id": "hs:bieu:3506:8106",
+      "nut": "bieu:3506",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3506:ct:16#1",
+      "moNguonVanTay": "6f3e0cd20f8e88663fa0840268e6601a8d49ad9750c9c4efd2c261bfcc2a80a6",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3506 (theo chú giải loại trừ) không?",
+      "trich": "Nhóm này không bao gồm chất làm bóng và chất xử lý hoàn tất vải đã được điều chế dùng cho ngành dệt, vv...(nhóm 38.09) hoặc chất đúc lõi cáp điện (nhóm 38.24); ",
+      "nguon": "nhom:3506:ct:16#1",
+      "vanTay": "6f3e0cd20f8e88663fa0840268e6601a8d49ad9750c9c4efd2c261bfcc2a80a6"
+    },
+    {
+      "id": "hs:bieu:3506:8107",
+      "nut": "bieu:3506",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3506:ct:17#1",
+      "moNguonVanTay": "2c2857202f634dd14effb0b444ad490a857f4079a0f15dd390eced500771c131",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3506 (theo chú giải loại trừ) không?",
+      "trich": "Nhóm này cũng không bao gồm các sản phẩm có đặc tính của ma tít, chất bồi, vv... thuộc nhóm 32.14.",
+      "nguon": "nhom:3506:ct:17#1",
+      "vanTay": "2c2857202f634dd14effb0b444ad490a857f4079a0f15dd390eced500771c131"
+    },
+    {
+      "id": "hs:bieu:3506:8108",
+      "nut": "bieu:3506",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "phan:VI:cg:1:A#1",
+      "moNguonVanTay": "7f5607e85a7be0dc6f5f295094e9be82574ee20df65f77c2b7f5e2797f5ca174",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3506 (theo chú giải loại trừ) không?",
+      "trich": "(A) Các mặt hàng (trừ quặng phóng xạ) đáp ứng các mô tả trong nhóm 28.44 hoặc 28.45 phải được xếp vào các nhóm đó và không được đưa vào nhóm nào khác của Danh mục.",
+      "nguon": "phan:VI:cg:1:A#1",
+      "vanTay": "7f5607e85a7be0dc6f5f295094e9be82574ee20df65f77c2b7f5e2797f5ca174"
+    },
+    {
+      "id": "hs:bieu:3506:8109",
+      "nut": "bieu:3506",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "phan:VI:cg:1:B#1",
+      "moNguonVanTay": "e8e79adb4eec5a56764e067acda894bca3e2de5b06c68bd47280868ed43613c8",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3506 (theo chú giải loại trừ) không?",
+      "trich": "(B) Theo Chú giải mục (A) trên, các mặt hàng đáp ứng các mô tả trong nhóm 28.43, 28.46 hoặc 28.52 được xếp vào các nhóm đó và không được đưa vào nhóm nào khác của Phần này.",
+      "nguon": "phan:VI:cg:1:B#1",
+      "vanTay": "e8e79adb4eec5a56764e067acda894bca3e2de5b06c68bd47280868ed43613c8"
+    },
+    {
+      "id": "hs:bieu:3506:8110",
+      "nut": "bieu:3506",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:35:cg:1#1",
+      "moNguonVanTay": "3cfa8c9291bd8ad3448adf4f926fbf01ca2aeba372e1cfed9690eed12b69362a",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3506 (theo chú giải loại trừ) không?",
+      "trich": "1. Chương này không bao gồm:",
+      "nguon": "chuong:35:cg:1#1",
+      "vanTay": "3cfa8c9291bd8ad3448adf4f926fbf01ca2aeba372e1cfed9690eed12b69362a"
+    },
+    {
+      "id": "hs:bieu:3506:8111",
+      "nut": "bieu:3506",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:35:cg:1:b#1",
+      "moNguonVanTay": "88286c3db9e307410cd4ed903538de283eff791c208d87c9f43f9f3efce48f8a",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3506 (theo chú giải loại trừ) không?",
+      "trich": "(b) Các phần phân đoạn của máu (trừ albumin máu chưa điều chế dùng cho phòng bệnh hoặc chữa bệnh), thuốc hoặc các sản phẩm khác thuộc Chương 30;",
+      "nguon": "chuong:35:cg:1:b#1",
+      "vanTay": "88286c3db9e307410cd4ed903538de283eff791c208d87c9f43f9f3efce48f8a"
+    },
+    {
+      "id": "hs:bieu:3506:8112",
+      "nut": "bieu:3506",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:35:cg:1:c#1",
+      "moNguonVanTay": "d4d0ec261812073639d2454d0c8158db962c64ed4531f2a150dd1523734bfed5",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3506 (theo chú giải loại trừ) không?",
+      "trich": "(c) Các chế phẩm chứa enzym dùng trong quá trình tiền thuộc da (nhóm 32.02);",
+      "nguon": "chuong:35:cg:1:c#1",
+      "vanTay": "d4d0ec261812073639d2454d0c8158db962c64ed4531f2a150dd1523734bfed5"
+    },
+    {
+      "id": "hs:bieu:3506:8113",
+      "nut": "bieu:3506",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:35:cg:1:d#1",
+      "moNguonVanTay": "d4b472ba6ebb72c8f79fa4776ecd0710fefdd9bc4e6b8e9c961233c23f6479d1",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3506 (theo chú giải loại trừ) không?",
+      "trich": "(d) Các chế phẩm có chứa enzym dùng để ngâm hoặc giặt, rửa hoặc các sản phẩm khác thuộc Chương 34;",
+      "nguon": "chuong:35:cg:1:d#1",
+      "vanTay": "d4b472ba6ebb72c8f79fa4776ecd0710fefdd9bc4e6b8e9c961233c23f6479d1"
+    },
+    {
+      "id": "hs:bieu:3506:8114",
+      "nut": "bieu:3506",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:35:cg:1:e#1",
+      "moNguonVanTay": "8de328710db61663d264b14f6b59d174d0b51f152a499b62532a65fd663c77db",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3506 (theo chú giải loại trừ) không?",
+      "trich": "(e) Các loại protein đã làm cứng (nhóm 39.13); ",
+      "nguon": "chuong:35:cg:1:e#1",
+      "vanTay": "8de328710db61663d264b14f6b59d174d0b51f152a499b62532a65fd663c77db"
+    },
+    {
+      "id": "hs:bieu:3506:8115",
+      "nut": "bieu:3506",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:35:cg:1:f#1",
+      "moNguonVanTay": "294e934e01b7b76ced1f39c9877e52f3b6d38332738f7c12324f9380c3ab2eaa",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3506 (theo chú giải loại trừ) không?",
+      "trich": "(f) Các sản phẩm gelatin thuộc ngành công nghiệp in (Chương 49).",
+      "nguon": "chuong:35:cg:1:f#1",
+      "vanTay": "294e934e01b7b76ced1f39c9877e52f3b6d38332738f7c12324f9380c3ab2eaa"
+    },
+    {
+      "id": "hs:bieu:3506:8116",
+      "nut": "bieu:3506",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:35:cg:2#1",
+      "moNguonVanTay": "56cd7324068ecd86f0bbaef1de3b15a748f87470e2a27ca069c08d9693bfac3f",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3506 (theo chú giải loại trừ) không?",
+      "trich": "2. Theo mục đích của nhóm 35.05, khái niệm \"dextrin\" chỉ các sản phẩm tinh bột đã phân giải với hàm lượng đường khử, tính theo hàm lượng chất khô dextroza, không quá 10%.\n",
+      "nguon": "chuong:35:cg:2#1",
+      "vanTay": "56cd7324068ecd86f0bbaef1de3b15a748f87470e2a27ca069c08d9693bfac3f"
+    },
+    {
+      "id": "hs:bieu:3506:8201",
+      "nut": "bieu:3506",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:350610",
+        "bieu:35069"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác:",
+      "nguon": "bieu:35069#1",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:35069:8201",
+      "nut": "bieu:35069",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:350691",
+        "bieu:350699"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:350699#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:350691:8201",
+      "nut": "bieu:350691",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:35069110",
+        "bieu:35069190"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:35069190#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
     }
   ],
   "ma6": [
@@ -551,10 +785,10 @@
       "cap": 6,
       "ten": "- Các sản phẩm phù hợp dùng như keo hoặc như các chất kết dính, đã đóng gói để bán lẻ như keo hoặc như các chất kết dính, khối lượng tịnh không quá 1kg",
       "laLoaiKhac": false,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Đủ điều kiện xác định là các sản phẩm phù hợp dùng như keo hoặc như các chất kết dính, đã đóng gói để bán lẻ như keo hoặc như các chất kết dính với khối lượng tịnh không quá 1 kg (theo Chú giải 2 Phần VI được ưu tiên xếp vào đây bất kể thành phần nguyên liệu).",
-      "cauHoi": null,
+      "cauHoi": "Trong câu chú giải loại trừ nhom:3506:ct:16#1, bản dịch tiếng Việt ghi \"hoặc chất đúc lõi cáp điện (nhóm 38.24)\" (nguyên bản tiếng Anh WCO EN là \"foundry core binders (heading 38.24)\", tức là chất gắn dùng cho lõi đúc kim loại được định danh ngay trong tên nhóm 38.24). Khi áp dụn",
       "dieuKienIds": [
         "hs:bieu:3506:8101",
         "hs:bieu:3506:8102",
@@ -680,10 +914,10 @@
       "cap": 6,
       "ten": "- - Loại khác",
       "laLoaiKhac": true,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Đủ điều kiện xác định là keo đã điều chế và chất kết dính đã điều chế khác chưa được chi tiết ở nơi khác (như keo gluten/keo Vienna, keo từ xử lý hóa học gôm tự nhiên, chất kết dính có thành phần cơ bản là silicat...) sau khi loại trừ 3506.10 (đóng gói bán lẻ <= 1 kg) và 3506.91 (làm từ polyme 39.01-39.13 hoặc cao su).",
-      "cauHoi": null,
+      "cauHoi": "Trong câu chú giải loại trừ nhom:3506:ct:16#1, bản dịch tiếng Việt ghi \"hoặc chất đúc lõi cáp điện (nhóm 38.24)\" (nguyên bản tiếng Anh WCO EN là \"foundry core binders (heading 38.24)\", tức là chất gắn dùng cho lõi đúc kim loại được định danh ngay trong tên nhóm 38.24). Khi áp dụn",
       "dieuKienIds": [
         "hs:bieu:3506:8103",
         "hs:bieu:35069:8101",
@@ -751,10 +985,10 @@
       "cap": 8,
       "ten": "- Các sản phẩm phù hợp dùng như keo hoặc như các chất kết dính, đã đóng gói để bán lẻ như keo hoặc như các chất kết dính, khối lượng tịnh không quá 1kg",
       "laLoaiKhac": false,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Phân nhóm 3506.10 chỉ có một mã 8 số duy nhất 3506.10.00, đủ điều kiện chốt khi hàng hóa là sản phẩm phù hợp dùng như keo hoặc như các chất kết dính, đã đóng gói để bán lẻ như keo hoặc như các chất kết dính với khối lượng tịnh không quá 1 kg.",
-      "cauHoi": null,
+      "cauHoi": "Trong câu chú giải loại trừ nhom:3506:ct:16#1, bản dịch tiếng Việt ghi \"hoặc chất đúc lõi cáp điện (nhóm 38.24)\" (nguyên bản tiếng Anh WCO EN là \"foundry core binders (heading 38.24)\", tức là chất gắn dùng cho lõi đúc kim loại được định danh ngay trong tên nhóm 38.24). Khi áp dụn",
       "dieuKienIds": [
         "hs:bieu:3506:8101",
         "hs:bieu:3506:8102",
@@ -778,10 +1012,10 @@
       "cap": 8,
       "ten": "- - - Chất kết dính dạng free-film trong suốt quang học và chất kết dính dạng lỏng có thể đóng rắn trong suốt quang học chỉ được sử dụng hoặc được sử dụng chủ yếu để sản xuất màn hình dẹt hoặc màn hình cảm ứng (SEN)",
       "laLoaiKhac": false,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Đủ điều kiện xác định theo lời văn mã và chú giải SEN là chất kết dính dạng free-film trong suốt quang học (trên chất nền gỡ bỏ) hoặc chất kết dính dạng lỏng có thể đóng rắn trong suốt quang học (đóng rắn bằng tia UV hoặc nhiệt) làm từ polyme nhóm 39.01-39.13 hoặc cao su, chỉ được sử dụng hoặc sử dụng chủ yếu để sản xuất màn hình dẹt hoặc màn hình cảm ứng.",
-      "cauHoi": null,
+      "cauHoi": "Chú giải chi tiết nhóm 35.06 mục (B)(4) quy định các chế phẩm chất dính từ polyme nhóm 39.01 đến 39.13 thuộc nhóm 35.06 khi ngoài các chất được phép thêm vào Chương 39 (chất độn, chất hóa dẻo, dung môi, thuốc màu...) còn có chứa chất phụ gia khác không thuộc Chương 39 (như sáp, e",
       "dieuKienIds": [
         "hs:bieu:3506:8103",
         "hs:bieu:35069:8101",
@@ -880,10 +1114,10 @@
       "cap": 8,
       "ten": "- - Loại khác",
       "laLoaiKhac": true,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Phân nhóm 3506.99 chỉ có một mã 8 số duy nhất 3506.99.00, đủ điều kiện chốt cho các loại keo và chất kết dính đã điều chế khác (không đóng gói bán lẻ <= 1 kg và không làm từ polyme nhóm 39.01-39.13 hoặc cao su) như keo gluten/keo Vienna, keo từ xử lý hóa học gôm tự nhiên, chất kết dính có thành phần cơ bản là silicat.",
-      "cauHoi": null,
+      "cauHoi": "Trong câu chú giải loại trừ nhom:3506:ct:16#1, bản dịch tiếng Việt ghi \"hoặc chất đúc lõi cáp điện (nhóm 38.24)\" (nguyên bản tiếng Anh WCO EN là \"foundry core binders (heading 38.24)\", tức là chất gắn dùng cho lõi đúc kim loại được định danh ngay trong tên nhóm 38.24). Khi áp dụn",
       "dieuKienIds": [
         "hs:bieu:3506:8103",
         "hs:bieu:35069:8101",

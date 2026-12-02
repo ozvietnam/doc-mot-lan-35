@@ -411,7 +411,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "ban_chat_hang_hoa",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "albumin_trung",
         "albumin_sua",
@@ -435,7 +435,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "ban_chat_hang_hoa",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "chat_co_dac_hai_hoac_nhieu_whey_protein"
       ],
@@ -469,7 +469,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "ban_chat_hang_hoa",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "albumin_trung"
       ],
@@ -541,7 +541,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "ban_chat_hang_hoa",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "albumin_sua",
         "chat_co_dac_hai_hoac_nhieu_whey_protein"
@@ -562,7 +562,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "ban_chat_hang_hoa",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "albumin_sua",
         "chat_co_dac_hai_hoac_nhieu_whey_protein"
@@ -583,7 +583,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "ban_chat_hang_hoa",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "albumin_trung",
         "albumin_sua",
@@ -605,7 +605,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "ban_chat_hang_hoa",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "albumin_trung",
         "albumin_sua",
@@ -618,6 +618,240 @@
       "trich": "- Loại khác",
       "nguon": "bieu:35029000#1",
       "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:3502:8104",
+      "nut": "bieu:3502",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3502:ct:2#3",
+      "moNguonVanTay": "1ea9fedec4ad4fae1bbcb6357abfedf3abc18d3952ec9960cc82c3af5c5362b7",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3502 (theo chú giải loại trừ) không?",
+      "trich": "Những whey protein cô đặc chứa whey protein từ 80% trở xuống tính theo trọng lượng ở thể khô, được phân loại vào nhóm 04.04.",
+      "nguon": "nhom:3502:ct:2#3",
+      "vanTay": "1ea9fedec4ad4fae1bbcb6357abfedf3abc18d3952ec9960cc82c3af5c5362b7"
+    },
+    {
+      "id": "hs:bieu:3502:8105",
+      "nut": "bieu:3502",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3502:ct:6#1",
+      "moNguonVanTay": "c0b64b1ae557adde510f3588aa55dbe65eea20eba4542f705fe14d8e5bb38ba0",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3502 (theo chú giải loại trừ) không?",
+      "trich": "Nhóm này cũng loại trừ:",
+      "nguon": "nhom:3502:ct:6#1",
+      "vanTay": "c0b64b1ae557adde510f3588aa55dbe65eea20eba4542f705fe14d8e5bb38ba0"
+    },
+    {
+      "id": "hs:bieu:3502:8106",
+      "nut": "bieu:3502",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3502:ct:8#1",
+      "moNguonVanTay": "d85412e726f571fa9892904d3f6c5e758f5c0837e1cd2abade6b950d6cde80fb",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3502 (theo chú giải loại trừ) không?",
+      "trich": "(b) Các muối albumin kim loại quý (nhóm 28.43) hoặc các muối albumin của các nhóm từ 28.44 đến 28.46 và 28.52.",
+      "nguon": "nhom:3502:ct:8#1",
+      "vanTay": "d85412e726f571fa9892904d3f6c5e758f5c0837e1cd2abade6b950d6cde80fb"
+    },
+    {
+      "id": "hs:bieu:3502:8107",
+      "nut": "bieu:3502",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3502:ct:9#1",
+      "moNguonVanTay": "89a0827e15c5bcf6a786d5770b787e1f61651c8de94cc6585cf1cf1c4306c790",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3502 (theo chú giải loại trừ) không?",
+      "trich": "(c) Albumin máu đã điều chế dùng cho việc phòng bệnh và chữa bệnh và huyết thanh cho người (Chương 30).",
+      "nguon": "nhom:3502:ct:9#1",
+      "vanTay": "89a0827e15c5bcf6a786d5770b787e1f61651c8de94cc6585cf1cf1c4306c790"
+    },
+    {
+      "id": "hs:bieu:3502:8108",
+      "nut": "bieu:3502",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "phan:VI:cg:1:A#1",
+      "moNguonVanTay": "7f5607e85a7be0dc6f5f295094e9be82574ee20df65f77c2b7f5e2797f5ca174",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3502 (theo chú giải loại trừ) không?",
+      "trich": "(A) Các mặt hàng (trừ quặng phóng xạ) đáp ứng các mô tả trong nhóm 28.44 hoặc 28.45 phải được xếp vào các nhóm đó và không được đưa vào nhóm nào khác của Danh mục.",
+      "nguon": "phan:VI:cg:1:A#1",
+      "vanTay": "7f5607e85a7be0dc6f5f295094e9be82574ee20df65f77c2b7f5e2797f5ca174"
+    },
+    {
+      "id": "hs:bieu:3502:8109",
+      "nut": "bieu:3502",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "phan:VI:cg:1:B#1",
+      "moNguonVanTay": "e8e79adb4eec5a56764e067acda894bca3e2de5b06c68bd47280868ed43613c8",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3502 (theo chú giải loại trừ) không?",
+      "trich": "(B) Theo Chú giải mục (A) trên, các mặt hàng đáp ứng các mô tả trong nhóm 28.43, 28.46 hoặc 28.52 được xếp vào các nhóm đó và không được đưa vào nhóm nào khác của Phần này.",
+      "nguon": "phan:VI:cg:1:B#1",
+      "vanTay": "e8e79adb4eec5a56764e067acda894bca3e2de5b06c68bd47280868ed43613c8"
+    },
+    {
+      "id": "hs:bieu:3502:8110",
+      "nut": "bieu:3502",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:35:cg:1#1",
+      "moNguonVanTay": "3cfa8c9291bd8ad3448adf4f926fbf01ca2aeba372e1cfed9690eed12b69362a",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3502 (theo chú giải loại trừ) không?",
+      "trich": "1. Chương này không bao gồm:",
+      "nguon": "chuong:35:cg:1#1",
+      "vanTay": "3cfa8c9291bd8ad3448adf4f926fbf01ca2aeba372e1cfed9690eed12b69362a"
+    },
+    {
+      "id": "hs:bieu:3502:8111",
+      "nut": "bieu:3502",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:35:cg:1:b#1",
+      "moNguonVanTay": "88286c3db9e307410cd4ed903538de283eff791c208d87c9f43f9f3efce48f8a",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3502 (theo chú giải loại trừ) không?",
+      "trich": "(b) Các phần phân đoạn của máu (trừ albumin máu chưa điều chế dùng cho phòng bệnh hoặc chữa bệnh), thuốc hoặc các sản phẩm khác thuộc Chương 30;",
+      "nguon": "chuong:35:cg:1:b#1",
+      "vanTay": "88286c3db9e307410cd4ed903538de283eff791c208d87c9f43f9f3efce48f8a"
+    },
+    {
+      "id": "hs:bieu:3502:8112",
+      "nut": "bieu:3502",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:35:cg:1:c#1",
+      "moNguonVanTay": "d4d0ec261812073639d2454d0c8158db962c64ed4531f2a150dd1523734bfed5",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3502 (theo chú giải loại trừ) không?",
+      "trich": "(c) Các chế phẩm chứa enzym dùng trong quá trình tiền thuộc da (nhóm 32.02);",
+      "nguon": "chuong:35:cg:1:c#1",
+      "vanTay": "d4d0ec261812073639d2454d0c8158db962c64ed4531f2a150dd1523734bfed5"
+    },
+    {
+      "id": "hs:bieu:3502:8113",
+      "nut": "bieu:3502",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:35:cg:1:d#1",
+      "moNguonVanTay": "d4b472ba6ebb72c8f79fa4776ecd0710fefdd9bc4e6b8e9c961233c23f6479d1",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3502 (theo chú giải loại trừ) không?",
+      "trich": "(d) Các chế phẩm có chứa enzym dùng để ngâm hoặc giặt, rửa hoặc các sản phẩm khác thuộc Chương 34;",
+      "nguon": "chuong:35:cg:1:d#1",
+      "vanTay": "d4b472ba6ebb72c8f79fa4776ecd0710fefdd9bc4e6b8e9c961233c23f6479d1"
+    },
+    {
+      "id": "hs:bieu:3502:8114",
+      "nut": "bieu:3502",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:35:cg:1:e#1",
+      "moNguonVanTay": "8de328710db61663d264b14f6b59d174d0b51f152a499b62532a65fd663c77db",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3502 (theo chú giải loại trừ) không?",
+      "trich": "(e) Các loại protein đã làm cứng (nhóm 39.13); ",
+      "nguon": "chuong:35:cg:1:e#1",
+      "vanTay": "8de328710db61663d264b14f6b59d174d0b51f152a499b62532a65fd663c77db"
+    },
+    {
+      "id": "hs:bieu:3502:8115",
+      "nut": "bieu:3502",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:35:cg:1:f#1",
+      "moNguonVanTay": "294e934e01b7b76ced1f39c9877e52f3b6d38332738f7c12324f9380c3ab2eaa",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3502 (theo chú giải loại trừ) không?",
+      "trich": "(f) Các sản phẩm gelatin thuộc ngành công nghiệp in (Chương 49).",
+      "nguon": "chuong:35:cg:1:f#1",
+      "vanTay": "294e934e01b7b76ced1f39c9877e52f3b6d38332738f7c12324f9380c3ab2eaa"
+    },
+    {
+      "id": "hs:bieu:3502:8116",
+      "nut": "bieu:3502",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:35:cg:2#1",
+      "moNguonVanTay": "56cd7324068ecd86f0bbaef1de3b15a748f87470e2a27ca069c08d9693bfac3f",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3502 (theo chú giải loại trừ) không?",
+      "trich": "2. Theo mục đích của nhóm 35.05, khái niệm \"dextrin\" chỉ các sản phẩm tinh bột đã phân giải với hàm lượng đường khử, tính theo hàm lượng chất khô dextroza, không quá 10%.\n",
+      "nguon": "chuong:35:cg:2#1",
+      "vanTay": "56cd7324068ecd86f0bbaef1de3b15a748f87470e2a27ca069c08d9693bfac3f"
+    },
+    {
+      "id": "hs:bieu:3502:8201",
+      "nut": "bieu:3502",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:35021",
+        "bieu:350290"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác",
+      "nguon": "bieu:350290#1",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:3502:8202",
+      "nut": "bieu:3502",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:350220",
+        "bieu:350290"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác",
+      "nguon": "bieu:350290#1",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:35021:8201",
+      "nut": "bieu:35021",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:350211",
+        "bieu:350219"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:350219#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
     }
   ],
   "ma6": [

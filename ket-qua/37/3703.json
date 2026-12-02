@@ -276,7 +276,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "vat_lieu_nen",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "giấy",
         "bìa",
@@ -326,7 +326,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "dang_trinh_bay",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "ở dạng cuộn"
       ],
@@ -399,7 +399,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "loai_anh",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "ảnh màu (đa màu)"
       ],
@@ -430,7 +430,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "loai_anh",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "ảnh màu (đa màu)"
       ],
@@ -461,7 +461,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "loai_anh",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "ảnh màu (đa màu)"
       ],
@@ -492,7 +492,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "loai_anh",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "ảnh màu (đa màu)"
       ],
@@ -501,6 +501,163 @@
       "nguon": "bieu:370320#1",
       "trich": "- Loại khác, dùng cho ảnh màu (đa màu)",
       "vanTay": "70b1731ac4614ce7f1a4417628d95e52e76bcb0463ba3d3e353b3b8d2d709d68"
+    },
+    {
+      "id": "hs:bieu:3703:8104",
+      "nut": "bieu:3703",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3703:ct:8#1",
+      "moNguonVanTay": "fc6f1c43416027ee3eb952e69a69bfbd84792cae028adc79143dda2291bbb96c",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3703 (theo chú giải loại trừ) không?",
+      "trich": "(b) Phim chụp ảnh bằng giấy, bìa hoặc vật liệu dệt đã phơi sáng nhưng chưa tráng (nhóm 37.04).",
+      "nguon": "nhom:3703:ct:8#1",
+      "vanTay": "fc6f1c43416027ee3eb952e69a69bfbd84792cae028adc79143dda2291bbb96c"
+    },
+    {
+      "id": "hs:bieu:3703:8105",
+      "nut": "bieu:3703",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3703:ct:9#1",
+      "moNguonVanTay": "2f30860caf9f646c4f91899bc31059a65828c01fbcfba473810b57757f522d0c",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3703 (theo chú giải loại trừ) không?",
+      "trich": "(c) Giấy, bìa hoặc vật liệu dệt đã xử lý nhưng chưa được phủ lớp chất nhạy, ví dụ, giấy được phủ lớp albumin, gelatin, sunphat bari, ôxit kẽm, vv... (Chương 48 hoặc Phần XI)",
+      "nguon": "nhom:3703:ct:9#1",
+      "vanTay": "2f30860caf9f646c4f91899bc31059a65828c01fbcfba473810b57757f522d0c"
+    },
+    {
+      "id": "hs:bieu:3703:8106",
+      "nut": "bieu:3703",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3703:ct:10#1",
+      "moNguonVanTay": "38a8b483f5ff45386556d931af4f1877a1bd6f5685f4112f49b3514b088800c5",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3703 (theo chú giải loại trừ) không?",
+      "trich": "(d) Phim chụp ảnh bằng giấy, bìa hoặc vật liệu dệt đã tráng (Chương 49 hoặc Phần XI)",
+      "nguon": "nhom:3703:ct:10#1",
+      "vanTay": "38a8b483f5ff45386556d931af4f1877a1bd6f5685f4112f49b3514b088800c5"
+    },
+    {
+      "id": "hs:bieu:3703:8107",
+      "nut": "bieu:3703",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "phan:VI:cg:1:A#1",
+      "moNguonVanTay": "7f5607e85a7be0dc6f5f295094e9be82574ee20df65f77c2b7f5e2797f5ca174",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3703 (theo chú giải loại trừ) không?",
+      "trich": "(A) Các mặt hàng (trừ quặng phóng xạ) đáp ứng các mô tả trong nhóm 28.44 hoặc 28.45 phải được xếp vào các nhóm đó và không được đưa vào nhóm nào khác của Danh mục.",
+      "nguon": "phan:VI:cg:1:A#1",
+      "vanTay": "7f5607e85a7be0dc6f5f295094e9be82574ee20df65f77c2b7f5e2797f5ca174"
+    },
+    {
+      "id": "hs:bieu:3703:8108",
+      "nut": "bieu:3703",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "phan:VI:cg:1:B#1",
+      "moNguonVanTay": "e8e79adb4eec5a56764e067acda894bca3e2de5b06c68bd47280868ed43613c8",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3703 (theo chú giải loại trừ) không?",
+      "trich": "(B) Theo Chú giải mục (A) trên, các mặt hàng đáp ứng các mô tả trong nhóm 28.43, 28.46 hoặc 28.52 được xếp vào các nhóm đó và không được đưa vào nhóm nào khác của Phần này.",
+      "nguon": "phan:VI:cg:1:B#1",
+      "vanTay": "e8e79adb4eec5a56764e067acda894bca3e2de5b06c68bd47280868ed43613c8"
+    },
+    {
+      "id": "hs:bieu:3703:8109",
+      "nut": "bieu:3703",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:37:cg:1#1",
+      "moNguonVanTay": "25d5ba38bbf13b75983e03308fef8877efa6e0e40c79ffc5dbef3e4e1de75e83",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3703 (theo chú giải loại trừ) không?",
+      "trich": "1. Chương này không bao gồm các phế liệu hoặc phế thải.",
+      "nguon": "chuong:37:cg:1#1",
+      "vanTay": "25d5ba38bbf13b75983e03308fef8877efa6e0e40c79ffc5dbef3e4e1de75e83"
+    },
+    {
+      "id": "hs:bieu:3703:8110",
+      "nut": "bieu:3703",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:37:kq:8#2",
+      "moNguonVanTay": "8c483211e2c83e96431ed147476f1c024803c473016cdbb15b8556428daa19df",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3703 (theo chú giải loại trừ) không?",
+      "trich": "sau khi tráng, chúng được xếp vào Chương 49 hoặc Phần XI.",
+      "nguon": "chuong:37:kq:8#2",
+      "vanTay": "8c483211e2c83e96431ed147476f1c024803c473016cdbb15b8556428daa19df"
+    },
+    {
+      "id": "hs:bieu:3703:8201",
+      "nut": "bieu:3703",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:370310",
+        "bieu:370320"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác, dùng cho ảnh màu (đa màu)",
+      "nguon": "bieu:370320#1",
+      "vanTay": "70b1731ac4614ce7f1a4417628d95e52e76bcb0463ba3d3e353b3b8d2d709d68"
+    },
+    {
+      "id": "hs:bieu:3703:8202",
+      "nut": "bieu:3703",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:370310",
+        "bieu:370390"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác",
+      "nguon": "bieu:370390#1",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:3703:8203",
+      "nut": "bieu:3703",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:370320",
+        "bieu:370390"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác",
+      "nguon": "bieu:370390#1",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:370310:8201",
+      "nut": "bieu:370310",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:37031010",
+        "bieu:37031090"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:37031090#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
     }
   ],
   "ma6": [

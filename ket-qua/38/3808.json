@@ -971,7 +971,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Thuốc trừ côn trùng, thuốc diệt loài gặm nhấm, thuốc trừ nấm, thuốc diệt cỏ, thuốc chống nẩy mầm và thuốc điều hòa sinh trưởng cây trồng, thuốc khử trùng và các sản phẩm tương tự, được làm thành dạng nhất định hoặc đóng gói để bán lẻ hoặc như các chế phẩm hoặc sản phẩm (ví dụ, băng, bấc và nến đã xử lý lưu huỳnh và giấy bẫy ruồi)"
       ],
@@ -989,7 +989,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3808",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hàng hóa đã nêu trong Chú giải phân nhóm 1 của Chương này"
       ],
@@ -1023,7 +1023,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38085",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "DDT (ISO) (clofenotane (INN)), đã đóng gói với khối lượng tịnh không quá 300 g"
       ],
@@ -1041,7 +1041,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380852",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Thuốc bảo quản gỗ, là chế phẩm chứa chất trừ côn trùng hoặc trừ nấm, trừ chất phủ bề mặt"
       ],
@@ -1059,7 +1059,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380852",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Thuốc trừ nấm và thuốc trừ côn trùng dạng bình xịt"
       ],
@@ -1077,7 +1077,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380852",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Thuốc bảo quản gỗ, là chế phẩm chứa chất trừ côn trùng hoặc trừ nấm, trừ chất phủ bề mặt"
       ],
@@ -1095,7 +1095,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380852",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Thuốc trừ nấm và thuốc trừ côn trùng dạng bình xịt"
       ],
@@ -1127,7 +1127,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38085",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "DDT (ISO) (clofenotane (INN)), đã đóng gói với khối lượng tịnh không quá 300 g"
       ],
@@ -1145,7 +1145,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380859",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Thuốc trừ côn trùng"
       ],
@@ -1163,7 +1163,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3808591",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dạng bình xịt"
       ],
@@ -1181,7 +1181,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3808591",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dạng bình xịt"
       ],
@@ -1199,7 +1199,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380859",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Thuốc trừ nấm"
       ],
@@ -1217,7 +1217,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3808592",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dạng bình xịt"
       ],
@@ -1235,7 +1235,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3808592",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dạng bình xịt"
       ],
@@ -1253,7 +1253,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380859",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Thuốc diệt cỏ"
       ],
@@ -1271,7 +1271,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3808593",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dạng bình xịt"
       ],
@@ -1289,7 +1289,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3808593",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dạng bình xịt"
       ],
@@ -1307,7 +1307,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380859",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Thuốc chống nảy mầm"
       ],
@@ -1325,7 +1325,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380859",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Thuốc điều hòa sinh trưởng cây trồng"
       ],
@@ -1343,7 +1343,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380859",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Thuốc khử trùng (Disinfectants)"
       ],
@@ -1361,7 +1361,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380859",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Thuốc trừ côn trùng"
       ],
@@ -1379,7 +1379,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380859",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Thuốc trừ nấm"
       ],
@@ -1397,7 +1397,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380859",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Thuốc diệt cỏ"
       ],
@@ -1415,7 +1415,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380859",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Thuốc chống nảy mầm"
       ],
@@ -1433,7 +1433,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380859",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Thuốc điều hòa sinh trưởng cây trồng"
       ],
@@ -1451,7 +1451,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380859",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Thuốc khử trùng (Disinfectants)"
       ],
@@ -1469,7 +1469,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3808599",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Thuốc bảo quản gỗ, là chế phẩm chứa chất trừ côn trùng hoặc trừ nấm, trừ chất phủ bề mặt"
       ],
@@ -1487,7 +1487,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3808599",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Thuốc bảo quản gỗ, là chế phẩm chứa chất trừ côn trùng hoặc trừ nấm, trừ chất phủ bề mặt"
       ],
@@ -1505,7 +1505,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3808",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hàng hóa đã nêu trong Chú giải phân nhóm 2 của Chương này"
       ],
@@ -1539,7 +1539,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38086",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Đóng gói với khối lượng tịnh không quá 300 g"
       ],
@@ -1557,7 +1557,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380861",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hương vòng chống muỗi"
       ],
@@ -1575,7 +1575,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380861",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Tấm thuốc diệt muỗi (SEN)"
       ],
@@ -1593,7 +1593,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380861",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dạng bình xịt"
       ],
@@ -1611,7 +1611,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380861",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Loại khác, dạng lỏng"
       ],
@@ -1629,7 +1629,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380861",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Loại khác, có chức năng khử mùi"
       ],
@@ -1647,7 +1647,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380861",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hương vòng chống muỗi"
       ],
@@ -1665,7 +1665,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380861",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Tấm thuốc diệt muỗi (SEN)"
       ],
@@ -1683,7 +1683,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380861",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dạng bình xịt"
       ],
@@ -1701,7 +1701,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380861",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Loại khác, dạng lỏng"
       ],
@@ -1719,7 +1719,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380861",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Loại khác, có chức năng khử mùi"
       ],
@@ -1751,7 +1751,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38086",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Đóng gói với khối lượng tịnh trên 300 g nhưng không quá 7,5 kg"
       ],
@@ -1769,7 +1769,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380862",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Bột dùng làm hương vòng chống muỗi"
       ],
@@ -1787,7 +1787,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380862",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hương vòng chống muỗi"
       ],
@@ -1805,7 +1805,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380862",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Tấm thuốc diệt muỗi (SEN)"
       ],
@@ -1823,7 +1823,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380862",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dạng bình xịt"
       ],
@@ -1841,7 +1841,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380862",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Loại khác, dạng lỏng"
       ],
@@ -1859,7 +1859,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380862",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Bột dùng làm hương vòng chống muỗi"
       ],
@@ -1877,7 +1877,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380862",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hương vòng chống muỗi"
       ],
@@ -1895,7 +1895,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380862",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Tấm thuốc diệt muỗi (SEN)"
       ],
@@ -1913,7 +1913,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380862",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dạng bình xịt"
       ],
@@ -1931,7 +1931,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380862",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Loại khác, dạng lỏng"
       ],
@@ -1963,7 +1963,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38086",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Đóng gói với khối lượng tịnh không quá 300 g"
       ],
@@ -1981,7 +1981,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38086",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Đóng gói với khối lượng tịnh trên 300 g nhưng không quá 7,5 kg"
       ],
@@ -1999,7 +1999,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380869",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Bột dùng làm hương vòng chống muỗi"
       ],
@@ -2017,7 +2017,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380869",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Bột dùng làm hương vòng chống muỗi"
       ],
@@ -2035,7 +2035,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3808",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hàng hóa đã nêu trong Chú giải phân nhóm 1 của Chương này"
       ],
@@ -2053,7 +2053,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3808",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hàng hóa đã nêu trong Chú giải phân nhóm 2 của Chương này"
       ],
@@ -2071,7 +2071,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38089",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Thuốc trừ côn trùng"
       ],
@@ -2089,7 +2089,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380891",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các chế phẩm trung gian chứa 2-(methylpropyl-phenol methylcarbamate)"
       ],
@@ -2107,7 +2107,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380891",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Loại khác, dạng bột dùng làm hương vòng chống muỗi"
       ],
@@ -2125,7 +2125,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380891",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dạng bình xịt"
       ],
@@ -2143,7 +2143,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380891",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hương vòng chống muỗi"
       ],
@@ -2161,7 +2161,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380891",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Tấm thuốc diệt muỗi (SEN)"
       ],
@@ -2179,7 +2179,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380891",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các chế phẩm trung gian chứa 2-(methylpropyl-phenol methylcarbamate)"
       ],
@@ -2197,7 +2197,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380891",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Loại khác, dạng bột dùng làm hương vòng chống muỗi"
       ],
@@ -2215,7 +2215,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380891",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dạng bình xịt"
       ],
@@ -2233,7 +2233,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380891",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hương vòng chống muỗi"
       ],
@@ -2251,7 +2251,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380891",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Tấm thuốc diệt muỗi (SEN)"
       ],
@@ -2269,7 +2269,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3808919",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Có chức năng khử mùi (SEN)"
       ],
@@ -2287,7 +2287,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3808919",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Có chức năng khử mùi (SEN)"
       ],
@@ -2305,7 +2305,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38089",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Thuốc trừ nấm"
       ],
@@ -2323,7 +2323,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380892",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dạng bình xịt"
       ],
@@ -2355,7 +2355,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3808921",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Với hàm lượng validamycin không quá 3% tính theo khối lượng tịnh"
       ],
@@ -2387,7 +2387,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3808921",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Với hàm lượng validamycin không quá 3% tính theo khối lượng tịnh"
       ],
@@ -2405,7 +2405,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380892",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dạng bình xịt"
       ],
@@ -2423,7 +2423,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38089",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Thuốc diệt cỏ, thuốc chống nẩy mầm và thuốc điều hòa sinh trưởng cây trồng"
       ],
@@ -2441,7 +2441,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380893",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Thuốc diệt cỏ"
       ],
@@ -2459,7 +2459,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3808931",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dạng bình xịt"
       ],
@@ -2477,7 +2477,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3808931",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dạng bình xịt"
       ],
@@ -2495,7 +2495,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380893",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Thuốc chống nảy mầm"
       ],
@@ -2513,7 +2513,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380893",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Thuốc điều hòa sinh trưởng cây trồng"
       ],
@@ -2531,7 +2531,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38089",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Thuốc khử trùng"
       ],
@@ -2549,7 +2549,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380894",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Có chứa hỗn hợp các axit hắc ín than đá và các chất kiềm"
       ],
@@ -2567,7 +2567,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380894",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Loại khác, dạng bình xịt"
       ],
@@ -2585,7 +2585,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380894",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Có chứa hỗn hợp các axit hắc ín than đá và các chất kiềm"
       ],
@@ -2603,7 +2603,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380894",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Loại khác, dạng bình xịt"
       ],
@@ -2621,7 +2621,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38089",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Thuốc trừ côn trùng"
       ],
@@ -2639,7 +2639,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38089",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Thuốc trừ nấm"
       ],
@@ -2657,7 +2657,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38089",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Thuốc diệt cỏ, thuốc chống nẩy mầm và thuốc điều hòa sinh trưởng cây trồng"
       ],
@@ -2675,7 +2675,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38089",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Thuốc khử trùng"
       ],
@@ -2693,7 +2693,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380899",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Thuốc bảo quản gỗ, chứa chất diệt côn trùng hoặc trừ nấm"
       ],
@@ -2711,7 +2711,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_380899",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Thuốc bảo quản gỗ, chứa chất diệt côn trùng hoặc trừ nấm"
       ],
@@ -2720,6 +2720,962 @@
       "nguon": "bieu:38089910#1",
       "trich": "- - - Thuốc bảo quản gỗ, chứa chất diệt côn trùng hoặc trừ nấm",
       "vanTay": "a34485dba9ed7facd38d25b1d7d0813cf6e1d4919a4a7246157afd1f5f3952de"
+    },
+    {
+      "id": "hs:bieu:3808:8102",
+      "nut": "bieu:3808",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:1:a:2#1",
+      "moNguonVanTay": "5bd81a6777762f8b1c8dae7783cebabaeec46adaad84572322a62210f1a4c511",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3808 (theo chú giải loại trừ) không?",
+      "trich": "(2) Thuốc trừ côn trùng, thuốc diệt loài gặm nhấm, thuốc trừ nấm, thuốc diệt cỏ, thuốc chống nảy mầm và thuốc điều hòa sinh trưởng cây trồng, thuốc khử trùng và các sản phẩm tương tự, đã đóng gói theo cách thức được mô tả ở nhóm 38.08;",
+      "nguon": "chuong:38:cg:1:a:2#1",
+      "vanTay": "5bd81a6777762f8b1c8dae7783cebabaeec46adaad84572322a62210f1a4c511"
+    },
+    {
+      "id": "hs:bieu:3808:8103",
+      "nut": "bieu:3808",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3808:ct:52#1",
+      "moNguonVanTay": "3ad39de184ac85ebd30c5e093a2076f6cfb7af73c1691f953c896ff962bf72b3",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3808 (theo chú giải loại trừ) không?",
+      "trich": "(c) Thuốc sát trùng, thuốc trừ côn trùng,..., có tính chất cơ bản của dược phẩm, kể cả các thuốc thú y (nhóm 30.03 hoặc 30.04)",
+      "nguon": "nhom:3808:ct:52#1",
+      "vanTay": "3ad39de184ac85ebd30c5e093a2076f6cfb7af73c1691f953c896ff962bf72b3"
+    },
+    {
+      "id": "hs:bieu:3808:8104",
+      "nut": "bieu:3808",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3808:ct:53#1",
+      "moNguonVanTay": "fb8f299690a0e3744c77a5c2ce39966869aa1140d21276930901a10d7756e9d3",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3808 (theo chú giải loại trừ) không?",
+      "trich": "(d) Các chất khử mùi trong phòng đã điều chế, có hoặc không có các thuộc tính sát trùng (nhóm 33.07).\n***",
+      "nguon": "nhom:3808:ct:53#1",
+      "vanTay": "fb8f299690a0e3744c77a5c2ce39966869aa1140d21276930901a10d7756e9d3"
+    },
+    {
+      "id": "hs:bieu:3808:8105",
+      "nut": "bieu:3808",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:1:a#1",
+      "moNguonVanTay": "85a0162a92f7fa2a7cbd0340e27f9637af77c82cefa564f7dc2f322be03550c0",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3808 (theo chú giải loại trừ) không?",
+      "trich": "(a) Các nguyên tố hoặc các hợp chất được xác định về mặt hóa học riêng biệt trừ những trường hợp sau:",
+      "nguon": "chuong:38:cg:1:a#1",
+      "vanTay": "85a0162a92f7fa2a7cbd0340e27f9637af77c82cefa564f7dc2f322be03550c0"
+    },
+    {
+      "id": "hs:bieu:3808:8106",
+      "nut": "bieu:3808",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:1:b#1",
+      "moNguonVanTay": "6ca40b4c506e237741ca5186e2b527620c88444d9006d8b56b1027faa4a99b84",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3808 (theo chú giải loại trừ) không?",
+      "trich": "(b) Hỗn hợp hóa chất với thực phẩm hoặc các chất có giá trị dinh dưỡng khác, dùng trong quá trình chế biến thực phẩm cho người (thường thuộc nhóm 21.06);",
+      "nguon": "chuong:38:cg:1:b#1",
+      "vanTay": "6ca40b4c506e237741ca5186e2b527620c88444d9006d8b56b1027faa4a99b84"
+    },
+    {
+      "id": "hs:bieu:3808:8107",
+      "nut": "bieu:3808",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:1:c#1",
+      "moNguonVanTay": "2936489c38dad98fd81353d1053c1f9002a73f6ac6c38c7ac5b55cef8802612f",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3808 (theo chú giải loại trừ) không?",
+      "trich": "c) Các sản phẩm của nhóm 24.04",
+      "nguon": "chuong:38:cg:1:c#1",
+      "vanTay": "2936489c38dad98fd81353d1053c1f9002a73f6ac6c38c7ac5b55cef8802612f"
+    },
+    {
+      "id": "hs:bieu:3808:8108",
+      "nut": "bieu:3808",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:1:d#1",
+      "moNguonVanTay": "9a75544f4ae30b1053fba72497b2d227fd4b21bd59ae7040683d7774e03ab4e8",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3808 (theo chú giải loại trừ) không?",
+      "trich": "(d) Xỉ, tro và cặn (kể cả bùn cặn, trừ bùn cặn của nước thải), chứa kim loại, arsen hoặc hỗn hợp của chúng và thoả mãn các yêu cầu của Chú giải 3(a) hoặc 3(b) thuộc Chương 26 (nhóm 26.20);",
+      "nguon": "chuong:38:cg:1:d#1",
+      "vanTay": "9a75544f4ae30b1053fba72497b2d227fd4b21bd59ae7040683d7774e03ab4e8"
+    },
+    {
+      "id": "hs:bieu:3808:8109",
+      "nut": "bieu:3808",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:1:e#1",
+      "moNguonVanTay": "5e9bd3acafb65f9f66b45293d16b451dc6738d09c2dce634df6dc23f0e8a78e9",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3808 (theo chú giải loại trừ) không?",
+      "trich": "(e) Dược phẩm (nhóm 30.03 hoặc 30.04); ",
+      "nguon": "chuong:38:cg:1:e#1",
+      "vanTay": "5e9bd3acafb65f9f66b45293d16b451dc6738d09c2dce634df6dc23f0e8a78e9"
+    },
+    {
+      "id": "hs:bieu:3808:8110",
+      "nut": "bieu:3808",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:1:f#1",
+      "moNguonVanTay": "6fc79ba414173792ffd237e7c7dc195937c0e7ac514bb8e53f6200056087a8db",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3808 (theo chú giải loại trừ) không?",
+      "trich": "(f) Chất xúc tác đã qua sử dụng của loại dùng cho tách kim loại cơ bản hoặc dùng cho sản xuất các hợp chất hóa học của kim loại cơ bản (nhóm 26.20), chất xúc tác đã qua sử dụng của loại dùng chủ yếu cho việc thu hồi kim loại quý (nhóm 71.12) hoặc chất xúc tác gồm các kim loại hoặc các hợp kim kim loại ở dạng, ví dụ, dạng bột mịn hoặc dạng lưới dệt (Phần XIV hoặc XV).",
+      "nguon": "chuong:38:cg:1:f#1",
+      "vanTay": "6fc79ba414173792ffd237e7c7dc195937c0e7ac514bb8e53f6200056087a8db"
+    },
+    {
+      "id": "hs:bieu:3808:8111",
+      "nut": "bieu:3808",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:5#2",
+      "moNguonVanTay": "a56b2c7d5636f492d40a0c972e0593e57dd81b3f11fa5aeac62b3e95a8aa174f",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3808 (theo chú giải loại trừ) không?",
+      "trich": "Bùn cặn đã làm ổn định khi thích hợp để sử dụng như phân bón bị loại trừ (Chương 31).",
+      "nguon": "chuong:38:cg:5#2",
+      "vanTay": "a56b2c7d5636f492d40a0c972e0593e57dd81b3f11fa5aeac62b3e95a8aa174f"
+    },
+    {
+      "id": "hs:bieu:3808:8201",
+      "nut": "bieu:3808",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38085",
+        "bieu:38089"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác:",
+      "nguon": "bieu:38089#1",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:3808:8202",
+      "nut": "bieu:3808",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38086",
+        "bieu:38089"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác:",
+      "nguon": "bieu:38089#1",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:38085:8201",
+      "nut": "bieu:38085",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:380852",
+        "bieu:380859"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác:",
+      "nguon": "bieu:380859#1",
+      "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+    },
+    {
+      "id": "hs:bieu:380852:8201",
+      "nut": "bieu:380852",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38085210",
+        "bieu:38085290"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:38085290#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:380852:8202",
+      "nut": "bieu:380852",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38085220",
+        "bieu:38085290"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:38085290#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:380859:8201",
+      "nut": "bieu:380859",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:3808591",
+        "bieu:3808599"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác:",
+      "nguon": "bieu:3808599#1",
+      "vanTay": "101cd2f1b2e252f25ebd66890fbb4140fdc144e049187c5cb4c74fafc62c4835"
+    },
+    {
+      "id": "hs:bieu:380859:8202",
+      "nut": "bieu:380859",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:3808592",
+        "bieu:3808599"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác:",
+      "nguon": "bieu:3808599#1",
+      "vanTay": "101cd2f1b2e252f25ebd66890fbb4140fdc144e049187c5cb4c74fafc62c4835"
+    },
+    {
+      "id": "hs:bieu:380859:8203",
+      "nut": "bieu:380859",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:3808593",
+        "bieu:3808599"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác:",
+      "nguon": "bieu:3808599#1",
+      "vanTay": "101cd2f1b2e252f25ebd66890fbb4140fdc144e049187c5cb4c74fafc62c4835"
+    },
+    {
+      "id": "hs:bieu:380859:8204",
+      "nut": "bieu:380859",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38085940",
+        "bieu:3808599"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác:",
+      "nguon": "bieu:3808599#1",
+      "vanTay": "101cd2f1b2e252f25ebd66890fbb4140fdc144e049187c5cb4c74fafc62c4835"
+    },
+    {
+      "id": "hs:bieu:380859:8205",
+      "nut": "bieu:380859",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38085950",
+        "bieu:3808599"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác:",
+      "nguon": "bieu:3808599#1",
+      "vanTay": "101cd2f1b2e252f25ebd66890fbb4140fdc144e049187c5cb4c74fafc62c4835"
+    },
+    {
+      "id": "hs:bieu:380859:8206",
+      "nut": "bieu:380859",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38085960",
+        "bieu:3808599"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác:",
+      "nguon": "bieu:3808599#1",
+      "vanTay": "101cd2f1b2e252f25ebd66890fbb4140fdc144e049187c5cb4c74fafc62c4835"
+    },
+    {
+      "id": "hs:bieu:3808591:8201",
+      "nut": "bieu:3808591",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38085911",
+        "bieu:38085919"
+      ],
+      "cach": "TRU",
+      "trich": "- - - - Loại khác",
+      "nguon": "bieu:38085919#1",
+      "vanTay": "b989ae2ce11e1929b1ec2486a01c0e3d4a238c037238ce9625e1f0ce280c23e2"
+    },
+    {
+      "id": "hs:bieu:3808592:8201",
+      "nut": "bieu:3808592",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38085921",
+        "bieu:38085929"
+      ],
+      "cach": "TRU",
+      "trich": "- - - - Loại khác",
+      "nguon": "bieu:38085929#1",
+      "vanTay": "b989ae2ce11e1929b1ec2486a01c0e3d4a238c037238ce9625e1f0ce280c23e2"
+    },
+    {
+      "id": "hs:bieu:3808593:8201",
+      "nut": "bieu:3808593",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38085931",
+        "bieu:38085939"
+      ],
+      "cach": "TRU",
+      "trich": "- - - - Loại khác",
+      "nguon": "bieu:38085939#1",
+      "vanTay": "b989ae2ce11e1929b1ec2486a01c0e3d4a238c037238ce9625e1f0ce280c23e2"
+    },
+    {
+      "id": "hs:bieu:3808599:8201",
+      "nut": "bieu:3808599",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38085991",
+        "bieu:38085999"
+      ],
+      "cach": "TRU",
+      "trich": "- - - - Loại khác",
+      "nguon": "bieu:38085999#1",
+      "vanTay": "b989ae2ce11e1929b1ec2486a01c0e3d4a238c037238ce9625e1f0ce280c23e2"
+    },
+    {
+      "id": "hs:bieu:38086:8201",
+      "nut": "bieu:38086",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:380861",
+        "bieu:380869"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác:",
+      "nguon": "bieu:380869#1",
+      "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+    },
+    {
+      "id": "hs:bieu:38086:8202",
+      "nut": "bieu:38086",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:380862",
+        "bieu:380869"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác:",
+      "nguon": "bieu:380869#1",
+      "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+    },
+    {
+      "id": "hs:bieu:38086140:8102",
+      "nut": "bieu:38086140",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc các phân nhóm cụ thể đứng trước cùng cấp (38086110, 38086120, 38086130) không?",
+      "trich": "- - - Loại khác, dạng lỏng",
+      "nguon": "bieu:38086140#1",
+      "vanTay": "f0dab4e6dd2485e612c7e1132362d40ea48b72d6a9f8bc58de6f9d0ffb93d450"
+    },
+    {
+      "id": "hs:bieu:380861:8201",
+      "nut": "bieu:380861",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38086110",
+        "bieu:38086140"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác, dạng lỏng",
+      "nguon": "bieu:38086140#1",
+      "vanTay": "f0dab4e6dd2485e612c7e1132362d40ea48b72d6a9f8bc58de6f9d0ffb93d450"
+    },
+    {
+      "id": "hs:bieu:380861:8202",
+      "nut": "bieu:380861",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38086120",
+        "bieu:38086140"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác, dạng lỏng",
+      "nguon": "bieu:38086140#1",
+      "vanTay": "f0dab4e6dd2485e612c7e1132362d40ea48b72d6a9f8bc58de6f9d0ffb93d450"
+    },
+    {
+      "id": "hs:bieu:380861:8203",
+      "nut": "bieu:380861",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38086130",
+        "bieu:38086140"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác, dạng lỏng",
+      "nguon": "bieu:38086140#1",
+      "vanTay": "f0dab4e6dd2485e612c7e1132362d40ea48b72d6a9f8bc58de6f9d0ffb93d450"
+    },
+    {
+      "id": "hs:bieu:38086150:8102",
+      "nut": "bieu:38086150",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc các phân nhóm cụ thể đứng trước cùng cấp (38086110, 38086120, 38086130, 38086140) không?",
+      "trich": "- - - Loại khác, có chức năng khử mùi",
+      "nguon": "bieu:38086150#1",
+      "vanTay": "9265ec43e6ac22f0c89c662469b66ded72babfe72125e97a0e39292db1f9d331"
+    },
+    {
+      "id": "hs:bieu:380861:8204",
+      "nut": "bieu:380861",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38086110",
+        "bieu:38086150"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác, có chức năng khử mùi",
+      "nguon": "bieu:38086150#1",
+      "vanTay": "9265ec43e6ac22f0c89c662469b66ded72babfe72125e97a0e39292db1f9d331"
+    },
+    {
+      "id": "hs:bieu:380861:8205",
+      "nut": "bieu:380861",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38086120",
+        "bieu:38086150"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác, có chức năng khử mùi",
+      "nguon": "bieu:38086150#1",
+      "vanTay": "9265ec43e6ac22f0c89c662469b66ded72babfe72125e97a0e39292db1f9d331"
+    },
+    {
+      "id": "hs:bieu:380861:8206",
+      "nut": "bieu:380861",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38086130",
+        "bieu:38086150"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác, có chức năng khử mùi",
+      "nguon": "bieu:38086150#1",
+      "vanTay": "9265ec43e6ac22f0c89c662469b66ded72babfe72125e97a0e39292db1f9d331"
+    },
+    {
+      "id": "hs:bieu:380861:8207",
+      "nut": "bieu:380861",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38086140",
+        "bieu:38086150"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác, có chức năng khử mùi",
+      "nguon": "bieu:38086150#1",
+      "vanTay": "9265ec43e6ac22f0c89c662469b66ded72babfe72125e97a0e39292db1f9d331"
+    },
+    {
+      "id": "hs:bieu:380861:8208",
+      "nut": "bieu:380861",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38086110",
+        "bieu:38086190"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:38086190#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:380861:8209",
+      "nut": "bieu:380861",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38086120",
+        "bieu:38086190"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:38086190#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:380861:8210",
+      "nut": "bieu:380861",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38086130",
+        "bieu:38086190"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:38086190#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:380861:8211",
+      "nut": "bieu:380861",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38086140",
+        "bieu:38086190"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:38086190#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:380861:8212",
+      "nut": "bieu:380861",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38086150",
+        "bieu:38086190"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:38086190#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:38086250:8102",
+      "nut": "bieu:38086250",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc các phân nhóm cụ thể đứng trước cùng cấp (38086210, 38086220, 38086230, 38086240) không?",
+      "trich": "- - - Loại khác, dạng lỏng",
+      "nguon": "bieu:38086250#1",
+      "vanTay": "f0dab4e6dd2485e612c7e1132362d40ea48b72d6a9f8bc58de6f9d0ffb93d450"
+    },
+    {
+      "id": "hs:bieu:380862:8201",
+      "nut": "bieu:380862",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38086210",
+        "bieu:38086250"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác, dạng lỏng",
+      "nguon": "bieu:38086250#1",
+      "vanTay": "f0dab4e6dd2485e612c7e1132362d40ea48b72d6a9f8bc58de6f9d0ffb93d450"
+    },
+    {
+      "id": "hs:bieu:380862:8202",
+      "nut": "bieu:380862",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38086220",
+        "bieu:38086250"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác, dạng lỏng",
+      "nguon": "bieu:38086250#1",
+      "vanTay": "f0dab4e6dd2485e612c7e1132362d40ea48b72d6a9f8bc58de6f9d0ffb93d450"
+    },
+    {
+      "id": "hs:bieu:380862:8203",
+      "nut": "bieu:380862",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38086230",
+        "bieu:38086250"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác, dạng lỏng",
+      "nguon": "bieu:38086250#1",
+      "vanTay": "f0dab4e6dd2485e612c7e1132362d40ea48b72d6a9f8bc58de6f9d0ffb93d450"
+    },
+    {
+      "id": "hs:bieu:380862:8204",
+      "nut": "bieu:380862",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38086240",
+        "bieu:38086250"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác, dạng lỏng",
+      "nguon": "bieu:38086250#1",
+      "vanTay": "f0dab4e6dd2485e612c7e1132362d40ea48b72d6a9f8bc58de6f9d0ffb93d450"
+    },
+    {
+      "id": "hs:bieu:380862:8205",
+      "nut": "bieu:380862",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38086210",
+        "bieu:38086290"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:38086290#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:380862:8206",
+      "nut": "bieu:380862",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38086220",
+        "bieu:38086290"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:38086290#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:380862:8207",
+      "nut": "bieu:380862",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38086230",
+        "bieu:38086290"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:38086290#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:380862:8208",
+      "nut": "bieu:380862",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38086240",
+        "bieu:38086290"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:38086290#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:380862:8209",
+      "nut": "bieu:380862",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38086250",
+        "bieu:38086290"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:38086290#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:380869:8201",
+      "nut": "bieu:380869",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38086910",
+        "bieu:38086990"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:38086990#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:38089:8201",
+      "nut": "bieu:38089",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:380891",
+        "bieu:380899"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác:",
+      "nguon": "bieu:380899#1",
+      "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+    },
+    {
+      "id": "hs:bieu:38089:8202",
+      "nut": "bieu:38089",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:380892",
+        "bieu:380899"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác:",
+      "nguon": "bieu:380899#1",
+      "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+    },
+    {
+      "id": "hs:bieu:38089:8203",
+      "nut": "bieu:38089",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:380893",
+        "bieu:380899"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác:",
+      "nguon": "bieu:380899#1",
+      "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+    },
+    {
+      "id": "hs:bieu:38089:8204",
+      "nut": "bieu:38089",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:380894",
+        "bieu:380899"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác:",
+      "nguon": "bieu:380899#1",
+      "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+    },
+    {
+      "id": "hs:bieu:38089120:8102",
+      "nut": "bieu:38089120",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc các phân nhóm cụ thể đứng trước cùng cấp (38089110) không?",
+      "trich": "- - - Loại khác, dạng bột dùng làm hương vòng chống muỗi",
+      "nguon": "bieu:38089120#1",
+      "vanTay": "2a5809ec7a6d994d5acae3b61a32e8a80d9d8b6c04dea7aff2944f737bfe3098"
+    },
+    {
+      "id": "hs:bieu:380891:8201",
+      "nut": "bieu:380891",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38089110",
+        "bieu:38089120"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác, dạng bột dùng làm hương vòng chống muỗi",
+      "nguon": "bieu:38089120#1",
+      "vanTay": "2a5809ec7a6d994d5acae3b61a32e8a80d9d8b6c04dea7aff2944f737bfe3098"
+    },
+    {
+      "id": "hs:bieu:380891:8202",
+      "nut": "bieu:380891",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38089110",
+        "bieu:3808919"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác:",
+      "nguon": "bieu:3808919#1",
+      "vanTay": "101cd2f1b2e252f25ebd66890fbb4140fdc144e049187c5cb4c74fafc62c4835"
+    },
+    {
+      "id": "hs:bieu:380891:8203",
+      "nut": "bieu:380891",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38089120",
+        "bieu:3808919"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác:",
+      "nguon": "bieu:3808919#1",
+      "vanTay": "101cd2f1b2e252f25ebd66890fbb4140fdc144e049187c5cb4c74fafc62c4835"
+    },
+    {
+      "id": "hs:bieu:380891:8204",
+      "nut": "bieu:380891",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38089130",
+        "bieu:3808919"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác:",
+      "nguon": "bieu:3808919#1",
+      "vanTay": "101cd2f1b2e252f25ebd66890fbb4140fdc144e049187c5cb4c74fafc62c4835"
+    },
+    {
+      "id": "hs:bieu:380891:8205",
+      "nut": "bieu:380891",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38089140",
+        "bieu:3808919"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác:",
+      "nguon": "bieu:3808919#1",
+      "vanTay": "101cd2f1b2e252f25ebd66890fbb4140fdc144e049187c5cb4c74fafc62c4835"
+    },
+    {
+      "id": "hs:bieu:380891:8206",
+      "nut": "bieu:380891",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38089150",
+        "bieu:3808919"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác:",
+      "nguon": "bieu:3808919#1",
+      "vanTay": "101cd2f1b2e252f25ebd66890fbb4140fdc144e049187c5cb4c74fafc62c4835"
+    },
+    {
+      "id": "hs:bieu:3808919:8201",
+      "nut": "bieu:3808919",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38089191",
+        "bieu:38089199"
+      ],
+      "cach": "TRU",
+      "trich": "- - - - Loại khác",
+      "nguon": "bieu:38089199#1",
+      "vanTay": "b989ae2ce11e1929b1ec2486a01c0e3d4a238c037238ce9625e1f0ce280c23e2"
+    },
+    {
+      "id": "hs:bieu:380892:8201",
+      "nut": "bieu:380892",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:3808921",
+        "bieu:38089290"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:38089290#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:3808921:8201",
+      "nut": "bieu:3808921",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38089211",
+        "bieu:38089219"
+      ],
+      "cach": "TRU",
+      "trich": "- - - - Loại khác",
+      "nguon": "bieu:38089219#1",
+      "vanTay": "b989ae2ce11e1929b1ec2486a01c0e3d4a238c037238ce9625e1f0ce280c23e2"
+    },
+    {
+      "id": "hs:bieu:3808931:8201",
+      "nut": "bieu:3808931",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38089311",
+        "bieu:38089319"
+      ],
+      "cach": "TRU",
+      "trich": "- - - - Loại khác",
+      "nguon": "bieu:38089319#1",
+      "vanTay": "b989ae2ce11e1929b1ec2486a01c0e3d4a238c037238ce9625e1f0ce280c23e2"
+    },
+    {
+      "id": "hs:bieu:38089420:8102",
+      "nut": "bieu:38089420",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc các phân nhóm cụ thể đứng trước cùng cấp (38089410) không?",
+      "trich": "- - - Loại khác, dạng bình xịt",
+      "nguon": "bieu:38089420#1",
+      "vanTay": "170a5a6507d111aba891c80e7b98f8ae8ba0a3b2e4b90c9b61dfcd00b64152ca"
+    },
+    {
+      "id": "hs:bieu:380894:8201",
+      "nut": "bieu:380894",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38089410",
+        "bieu:38089420"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác, dạng bình xịt",
+      "nguon": "bieu:38089420#1",
+      "vanTay": "170a5a6507d111aba891c80e7b98f8ae8ba0a3b2e4b90c9b61dfcd00b64152ca"
+    },
+    {
+      "id": "hs:bieu:380894:8202",
+      "nut": "bieu:380894",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38089410",
+        "bieu:38089490"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:38089490#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:380894:8203",
+      "nut": "bieu:380894",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38089420",
+        "bieu:38089490"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:38089490#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:380899:8201",
+      "nut": "bieu:380899",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38089910",
+        "bieu:38089990"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:38089990#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
     }
   ],
   "ma6": [
@@ -2790,10 +3746,10 @@
       "cap": 6,
       "ten": "- - Đóng gói với khối lượng tịnh không quá 300 g:",
       "laLoaiKhac": false,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Sản phẩm thuộc nhóm 3808 thỏa mãn trực tiếp mô tả của mã 380861: Đóng gói với khối lượng tịnh không quá 300 g.",
-      "cauHoi": null,
+      "cauHoi": "[SOÁT 5 LUẬT — LUẬT 3 & CHUYỂN_DIEM_MO_HO — SỬA] Trong dieu-kien.jsonl Chương 38, nhiều trục phan_nhanh_* đặt daTri: false (không có tapDu) trên các nhánh có thể đồng thời đúng trên cùng một sản phẩm: điển hình là phan_nhanh_bieu_380861 đặt bieu:38086140 (\"- - - Loại khác, dạng l",
       "dieuKienIds": [
         "hs:bieu:38086:8101",
         "hs:bieu:380861:8101",
@@ -3466,10 +4422,10 @@
       "cap": 8,
       "ten": "- - - Hương vòng chống muỗi",
       "laLoaiKhac": false,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Sản phẩm thuộc nhóm 3808 thỏa mãn trực tiếp mô tả của mã 38086110: Hương vòng chống muỗi.",
-      "cauHoi": null,
+      "cauHoi": "[SOÁT 5 LUẬT — LUẬT 3 & CHUYỂN_DIEM_MO_HO — SỬA] Trong dieu-kien.jsonl Chương 38, nhiều trục phan_nhanh_* đặt daTri: false (không có tapDu) trên các nhánh có thể đồng thời đúng trên cùng một sản phẩm: điển hình là phan_nhanh_bieu_380861 đặt bieu:38086140 (\"- - - Loại khác, dạng l",
       "dieuKienIds": [
         "hs:bieu:38086110:8101"
       ],
@@ -3488,10 +4444,10 @@
       "cap": 8,
       "ten": "- - - Tấm thuốc diệt muỗi (SEN)",
       "laLoaiKhac": false,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Sản phẩm thuộc nhóm 3808 thỏa mãn trực tiếp mô tả của mã 38086120: Tấm thuốc diệt muỗi (SEN).",
-      "cauHoi": null,
+      "cauHoi": "[SOÁT 5 LUẬT — LUẬT 3 & CHUYỂN_DIEM_MO_HO — SỬA] Trong dieu-kien.jsonl Chương 38, nhiều trục phan_nhanh_* đặt daTri: false (không có tapDu) trên các nhánh có thể đồng thời đúng trên cùng một sản phẩm: điển hình là phan_nhanh_bieu_380861 đặt bieu:38086140 (\"- - - Loại khác, dạng l",
       "dieuKienIds": [
         "hs:bieu:38086120:8101"
       ],
@@ -3510,10 +4466,10 @@
       "cap": 8,
       "ten": "- - - Dạng bình xịt",
       "laLoaiKhac": false,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Sản phẩm thuộc nhóm 3808 thỏa mãn trực tiếp mô tả của mã 38086130: Dạng bình xịt.",
-      "cauHoi": null,
+      "cauHoi": "[SOÁT 5 LUẬT — LUẬT 3 & CHUYỂN_DIEM_MO_HO — SỬA] Trong dieu-kien.jsonl Chương 38, nhiều trục phan_nhanh_* đặt daTri: false (không có tapDu) trên các nhánh có thể đồng thời đúng trên cùng một sản phẩm: điển hình là phan_nhanh_bieu_380861 đặt bieu:38086140 (\"- - - Loại khác, dạng l",
       "dieuKienIds": [
         "hs:bieu:38086130:8101"
       ],
@@ -3532,10 +4488,10 @@
       "cap": 8,
       "ten": "- - - Loại khác, dạng lỏng",
       "laLoaiKhac": false,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Sản phẩm thuộc nhóm 3808 thỏa mãn trực tiếp mô tả của mã 38086140: Loại khác, dạng lỏng.",
-      "cauHoi": null,
+      "cauHoi": "[SOÁT 5 LUẬT — LUẬT 3 & CHUYỂN_DIEM_MO_HO — SỬA] Trong dieu-kien.jsonl Chương 38, nhiều trục phan_nhanh_* đặt daTri: false (không có tapDu) trên các nhánh có thể đồng thời đúng trên cùng một sản phẩm: điển hình là phan_nhanh_bieu_380861 đặt bieu:38086140 (\"- - - Loại khác, dạng l",
       "dieuKienIds": [
         "hs:bieu:38086140:8101"
       ],
@@ -3591,10 +4547,10 @@
       "cap": 8,
       "ten": "- - - Loại khác, có chức năng khử mùi",
       "laLoaiKhac": false,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Sản phẩm thuộc nhóm 3808 thỏa mãn trực tiếp mô tả của mã 38086150: Loại khác, có chức năng khử mùi.",
-      "cauHoi": null,
+      "cauHoi": "[SOÁT 5 LUẬT — LUẬT 3 & CHUYỂN_DIEM_MO_HO — SỬA] Trong dieu-kien.jsonl Chương 38, nhiều trục phan_nhanh_* đặt daTri: false (không có tapDu) trên các nhánh có thể đồng thời đúng trên cùng một sản phẩm: điển hình là phan_nhanh_bieu_380861 đặt bieu:38086140 (\"- - - Loại khác, dạng l",
       "dieuKienIds": [
         "hs:bieu:38086150:8101"
       ],
@@ -3662,10 +4618,10 @@
       "cap": 8,
       "ten": "- - - Loại khác",
       "laLoaiKhac": true,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Phân nhóm phần bù (38086190) cho các sản phẩm thuộc bieu:380861 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
-      "cauHoi": null,
+      "cauHoi": "[SOÁT 5 LUẬT — LUẬT 3 & CHUYỂN_DIEM_MO_HO — SỬA] Trong dieu-kien.jsonl Chương 38, nhiều trục phan_nhanh_* đặt daTri: false (không có tapDu) trên các nhánh có thể đồng thời đúng trên cùng một sản phẩm: điển hình là phan_nhanh_bieu_380861 đặt bieu:38086140 (\"- - - Loại khác, dạng l",
       "dieuKienIds": [
         "hs:bieu:38086190:8101",
         "hs:bieu:38086190:8102",
@@ -4585,5 +5541,37 @@
       ]
     }
   ],
-  "diemMoHo": []
+  "diemMoHo": [
+    {
+      "id": "mo-ho:soat:38:1",
+      "nut": "bieu:380861",
+      "cauHoi": "[SOÁT 5 LUẬT — LUẬT 3 & CHUYỂN_DIEM_MO_HO — SỬA] Trong dieu-kien.jsonl Chương 38, nhiều trục phan_nhanh_* đặt daTri: false (không có tapDu) trên các nhánh có thể đồng thời đúng trên cùng một sản phẩm: điển hình là phan_nhanh_bieu_380861 đặt bieu:38086140 (\"- - - Loại khác, dạng lỏng\") đối lập đơn trị với bieu:38086150 (\"- - - Loại khác, có chức năng khử mùi\"), phan_nhanh_bieu_38151 (3815.11 chứa niken × 3815.12 chứa kim loại quý), phan_nhanh_bieu_38221 (3822.11 sốt rét × 3822.12 Zika/Aedes × 3822.13 nhóm máu) và phan_nhanh_bieu_38248 (3824.81..3824.89 chứa các hóa chất kiểm soát khác nhau). Có bắt buộc sửa sang daTri: true / tách trục và mở vùng chồng cho 3808.61.40 × 3808.61.50 không?",
+      "cachHieu": [
+        "Cách hiểu 1 (SỬA theo Luật 3 & CHUYỂN_DIEM_MO_HO): Hỏi câu bắt buộc \"Một món hàng có thể vừa là A vừa là B không?\": CÓ — một chế phẩm diệt côn trùng/khử trùng đóng gói <= 300 g (không phải bình xịt) có thể đồng thời ở dạng lỏng (3808.61.40) VÀ có chức năng khử mùi (3808.61.50); một chất xúc tác có nền có thể đồng thời chứa cả niken (3815.11) lẫn kim loại quý (3815.12); một bộ kit chẩn đoán đa tác nhân có thể phát hiện đồng thời sốt rét và Zika/Aedes (3822.11 × 3822.12); một hỗn hợp 3824.8 có thể chứa đồng thời nhiều chất trong 3824.81–3824.89. Phải tách trục / bật daTri: true và để mở vùng chồng 3808.61.40 × 3808.61.50.",
+        "Cách hiểu 2 (GIỮ của Người đọc): Giữ daTri: false cho tất cả các trục phan_nhanh_* nêu trên trong Chương 38."
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:380861#1",
+          "trich": "- - Đóng gói với khối lượng tịnh không quá 300 g:",
+          "vanTay": "e3a995ec0dba3e1ec5e6f06707cad87823563e66e81bf4f32106eacd92409bf4"
+        },
+        {
+          "idCau": "bieu:38086140#1",
+          "trich": "- - - Loại khác, dạng lỏng",
+          "vanTay": "f0dab4e6dd2485e612c7e1132362d40ea48b72d6a9f8bc58de6f9d0ffb93d450"
+        },
+        {
+          "idCau": "bieu:38086150#1",
+          "trich": "- - - Loại khác, có chức năng khử mùi",
+          "vanTay": "9265ec43e6ac22f0c89c662469b66ded72babfe72125e97a0e39292db1f9d331"
+        },
+        {
+          "idCau": "bieu:38086190#1",
+          "trich": "- - - Loại khác",
+          "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+        }
+      ]
+    }
+  ]
 }

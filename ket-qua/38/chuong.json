@@ -621,5 +621,27 @@
       ]
     }
   ],
-  "diemMoHo": []
+  "diemMoHo": [
+    {
+      "id": "mo-ho:chuong:38:1",
+      "nut": "chuong:38",
+      "cauHoi": "Chú giải 1(b) Chương 38 loại trừ \"Hỗn hợp hóa chất với thực phẩm hoặc các chất có giá trị dinh dưỡng khác, dùng trong quá trình chế biến thực phẩm cho người (thường thuộc nhóm 21.06)\", nhưng trong nhóm 38.24 lại có dòng 3824.99.70 \"Các chế phẩm hóa chất khác, dùng trong chế biến thực phẩm\". Đối với phụ gia thực phẩm hỗn hợp (chất bảo quản, chất nhũ hóa, chất ổn định, chất điều vị có pha chất mang như đường/tinh bột/dextrin/dầu thực vật), tiêu chí nào phân định giữa loại trừ sang nhóm 21.06 và ở lại nhóm 38.24?",
+      "cachHieu": [
+        "Cách hiểu 1: Nếu chế phẩm dùng chế biến thực phẩm cho người chỉ gồm các hóa chất phối trộn với nhau (không chứa thực phẩm hay chất có giá trị dinh dưỡng như đường, tinh bột, protein, dầu thực vật...) thì ở lại Chương 38 (nhóm 38.24); còn nếu có chứa thành phần là thực phẩm hoặc chất có giá trị dinh dưỡng dùng trong chế biến thực phẩm cho người thì bị loại trừ theo Chú giải 1(b) Chương 38 sang nhóm 21.06.",
+        "Cách hiểu 2: Nếu thành phần thực phẩm/chất có giá trị dinh dưỡng chỉ có mặt với tỷ lệ nhỏ đóng vai trò chất mang/chất pha loãng kỹ thuật cho phụ gia hóa học (không nhằm cung cấp giá trị dinh dưỡng) thì vẫn được xem xét vào nhóm 38.24 (3824.99.70)."
+      ],
+      "canCu": [
+        {
+          "idCau": "chuong:38:cg:1:b#1",
+          "trich": "(b) Hỗn hợp hóa chất với thực phẩm hoặc các chất có giá trị dinh dưỡng khác, dùng trong quá trình chế biến thực phẩm cho người (thường thuộc nhóm 21.06);",
+          "vanTay": "6ca40b4c506e237741ca5186e2b527620c88444d9006d8b56b1027faa4a99b84"
+        },
+        {
+          "idCau": "bieu:3824#1",
+          "trich": "Chất gắn đã điều chế dùng cho các loại khuôn đúc hoặc lõi đúc; các sản phẩm và chế phẩm hóa học của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan (kể cả các sản phẩm và chế phẩm chứa hỗn hợp các sản phẩm tự nhiên), chưa được chi tiết hoặc ghi ở nơi khác",
+          "vanTay": "d690e4631a9845817b1b84cf289a9ce19d88c9d7bf7686e7282709d9f5bfc891"
+        }
+      ]
+    }
+  ]
 }

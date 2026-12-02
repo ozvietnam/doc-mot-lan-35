@@ -408,7 +408,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Chất thử chẩn đoán bệnh hoặc chất thử thí nghiệm có lớp bồi, chất thử chẩn đoán hoặc chất thử thí nghiệm được điều chế có hoặc không có lớp bồi, có hoặc không đóng gói ở dạng bộ, trừ loại thuộc nhóm 30.06; các mẫu chuẩn được chứng nhận (1)"
       ],
@@ -426,7 +426,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3822",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Chất thử chẩn đoán bệnh hoặc chất thử thí nghiệm có lớp bồi, chất thử chẩn đoán hoặc chất thử thí nghiệm được điều chế có hoặc không có lớp bồi, có hoặc không đóng gói ở dạng bộ"
       ],
@@ -444,7 +444,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38221",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Cho bệnh sốt rét"
       ],
@@ -462,7 +462,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382211",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Cho bệnh sốt rét"
       ],
@@ -480,7 +480,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38221",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Cho Zika và các bệnh khác truyền qua muỗi thuộc chi Aedes"
       ],
@@ -498,7 +498,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382212",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Cho Zika và các bệnh khác truyền qua muỗi thuộc chi Aedes"
       ],
@@ -516,7 +516,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38221",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Để thử nhóm máu"
       ],
@@ -534,7 +534,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382213",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Để thử nhóm máu"
       ],
@@ -552,7 +552,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38221",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Cho bệnh sốt rét"
       ],
@@ -570,7 +570,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38221",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Cho Zika và các bệnh khác truyền qua muỗi thuộc chi Aedes"
       ],
@@ -588,7 +588,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38221",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Để thử nhóm máu"
       ],
@@ -619,7 +619,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3822",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Chất thử chẩn đoán bệnh hoặc chất thử thí nghiệm có lớp bồi, chất thử chẩn đoán hoặc chất thử thí nghiệm được điều chế có hoặc không có lớp bồi, có hoặc không đóng gói ở dạng bộ"
       ],
@@ -637,7 +637,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382290",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dải và băng chỉ thị màu dùng cho nồi hấp khử trùng (SEN)"
       ],
@@ -655,7 +655,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382290",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dải và băng chỉ thị màu dùng cho nồi hấp khử trùng (SEN)"
       ],
@@ -664,6 +664,247 @@
       "nguon": "bieu:38229010#1",
       "trich": "- - Dải và băng chỉ thị màu dùng cho nồi hấp khử trùng (SEN)",
       "vanTay": "d27e93afcd86ae257922e3642e0272d9032e99d93882b9b245e27d449bcde0d8"
+    },
+    {
+      "id": "hs:bieu:3822:8102",
+      "nut": "bieu:3822",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "bieu:3822#1",
+      "moNguonVanTay": "0d62c9e34325452659ec2fc0f4eab2f2e78fae955a445c6cabffcecd46f6ee82",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3822 (theo chú giải loại trừ) không?",
+      "trich": "Chất thử chẩn đoán bệnh hoặc chất thử thí nghiệm có lớp bồi, chất thử chẩn đoán hoặc chất thử thí nghiệm được điều chế có hoặc không có lớp bồi, có hoặc không đóng gói ở dạng bộ, trừ loại thuộc nhóm 30.06; các mẫu chuẩn được chứng nhận (1)",
+      "nguon": "bieu:3822#1",
+      "vanTay": "0d62c9e34325452659ec2fc0f4eab2f2e78fae955a445c6cabffcecd46f6ee82"
+    },
+    {
+      "id": "hs:bieu:3822:8103",
+      "nut": "bieu:3822",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:2:B#1",
+      "moNguonVanTay": "5bc3af0efe1e39b6b19f1f7c1e4f9335d4747905cf4549e6aae8501d1400a781",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3822 (theo chú giải loại trừ) không?",
+      "trich": "(B) Ngoại trừ các sản phẩm của Chương 28 hoặc 29, để phân loại các mẫu chuẩn được chứng nhận, nhóm 38.22 sẽ được ưu tiên trước so với bất cứ một nhóm nào khác trong Danh mục.",
+      "nguon": "chuong:38:cg:2:B#1",
+      "vanTay": "5bc3af0efe1e39b6b19f1f7c1e4f9335d4747905cf4549e6aae8501d1400a781"
+    },
+    {
+      "id": "hs:bieu:3822:8104",
+      "nut": "bieu:3822",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:3822:ct:35#1",
+      "moNguonVanTay": "1ea77decb92ebdec305d3fc3b79c1185dfb6dda879981b04f337bf6b4cbbbb6d",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3822 (theo chú giải loại trừ) không?",
+      "trich": "(c) Chất màu của nhóm 32.04, kể cả các chế phẩm được nêu tại Chú giải 3 của chương 32;",
+      "nguon": "nhom:3822:ct:35#1",
+      "vanTay": "1ea77decb92ebdec305d3fc3b79c1185dfb6dda879981b04f337bf6b4cbbbb6d"
+    },
+    {
+      "id": "hs:bieu:3822:8105",
+      "nut": "bieu:3822",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:1:a#1",
+      "moNguonVanTay": "85a0162a92f7fa2a7cbd0340e27f9637af77c82cefa564f7dc2f322be03550c0",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3822 (theo chú giải loại trừ) không?",
+      "trich": "(a) Các nguyên tố hoặc các hợp chất được xác định về mặt hóa học riêng biệt trừ những trường hợp sau:",
+      "nguon": "chuong:38:cg:1:a#1",
+      "vanTay": "85a0162a92f7fa2a7cbd0340e27f9637af77c82cefa564f7dc2f322be03550c0"
+    },
+    {
+      "id": "hs:bieu:3822:8106",
+      "nut": "bieu:3822",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:1:b#1",
+      "moNguonVanTay": "6ca40b4c506e237741ca5186e2b527620c88444d9006d8b56b1027faa4a99b84",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3822 (theo chú giải loại trừ) không?",
+      "trich": "(b) Hỗn hợp hóa chất với thực phẩm hoặc các chất có giá trị dinh dưỡng khác, dùng trong quá trình chế biến thực phẩm cho người (thường thuộc nhóm 21.06);",
+      "nguon": "chuong:38:cg:1:b#1",
+      "vanTay": "6ca40b4c506e237741ca5186e2b527620c88444d9006d8b56b1027faa4a99b84"
+    },
+    {
+      "id": "hs:bieu:3822:8107",
+      "nut": "bieu:3822",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:1:c#1",
+      "moNguonVanTay": "2936489c38dad98fd81353d1053c1f9002a73f6ac6c38c7ac5b55cef8802612f",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3822 (theo chú giải loại trừ) không?",
+      "trich": "c) Các sản phẩm của nhóm 24.04",
+      "nguon": "chuong:38:cg:1:c#1",
+      "vanTay": "2936489c38dad98fd81353d1053c1f9002a73f6ac6c38c7ac5b55cef8802612f"
+    },
+    {
+      "id": "hs:bieu:3822:8108",
+      "nut": "bieu:3822",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:1:d#1",
+      "moNguonVanTay": "9a75544f4ae30b1053fba72497b2d227fd4b21bd59ae7040683d7774e03ab4e8",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3822 (theo chú giải loại trừ) không?",
+      "trich": "(d) Xỉ, tro và cặn (kể cả bùn cặn, trừ bùn cặn của nước thải), chứa kim loại, arsen hoặc hỗn hợp của chúng và thoả mãn các yêu cầu của Chú giải 3(a) hoặc 3(b) thuộc Chương 26 (nhóm 26.20);",
+      "nguon": "chuong:38:cg:1:d#1",
+      "vanTay": "9a75544f4ae30b1053fba72497b2d227fd4b21bd59ae7040683d7774e03ab4e8"
+    },
+    {
+      "id": "hs:bieu:3822:8109",
+      "nut": "bieu:3822",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:1:e#1",
+      "moNguonVanTay": "5e9bd3acafb65f9f66b45293d16b451dc6738d09c2dce634df6dc23f0e8a78e9",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3822 (theo chú giải loại trừ) không?",
+      "trich": "(e) Dược phẩm (nhóm 30.03 hoặc 30.04); ",
+      "nguon": "chuong:38:cg:1:e#1",
+      "vanTay": "5e9bd3acafb65f9f66b45293d16b451dc6738d09c2dce634df6dc23f0e8a78e9"
+    },
+    {
+      "id": "hs:bieu:3822:8110",
+      "nut": "bieu:3822",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:1:f#1",
+      "moNguonVanTay": "6fc79ba414173792ffd237e7c7dc195937c0e7ac514bb8e53f6200056087a8db",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3822 (theo chú giải loại trừ) không?",
+      "trich": "(f) Chất xúc tác đã qua sử dụng của loại dùng cho tách kim loại cơ bản hoặc dùng cho sản xuất các hợp chất hóa học của kim loại cơ bản (nhóm 26.20), chất xúc tác đã qua sử dụng của loại dùng chủ yếu cho việc thu hồi kim loại quý (nhóm 71.12) hoặc chất xúc tác gồm các kim loại hoặc các hợp kim kim loại ở dạng, ví dụ, dạng bột mịn hoặc dạng lưới dệt (Phần XIV hoặc XV).",
+      "nguon": "chuong:38:cg:1:f#1",
+      "vanTay": "6fc79ba414173792ffd237e7c7dc195937c0e7ac514bb8e53f6200056087a8db"
+    },
+    {
+      "id": "hs:bieu:3822:8111",
+      "nut": "bieu:3822",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:5#2",
+      "moNguonVanTay": "a56b2c7d5636f492d40a0c972e0593e57dd81b3f11fa5aeac62b3e95a8aa174f",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3822 (theo chú giải loại trừ) không?",
+      "trich": "Bùn cặn đã làm ổn định khi thích hợp để sử dụng như phân bón bị loại trừ (Chương 31).",
+      "nguon": "chuong:38:cg:5#2",
+      "vanTay": "a56b2c7d5636f492d40a0c972e0593e57dd81b3f11fa5aeac62b3e95a8aa174f"
+    },
+    {
+      "id": "hs:bieu:3822:8201",
+      "nut": "bieu:3822",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38221",
+        "bieu:382290"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác:",
+      "nguon": "bieu:382290#1",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:382212:8102",
+      "nut": "bieu:382212",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc các phân nhóm cụ thể đứng trước cùng cấp (382211) không?",
+      "trich": "- - Cho Zika và các bệnh khác truyền qua muỗi thuộc chi Aedes",
+      "nguon": "bieu:382212#1",
+      "vanTay": "79f845f6091a9480f62190e24d59f4537bc511488a31a6c203fe6b317c030be1"
+    },
+    {
+      "id": "hs:bieu:38221:8201",
+      "nut": "bieu:38221",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:382211",
+        "bieu:382212"
+      ],
+      "cach": "TRU",
+      "trich": "- - Cho Zika và các bệnh khác truyền qua muỗi thuộc chi Aedes",
+      "nguon": "bieu:382212#1",
+      "vanTay": "79f845f6091a9480f62190e24d59f4537bc511488a31a6c203fe6b317c030be1"
+    },
+    {
+      "id": "hs:bieu:38221:8202",
+      "nut": "bieu:38221",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:382211",
+        "bieu:382219"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:382219#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:38221:8203",
+      "nut": "bieu:38221",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:382212",
+        "bieu:382219"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:382219#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:38221:8204",
+      "nut": "bieu:38221",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:382213",
+        "bieu:382219"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:382219#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:382290:8201",
+      "nut": "bieu:382290",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38229010",
+        "bieu:38229090"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:38229090#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
     }
   ],
   "ma6": [
@@ -673,10 +914,10 @@
       "cap": 6,
       "ten": "- - Cho bệnh sốt rét",
       "laLoaiKhac": false,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Sản phẩm thuộc nhóm 3822 thỏa mãn trực tiếp mô tả của mã 382211: Cho bệnh sốt rét.",
-      "cauHoi": null,
+      "cauHoi": "Chú giải 2(A)–(B) Chương 38 quy định \"mẫu chuẩn được chứng nhận\" (kèm giấy chứng nhận công bố giá trị các tính chất được chứng nhận, phương pháp xác định và độ tin cậy/không đảm bảo đo) được ưu tiên xếp vào nhóm 38.22 trước mọi nhóm khác trong Danh mục, ngoại trừ các sản phẩm của",
       "dieuKienIds": [
         "hs:bieu:38221:8101",
         "hs:bieu:382211:8101"
@@ -696,10 +937,10 @@
       "cap": 6,
       "ten": "- - Cho Zika và các bệnh khác truyền qua muỗi thuộc chi Aedes",
       "laLoaiKhac": false,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Sản phẩm thuộc nhóm 3822 thỏa mãn trực tiếp mô tả của mã 382212: Cho Zika và các bệnh khác truyền qua muỗi thuộc chi Aedes.",
-      "cauHoi": null,
+      "cauHoi": "Chú giải 2(A)–(B) Chương 38 quy định \"mẫu chuẩn được chứng nhận\" (kèm giấy chứng nhận công bố giá trị các tính chất được chứng nhận, phương pháp xác định và độ tin cậy/không đảm bảo đo) được ưu tiên xếp vào nhóm 38.22 trước mọi nhóm khác trong Danh mục, ngoại trừ các sản phẩm của",
       "dieuKienIds": [
         "hs:bieu:38221:8101",
         "hs:bieu:382212:8101"
@@ -719,10 +960,10 @@
       "cap": 6,
       "ten": "- - Để thử nhóm máu",
       "laLoaiKhac": false,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Sản phẩm thuộc nhóm 3822 thỏa mãn trực tiếp mô tả của mã 382213: Để thử nhóm máu.",
-      "cauHoi": null,
+      "cauHoi": "Chú giải 2(A)–(B) Chương 38 quy định \"mẫu chuẩn được chứng nhận\" (kèm giấy chứng nhận công bố giá trị các tính chất được chứng nhận, phương pháp xác định và độ tin cậy/không đảm bảo đo) được ưu tiên xếp vào nhóm 38.22 trước mọi nhóm khác trong Danh mục, ngoại trừ các sản phẩm của",
       "dieuKienIds": [
         "hs:bieu:38221:8101",
         "hs:bieu:382213:8101"
@@ -742,10 +983,10 @@
       "cap": 6,
       "ten": "- - Loại khác",
       "laLoaiKhac": true,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Phân nhóm phần bù (382219) cho các sản phẩm thuộc bieu:38221 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
-      "cauHoi": null,
+      "cauHoi": "Chú giải 2(A)–(B) Chương 38 quy định \"mẫu chuẩn được chứng nhận\" (kèm giấy chứng nhận công bố giá trị các tính chất được chứng nhận, phương pháp xác định và độ tin cậy/không đảm bảo đo) được ưu tiên xếp vào nhóm 38.22 trước mọi nhóm khác trong Danh mục, ngoại trừ các sản phẩm của",
       "dieuKienIds": [
         "hs:bieu:38221:8101",
         "hs:bieu:382219:8101",
@@ -804,10 +1045,10 @@
       "cap": 6,
       "ten": "- Loại khác:",
       "laLoaiKhac": true,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Phân nhóm phần bù (382290) cho các sản phẩm thuộc bieu:3822 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
-      "cauHoi": null,
+      "cauHoi": "Chú giải 2(A)–(B) Chương 38 quy định \"mẫu chuẩn được chứng nhận\" (kèm giấy chứng nhận công bố giá trị các tính chất được chứng nhận, phương pháp xác định và độ tin cậy/không đảm bảo đo) được ưu tiên xếp vào nhóm 38.22 trước mọi nhóm khác trong Danh mục, ngoại trừ các sản phẩm của",
       "dieuKienIds": [
         "hs:bieu:382290:8101"
       ],
@@ -828,10 +1069,10 @@
       "cap": 8,
       "ten": "- - Cho bệnh sốt rét",
       "laLoaiKhac": false,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Sản phẩm thuộc nhóm 3822 thỏa mãn trực tiếp mô tả của mã 38221100: Cho bệnh sốt rét.",
-      "cauHoi": null,
+      "cauHoi": "Chú giải 2(A)–(B) Chương 38 quy định \"mẫu chuẩn được chứng nhận\" (kèm giấy chứng nhận công bố giá trị các tính chất được chứng nhận, phương pháp xác định và độ tin cậy/không đảm bảo đo) được ưu tiên xếp vào nhóm 38.22 trước mọi nhóm khác trong Danh mục, ngoại trừ các sản phẩm của",
       "dieuKienIds": [
         "hs:bieu:38221100:8101"
       ],
@@ -850,10 +1091,10 @@
       "cap": 8,
       "ten": "- - Cho Zika và các bệnh khác truyền qua muỗi thuộc chi Aedes",
       "laLoaiKhac": false,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Sản phẩm thuộc nhóm 3822 thỏa mãn trực tiếp mô tả của mã 38221200: Cho Zika và các bệnh khác truyền qua muỗi thuộc chi Aedes.",
-      "cauHoi": null,
+      "cauHoi": "Chú giải 2(A)–(B) Chương 38 quy định \"mẫu chuẩn được chứng nhận\" (kèm giấy chứng nhận công bố giá trị các tính chất được chứng nhận, phương pháp xác định và độ tin cậy/không đảm bảo đo) được ưu tiên xếp vào nhóm 38.22 trước mọi nhóm khác trong Danh mục, ngoại trừ các sản phẩm của",
       "dieuKienIds": [
         "hs:bieu:38221200:8101"
       ],
@@ -872,10 +1113,10 @@
       "cap": 8,
       "ten": "- - Để thử nhóm máu",
       "laLoaiKhac": false,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Sản phẩm thuộc nhóm 3822 thỏa mãn trực tiếp mô tả của mã 38221300: Để thử nhóm máu.",
-      "cauHoi": null,
+      "cauHoi": "Chú giải 2(A)–(B) Chương 38 quy định \"mẫu chuẩn được chứng nhận\" (kèm giấy chứng nhận công bố giá trị các tính chất được chứng nhận, phương pháp xác định và độ tin cậy/không đảm bảo đo) được ưu tiên xếp vào nhóm 38.22 trước mọi nhóm khác trong Danh mục, ngoại trừ các sản phẩm của",
       "dieuKienIds": [
         "hs:bieu:38221300:8101"
       ],
@@ -894,10 +1135,10 @@
       "cap": 8,
       "ten": "- - Loại khác",
       "laLoaiKhac": true,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Phân nhóm phần bù (38221900) cho các sản phẩm thuộc bieu:382219 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
-      "cauHoi": null,
+      "cauHoi": "Chú giải 2(A)–(B) Chương 38 quy định \"mẫu chuẩn được chứng nhận\" (kèm giấy chứng nhận công bố giá trị các tính chất được chứng nhận, phương pháp xác định và độ tin cậy/không đảm bảo đo) được ưu tiên xếp vào nhóm 38.22 trước mọi nhóm khác trong Danh mục, ngoại trừ các sản phẩm của",
       "dieuKienIds": [
         "hs:bieu:38221900:8101"
       ],
@@ -916,10 +1157,10 @@
       "cap": 8,
       "ten": "- - Dải và băng chỉ thị màu dùng cho nồi hấp khử trùng (SEN)",
       "laLoaiKhac": false,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Sản phẩm thuộc nhóm 3822 thỏa mãn trực tiếp mô tả của mã 38229010: Dải và băng chỉ thị màu dùng cho nồi hấp khử trùng (SEN).",
-      "cauHoi": null,
+      "cauHoi": "Chú giải 2(A)–(B) Chương 38 quy định \"mẫu chuẩn được chứng nhận\" (kèm giấy chứng nhận công bố giá trị các tính chất được chứng nhận, phương pháp xác định và độ tin cậy/không đảm bảo đo) được ưu tiên xếp vào nhóm 38.22 trước mọi nhóm khác trong Danh mục, ngoại trừ các sản phẩm của",
       "dieuKienIds": [
         "hs:bieu:38229010:8101"
       ],
@@ -938,10 +1179,10 @@
       "cap": 8,
       "ten": "- - Loại khác",
       "laLoaiKhac": true,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Phân nhóm phần bù (38229090) cho các sản phẩm thuộc bieu:382290 không thỏa điều kiện của các nhánh cụ thể cùng cấp.",
-      "cauHoi": null,
+      "cauHoi": "Chú giải 2(A)–(B) Chương 38 quy định \"mẫu chuẩn được chứng nhận\" (kèm giấy chứng nhận công bố giá trị các tính chất được chứng nhận, phương pháp xác định và độ tin cậy/không đảm bảo đo) được ưu tiên xếp vào nhóm 38.22 trước mọi nhóm khác trong Danh mục, ngoại trừ các sản phẩm của",
       "dieuKienIds": [
         "hs:bieu:38229090:8101"
       ],
@@ -968,5 +1209,32 @@
       ]
     }
   ],
-  "diemMoHo": []
+  "diemMoHo": [
+    {
+      "id": "mo-ho:3822:1",
+      "nut": "bieu:3822",
+      "cauHoi": "Chú giải 2(A)–(B) Chương 38 quy định \"mẫu chuẩn được chứng nhận\" (kèm giấy chứng nhận công bố giá trị các tính chất được chứng nhận, phương pháp xác định và độ tin cậy/không đảm bảo đo) được ưu tiên xếp vào nhóm 38.22 trước mọi nhóm khác trong Danh mục, ngoại trừ các sản phẩm của Chương 28 hoặc Chương 29. Khi nhập khẩu chất chuẩn phòng thí nghiệm hoặc bộ kit chẩn đoán, tiêu chí nào phân định giữa nhóm 38.22 với Chương 28/29 và nhóm 30.06?",
+      "cachHieu": [
+        "Cách hiểu 1: Chỉ xếp vào 38.22 với quyền ưu tiên của Chú giải 2(B) khi mẫu chuẩn có đủ giấy chứng nhận đáp ứng Chú giải 2(A) và bản thân mẫu chuẩn KHÔNG phải là sản phẩm của Chương 28 hoặc Chương 29 (nếu là nguyên tố/hợp chất đơn chất xác định riêng biệt Chương 28/29 thì vẫn phân loại về Chương 28/29 dù có chứng nhận CRM); đồng thời đối với chất thử chẩn đoán bệnh, các mặt hàng thuộc nhóm 30.06 (như thuốc thử xác định nhóm máu/mô nhất định theo tên nhóm 38.22 \"trừ loại thuộc nhóm 30.06\") bị loại khỏi 38.22.",
+        "Cách hiểu 2: Mọi mẫu chuẩn có chứng nhận (CRM) dùng trong phân tích/hiệu chuẩn đều ưu tiên vào nhóm 38.22 bất kể bản chất hóa học là đơn chất Chương 28/29 hay hỗn hợp."
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:3822#1",
+          "trich": "Chất thử chẩn đoán bệnh hoặc chất thử thí nghiệm có lớp bồi, chất thử chẩn đoán hoặc chất thử thí nghiệm được điều chế có hoặc không có lớp bồi, có hoặc không đóng gói ở dạng bộ, trừ loại thuộc nhóm 30.06; các mẫu chuẩn được chứng nhận (1)",
+          "vanTay": "0d62c9e34325452659ec2fc0f4eab2f2e78fae955a445c6cabffcecd46f6ee82"
+        },
+        {
+          "idCau": "chuong:38:cg:2:A#1",
+          "trich": "(A) Theo mục đích của nhóm 38.22, thuật ngữ “mẫu chuẩn được chứng nhận” có nghĩa là các mẫu chuẩn được cấp một giấy chứng nhận công bố các giá trị của các tính chất được chứng nhận, các phương pháp để xác định những giá trị đó, độ tin cậy của mỗi giá trị phù hợp cho mục đích phân tích, kiểm định hoặc qui chiếu.",
+          "vanTay": "1fd60fec5c61edbf4524d9a79557857888ceb1b468b1caf2ede3bc4d80356b04"
+        },
+        {
+          "idCau": "chuong:38:cg:2:B#1",
+          "trich": "(B) Ngoại trừ các sản phẩm của Chương 28 hoặc 29, để phân loại các mẫu chuẩn được chứng nhận, nhóm 38.22 sẽ được ưu tiên trước so với bất cứ một nhóm nào khác trong Danh mục.",
+          "vanTay": "5bc3af0efe1e39b6b19f1f7c1e4f9335d4747905cf4549e6aae8501d1400a781"
+        }
+      ]
+    }
+  ]
 }

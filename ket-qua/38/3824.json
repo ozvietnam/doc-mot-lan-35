@@ -1096,7 +1096,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Chất gắn đã điều chế dùng cho các loại khuôn đúc hoặc lõi đúc; các sản phẩm và chế phẩm hóa học của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan (kể cả các sản phẩm và chế phẩm chứa hỗn hợp các sản phẩm tự nhiên), chưa được chi tiết hoặc ghi ở nơi khác"
       ],
@@ -1114,7 +1114,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3824",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các chất gắn đã điều chế dùng cho khuôn đúc hoặc lõi đúc"
       ],
@@ -1132,7 +1132,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382410",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các chất gắn đã điều chế dùng cho khuôn đúc hoặc lõi đúc"
       ],
@@ -1150,7 +1150,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3824",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Carbua kim loại không kết tụ trộn với nhau hoặc trộn với các chất gắn kim loại"
       ],
@@ -1168,7 +1168,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382430",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Carbua kim loại không kết tụ trộn với nhau hoặc trộn với các chất gắn kim loại"
       ],
@@ -1186,7 +1186,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3824",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Phụ gia đã điều chế dùng cho xi măng, vữa hoặc bê tông"
       ],
@@ -1204,7 +1204,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382440",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Phụ gia đã điều chế dùng cho xi măng, vữa hoặc bê tông"
       ],
@@ -1222,7 +1222,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3824",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Vữa và bê tông không chịu lửa"
       ],
@@ -1240,7 +1240,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382450",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Vữa và bê tông không chịu lửa"
       ],
@@ -1258,7 +1258,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3824",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Sorbitol trừ loại thuộc phân nhóm 2905.44"
       ],
@@ -1276,7 +1276,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382460",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Sorbitol trừ loại thuộc phân nhóm 2905.44"
       ],
@@ -1294,7 +1294,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3824",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hàng hóa đã nêu trong Chú giải phân nhóm 3 của Chương này"
       ],
@@ -1314,7 +1314,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38248",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Chứa oxirane (ethylene oxide)"
       ],
@@ -1332,7 +1332,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382481",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Chứa oxirane (ethylene oxide)"
       ],
@@ -1350,7 +1350,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38248",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Chứa polychlorinated biphenyls (PCBs), polychlorinated terphenyls (PCTs) hoặc polybrominated biphenyls (PBBs)"
       ],
@@ -1368,7 +1368,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382482",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Chứa polychlorinated biphenyls (PCBs), polychlorinated terphenyls (PCTs) hoặc polybrominated biphenyls (PBBs)"
       ],
@@ -1386,7 +1386,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38248",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Chứa tris(2,3-dibromopropyl) phosphate"
       ],
@@ -1404,7 +1404,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382483",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Chứa tris(2,3-dibromopropyl) phosphate"
       ],
@@ -1422,7 +1422,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38248",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Chứa aldrin (ISO), camphechlor (ISO) (toxaphene), chlordane (ISO), chlordecone (ISO), DDT (ISO) (clofenotane (INN), 1,1,1-trichloro-2,2-bis(p-chlorophenyl)ethane), dieldrin (ISO, INN), endosulfan (ISO), endrin (ISO), heptachlor (ISO) hoặc mirex (ISO))"
       ],
@@ -1440,7 +1440,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382484",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Chứa aldrin (ISO), camphechlor (ISO) (toxaphene), chlordane (ISO), chlordecone (ISO), DDT (ISO) (clofenotane (INN), 1,1,1-trichloro-2,2-bis(p-chlorophenyl)ethane), dieldrin (ISO, INN), endosulfan (ISO), endrin (ISO), heptachlor (ISO) hoặc mirex (ISO))"
       ],
@@ -1458,7 +1458,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38248",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Chứa 1,2,3,4,5,6-hexachlorocyclohexane (HCH (ISO)), kể cả lindane (ISO, INN)"
       ],
@@ -1476,7 +1476,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382485",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Chứa 1,2,3,4,5,6-hexachlorocyclohexane (HCH (ISO)), kể cả lindane (ISO, INN)"
       ],
@@ -1494,7 +1494,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38248",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Chứa pentachlorobenzene (ISO) hoặc hexachlorobenzene (ISO)"
       ],
@@ -1512,7 +1512,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382486",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Chứa pentachlorobenzene (ISO) hoặc hexachlorobenzene (ISO)"
       ],
@@ -1530,7 +1530,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38248",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Chứa perfluorooctane sulphonic axit, muối của nó, perfluorooctane sulphonamides, hoặc perfluorooctane sulphonyl fluoride"
       ],
@@ -1548,7 +1548,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382487",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Chứa perfluorooctane sulphonic axit, muối của nó, perfluorooctane sulphonamides, hoặc perfluorooctane sulphonyl fluoride"
       ],
@@ -1566,7 +1566,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38248",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Chứa tetra-, penta-, hexa-, hepta- hoặc octabromodiphenyl ethers"
       ],
@@ -1584,7 +1584,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382488",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Chứa tetra-, penta-, hexa-, hepta- hoặc octabromodiphenyl ethers"
       ],
@@ -1602,7 +1602,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38248",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Chứa các paraffin đã clo hóa mạch ngắn"
       ],
@@ -1620,7 +1620,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382489",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Chứa các paraffin đã clo hóa mạch ngắn"
       ],
@@ -1638,7 +1638,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3824",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các chất gắn đã điều chế dùng cho khuôn đúc hoặc lõi đúc"
       ],
@@ -1656,7 +1656,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3824",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Carbua kim loại không kết tụ trộn với nhau hoặc trộn với các chất gắn kim loại"
       ],
@@ -1674,7 +1674,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3824",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Phụ gia đã điều chế dùng cho xi măng, vữa hoặc bê tông"
       ],
@@ -1692,7 +1692,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3824",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Vữa và bê tông không chịu lửa"
       ],
@@ -1710,7 +1710,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3824",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Sorbitol trừ loại thuộc phân nhóm 2905.44"
       ],
@@ -1728,7 +1728,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3824",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hàng hóa đã nêu trong Chú giải phân nhóm 3 của Chương này"
       ],
@@ -1746,7 +1746,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38249",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hỗn hợp và chế phẩm chủ yếu chứa (5-ethyl-2- methyl-2-oxido-1,3,2-dioxaphosphinan-5-yl)methyl methyl methylphosphonate và bis[(5-ethyl-2-methyl-2-oxido-1,3,2- dioxaphosphinan-5-yl)methyl] methylphosphonate"
       ],
@@ -1764,7 +1764,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382491",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hỗn hợp và chế phẩm chủ yếu chứa (5-ethyl-2- methyl-2-oxido-1,3,2-dioxaphosphinan-5-yl)methyl methyl methylphosphonate và bis[(5-ethyl-2-methyl-2-oxido-1,3,2- dioxaphosphinan-5-yl)methyl] methylphosphonate"
       ],
@@ -1782,7 +1782,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38249",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các este polyglycol của axit methylphosphonic"
       ],
@@ -1800,7 +1800,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382492",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các este polyglycol của axit methylphosphonic"
       ],
@@ -1818,7 +1818,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38249",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hỗn hợp và chế phẩm chủ yếu chứa (5-ethyl-2- methyl-2-oxido-1,3,2-dioxaphosphinan-5-yl)methyl methyl methylphosphonate và bis[(5-ethyl-2-methyl-2-oxido-1,3,2- dioxaphosphinan-5-yl)methyl] methylphosphonate"
       ],
@@ -1836,7 +1836,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_38249",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các este polyglycol của axit methylphosphonic"
       ],
@@ -1854,7 +1854,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382499",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các chất tẩy mực, chất sửa giấy nến (stencil correctors), chất lỏng dùng để xóa và các băng để xóa khác (trừ những hàng hóa thuộc nhóm 96.12), đã đóng gói để bán lẻ"
       ],
@@ -1872,7 +1872,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382499",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Bột nhão để sao in với thành phần cơ bản là gelatin, ở dạng rời hoặc dùng ngay (ví dụ, bồi trên giấy hoặc trên vật liệu dệt)"
       ],
@@ -1890,7 +1890,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382499",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hỗn hợp dung môi vô cơ (SEN)"
       ],
@@ -1908,7 +1908,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382499",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dầu acetone (SEN)"
       ],
@@ -1926,7 +1926,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382499",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các chế phẩm hóa chất có chứa bột ngọt (monosodium glutamate)"
       ],
@@ -1944,7 +1944,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382499",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các chế phẩm hóa chất khác, dùng trong chế biến thực phẩm"
       ],
@@ -1962,7 +1962,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382499",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các chất tẩy mực, chất sửa giấy nến (stencil correctors), chất lỏng dùng để xóa và các băng để xóa khác (trừ những hàng hóa thuộc nhóm 96.12), đã đóng gói để bán lẻ"
       ],
@@ -1980,7 +1980,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382499",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Bột nhão để sao in với thành phần cơ bản là gelatin, ở dạng rời hoặc dùng ngay (ví dụ, bồi trên giấy hoặc trên vật liệu dệt)"
       ],
@@ -1998,7 +1998,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382499",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hỗn hợp dung môi vô cơ (SEN)"
       ],
@@ -2016,7 +2016,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382499",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dầu acetone (SEN)"
       ],
@@ -2034,7 +2034,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382499",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các chế phẩm hóa chất có chứa bột ngọt (monosodium glutamate)"
       ],
@@ -2052,7 +2052,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_382499",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các chế phẩm hóa chất khác, dùng trong chế biến thực phẩm"
       ],
@@ -2070,7 +2070,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3824999",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Naphthenic axit, muối không tan trong nước của chúng và este của chúng"
       ],
@@ -2088,7 +2088,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_3824999",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Naphthenic axit, muối không tan trong nước của chúng và este của chúng"
       ],
@@ -2097,6 +2097,457 @@
       "nguon": "bieu:38249991#1",
       "trich": "- - - - Naphthenic axit, muối không tan trong nước của chúng và este của chúng",
       "vanTay": "541474266507cb41e551e5584afde4af8e0bb8055a459b24e7e8d4a74ae88a20"
+    },
+    {
+      "id": "hs:bieu:3824:8102",
+      "nut": "bieu:3824",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:1:b#1",
+      "moNguonVanTay": "6ca40b4c506e237741ca5186e2b527620c88444d9006d8b56b1027faa4a99b84",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3824 (theo chú giải loại trừ) không?",
+      "trich": "(b) Hỗn hợp hóa chất với thực phẩm hoặc các chất có giá trị dinh dưỡng khác, dùng trong quá trình chế biến thực phẩm cho người (thường thuộc nhóm 21.06);",
+      "nguon": "chuong:38:cg:1:b#1",
+      "vanTay": "6ca40b4c506e237741ca5186e2b527620c88444d9006d8b56b1027faa4a99b84"
+    },
+    {
+      "id": "hs:bieu:3824:8103",
+      "nut": "bieu:3824",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "phan:VI:kq:13#3",
+      "moNguonVanTay": "1ae46613a768669102ac712e127901bd211bc6ab90ab09a744bab3df678316ef",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3824 (theo chú giải loại trừ) không?",
+      "trich": "Tuy nhiên, cần lưu ý rằng nhóm 38.27 được ưu tiên hơn nhóm 38.24 vì nhóm này không đề cập đến những hàng hóa đó theo tên hoặc nhóm chức.",
+      "nguon": "phan:VI:kq:13#3",
+      "vanTay": "1ae46613a768669102ac712e127901bd211bc6ab90ab09a744bab3df678316ef"
+    },
+    {
+      "id": "hs:bieu:3824:8104",
+      "nut": "bieu:3824",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:3:d#1",
+      "moNguonVanTay": "12ca0b36fa34fc3988e379e97894890cf69e226f262a11db01e8375169bcf01d",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3824 (theo chú giải loại trừ) không?",
+      "trich": "(d) Chất sửa giấy nến (stencil correctors), các chất lỏng dùng để xoá và băng để xóa khác (trừ các sản phẩm thuộc nhóm 96.12), được đóng gói để bán lẻ; ",
+      "nguon": "chuong:38:cg:3:d#1",
+      "vanTay": "12ca0b36fa34fc3988e379e97894890cf69e226f262a11db01e8375169bcf01d"
+    },
+    {
+      "id": "hs:bieu:3824:8105",
+      "nut": "bieu:3824",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:1:a#1",
+      "moNguonVanTay": "85a0162a92f7fa2a7cbd0340e27f9637af77c82cefa564f7dc2f322be03550c0",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3824 (theo chú giải loại trừ) không?",
+      "trich": "(a) Các nguyên tố hoặc các hợp chất được xác định về mặt hóa học riêng biệt trừ những trường hợp sau:",
+      "nguon": "chuong:38:cg:1:a#1",
+      "vanTay": "85a0162a92f7fa2a7cbd0340e27f9637af77c82cefa564f7dc2f322be03550c0"
+    },
+    {
+      "id": "hs:bieu:3824:8106",
+      "nut": "bieu:3824",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:kq:9#1",
+      "moNguonVanTay": "a1274de7790f9b086d4498c11a2bca525fef42e672e969f0cb4a6df605c9b6f4",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3824 (theo chú giải loại trừ) không?",
+      "trich": "Theo mục đích của Chú giải 1(b) của Chương này, thuật ngữ \"thực phẩm hoặc các chất có giá trị dinh dưỡng khác\" chủ yếu bao gồm các sản phẩm có thể ăn được thuộc các Phần từ I đến IV.",
+      "nguon": "chuong:38:kq:9#1",
+      "vanTay": "a1274de7790f9b086d4498c11a2bca525fef42e672e969f0cb4a6df605c9b6f4"
+    },
+    {
+      "id": "hs:bieu:3824:8107",
+      "nut": "bieu:3824",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:1:c#1",
+      "moNguonVanTay": "2936489c38dad98fd81353d1053c1f9002a73f6ac6c38c7ac5b55cef8802612f",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3824 (theo chú giải loại trừ) không?",
+      "trich": "c) Các sản phẩm của nhóm 24.04",
+      "nguon": "chuong:38:cg:1:c#1",
+      "vanTay": "2936489c38dad98fd81353d1053c1f9002a73f6ac6c38c7ac5b55cef8802612f"
+    },
+    {
+      "id": "hs:bieu:3824:8108",
+      "nut": "bieu:3824",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:1:d#1",
+      "moNguonVanTay": "9a75544f4ae30b1053fba72497b2d227fd4b21bd59ae7040683d7774e03ab4e8",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3824 (theo chú giải loại trừ) không?",
+      "trich": "(d) Xỉ, tro và cặn (kể cả bùn cặn, trừ bùn cặn của nước thải), chứa kim loại, arsen hoặc hỗn hợp của chúng và thoả mãn các yêu cầu của Chú giải 3(a) hoặc 3(b) thuộc Chương 26 (nhóm 26.20);",
+      "nguon": "chuong:38:cg:1:d#1",
+      "vanTay": "9a75544f4ae30b1053fba72497b2d227fd4b21bd59ae7040683d7774e03ab4e8"
+    },
+    {
+      "id": "hs:bieu:3824:8109",
+      "nut": "bieu:3824",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:1:e#1",
+      "moNguonVanTay": "5e9bd3acafb65f9f66b45293d16b451dc6738d09c2dce634df6dc23f0e8a78e9",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3824 (theo chú giải loại trừ) không?",
+      "trich": "(e) Dược phẩm (nhóm 30.03 hoặc 30.04); ",
+      "nguon": "chuong:38:cg:1:e#1",
+      "vanTay": "5e9bd3acafb65f9f66b45293d16b451dc6738d09c2dce634df6dc23f0e8a78e9"
+    },
+    {
+      "id": "hs:bieu:3824:8110",
+      "nut": "bieu:3824",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:1:f#1",
+      "moNguonVanTay": "6fc79ba414173792ffd237e7c7dc195937c0e7ac514bb8e53f6200056087a8db",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3824 (theo chú giải loại trừ) không?",
+      "trich": "(f) Chất xúc tác đã qua sử dụng của loại dùng cho tách kim loại cơ bản hoặc dùng cho sản xuất các hợp chất hóa học của kim loại cơ bản (nhóm 26.20), chất xúc tác đã qua sử dụng của loại dùng chủ yếu cho việc thu hồi kim loại quý (nhóm 71.12) hoặc chất xúc tác gồm các kim loại hoặc các hợp kim kim loại ở dạng, ví dụ, dạng bột mịn hoặc dạng lưới dệt (Phần XIV hoặc XV).",
+      "nguon": "chuong:38:cg:1:f#1",
+      "vanTay": "6fc79ba414173792ffd237e7c7dc195937c0e7ac514bb8e53f6200056087a8db"
+    },
+    {
+      "id": "hs:bieu:3824:8111",
+      "nut": "bieu:3824",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:38:cg:5#2",
+      "moNguonVanTay": "a56b2c7d5636f492d40a0c972e0593e57dd81b3f11fa5aeac62b3e95a8aa174f",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 3824 (theo chú giải loại trừ) không?",
+      "trich": "Bùn cặn đã làm ổn định khi thích hợp để sử dụng như phân bón bị loại trừ (Chương 31).",
+      "nguon": "chuong:38:cg:5#2",
+      "vanTay": "a56b2c7d5636f492d40a0c972e0593e57dd81b3f11fa5aeac62b3e95a8aa174f"
+    },
+    {
+      "id": "hs:bieu:3824:8112",
+      "nut": "bieu:3824",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "SO",
+      "nguong": "hs:chuong:38:7401",
+      "mo": "NGUONG",
+      "cauHoi": "Tinh thể nuôi cấy (trừ các bộ phận quang học) thuộc muối할로겐 kim loại kiềm/kiềm thổ hoặc magie oxit có trọng lượng mỗi tinh thể không dưới 2,5 g không?",
+      "trich": "(a) Tinh thể nuôi cấy (trừ các bộ phận quang học) có trọng lượng mỗi tinh thể không dưới 2,5 g, bằng oxit magiê hoặc các muối halogen của kim loại kiềm hoặc kiềm thổ;",
+      "nguon": "chuong:38:cg:3:a#1",
+      "vanTay": "baf821d622eb7bdeb2c2531cf2bc25b7aa60ad653b1d853542256e15d6344f12"
+    },
+    {
+      "id": "hs:bieu:382489:8102",
+      "nut": "bieu:382489",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "SO",
+      "nguong": "hs:chuong:38:7402",
+      "mo": "NGUONG",
+      "cauHoi": "Hỗn hợp hoặc chế phẩm có chứa parafin đã clo hóa mạch ngắn với mức độ clo hóa trên 48% tính theo khối lượng không?",
+      "trich": "Các paraffin đã clo hóa mạch ngắn là các hỗn hợp của các hợp chất, với mức độ clo hóa hơn 48% tính theo trọng lượng, với công thức phân tử sau: C x H (2x-y+2) Cl y, trong đó x = 10 - 13 và y = 1 - 13.",
+      "nguon": "chuong:38:cgpn:3#25",
+      "vanTay": "9596899bf2709c872a31e257a792075c59bc4cd28801a114f938adf54c0ad61e"
+    },
+    {
+      "id": "hs:bieu:3824:8201",
+      "nut": "bieu:3824",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:382410",
+        "bieu:38249"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác:",
+      "nguon": "bieu:38249#1",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:3824:8202",
+      "nut": "bieu:3824",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:382430",
+        "bieu:38249"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác:",
+      "nguon": "bieu:38249#1",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:3824:8203",
+      "nut": "bieu:3824",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:382440",
+        "bieu:38249"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác:",
+      "nguon": "bieu:38249#1",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:3824:8204",
+      "nut": "bieu:3824",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:382450",
+        "bieu:38249"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác:",
+      "nguon": "bieu:38249#1",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:3824:8205",
+      "nut": "bieu:3824",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:382460",
+        "bieu:38249"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác:",
+      "nguon": "bieu:38249#1",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:3824:8206",
+      "nut": "bieu:3824",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38248",
+        "bieu:38249"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác:",
+      "nguon": "bieu:38249#1",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:38249:8201",
+      "nut": "bieu:38249",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:382491",
+        "bieu:382499"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác:",
+      "nguon": "bieu:382499#1",
+      "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+    },
+    {
+      "id": "hs:bieu:38249:8202",
+      "nut": "bieu:38249",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:382492",
+        "bieu:382499"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác:",
+      "nguon": "bieu:382499#1",
+      "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+    },
+    {
+      "id": "hs:bieu:38249970:8102",
+      "nut": "bieu:38249970",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc các phân nhóm cụ thể đứng trước cùng cấp (38249910, 38249930, 38249940, 38249950, 38249960) không?",
+      "trich": "- - - Các chế phẩm hóa chất khác, dùng trong chế biến thực phẩm",
+      "nguon": "bieu:38249970#1",
+      "vanTay": "086618cb9aac6bfaf84b6bfff88f64f11e2af5d3236450d52ab91a7ac33115f0"
+    },
+    {
+      "id": "hs:bieu:382499:8201",
+      "nut": "bieu:382499",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38249910",
+        "bieu:38249970"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Các chế phẩm hóa chất khác, dùng trong chế biến thực phẩm",
+      "nguon": "bieu:38249970#1",
+      "vanTay": "086618cb9aac6bfaf84b6bfff88f64f11e2af5d3236450d52ab91a7ac33115f0"
+    },
+    {
+      "id": "hs:bieu:382499:8202",
+      "nut": "bieu:382499",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38249930",
+        "bieu:38249970"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Các chế phẩm hóa chất khác, dùng trong chế biến thực phẩm",
+      "nguon": "bieu:38249970#1",
+      "vanTay": "086618cb9aac6bfaf84b6bfff88f64f11e2af5d3236450d52ab91a7ac33115f0"
+    },
+    {
+      "id": "hs:bieu:382499:8203",
+      "nut": "bieu:382499",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38249940",
+        "bieu:38249970"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Các chế phẩm hóa chất khác, dùng trong chế biến thực phẩm",
+      "nguon": "bieu:38249970#1",
+      "vanTay": "086618cb9aac6bfaf84b6bfff88f64f11e2af5d3236450d52ab91a7ac33115f0"
+    },
+    {
+      "id": "hs:bieu:382499:8204",
+      "nut": "bieu:382499",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38249950",
+        "bieu:38249970"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Các chế phẩm hóa chất khác, dùng trong chế biến thực phẩm",
+      "nguon": "bieu:38249970#1",
+      "vanTay": "086618cb9aac6bfaf84b6bfff88f64f11e2af5d3236450d52ab91a7ac33115f0"
+    },
+    {
+      "id": "hs:bieu:382499:8205",
+      "nut": "bieu:382499",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38249960",
+        "bieu:38249970"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Các chế phẩm hóa chất khác, dùng trong chế biến thực phẩm",
+      "nguon": "bieu:38249970#1",
+      "vanTay": "086618cb9aac6bfaf84b6bfff88f64f11e2af5d3236450d52ab91a7ac33115f0"
+    },
+    {
+      "id": "hs:bieu:382499:8206",
+      "nut": "bieu:382499",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38249910",
+        "bieu:3824999"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác:",
+      "nguon": "bieu:3824999#1",
+      "vanTay": "101cd2f1b2e252f25ebd66890fbb4140fdc144e049187c5cb4c74fafc62c4835"
+    },
+    {
+      "id": "hs:bieu:382499:8207",
+      "nut": "bieu:382499",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38249930",
+        "bieu:3824999"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác:",
+      "nguon": "bieu:3824999#1",
+      "vanTay": "101cd2f1b2e252f25ebd66890fbb4140fdc144e049187c5cb4c74fafc62c4835"
+    },
+    {
+      "id": "hs:bieu:382499:8208",
+      "nut": "bieu:382499",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38249940",
+        "bieu:3824999"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác:",
+      "nguon": "bieu:3824999#1",
+      "vanTay": "101cd2f1b2e252f25ebd66890fbb4140fdc144e049187c5cb4c74fafc62c4835"
+    },
+    {
+      "id": "hs:bieu:382499:8209",
+      "nut": "bieu:382499",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38249950",
+        "bieu:3824999"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác:",
+      "nguon": "bieu:3824999#1",
+      "vanTay": "101cd2f1b2e252f25ebd66890fbb4140fdc144e049187c5cb4c74fafc62c4835"
+    },
+    {
+      "id": "hs:bieu:382499:8210",
+      "nut": "bieu:382499",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38249960",
+        "bieu:3824999"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác:",
+      "nguon": "bieu:3824999#1",
+      "vanTay": "101cd2f1b2e252f25ebd66890fbb4140fdc144e049187c5cb4c74fafc62c4835"
+    },
+    {
+      "id": "hs:bieu:382499:8211",
+      "nut": "bieu:382499",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38249970",
+        "bieu:3824999"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác:",
+      "nguon": "bieu:3824999#1",
+      "vanTay": "101cd2f1b2e252f25ebd66890fbb4140fdc144e049187c5cb4c74fafc62c4835"
+    },
+    {
+      "id": "hs:bieu:3824999:8201",
+      "nut": "bieu:3824999",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:38249991",
+        "bieu:38249999"
+      ],
+      "cach": "TRU",
+      "trich": "- - - - Loại khác",
+      "nguon": "bieu:38249999#1",
+      "vanTay": "b989ae2ce11e1929b1ec2486a01c0e3d4a238c037238ce9625e1f0ce280c23e2"
     }
   ],
   "ma6": [

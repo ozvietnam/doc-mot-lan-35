@@ -637,5 +637,37 @@
       ]
     }
   ],
-  "diemMoHo": []
+  "diemMoHo": [
+    {
+      "id": "mo-ho:chuong:37:1",
+      "nut": "chuong:37",
+      "cauHoi": "Chú giải 2 Chương 37 định nghĩa từ \"tạo ảnh\" liên quan đến quá trình tạo các ảnh có thể nhìn thấy được bằng cách chiếu tia sáng hoặc các dạng tia phát xạ khác lên bề mặt nhạy sáng, kể cả bề mặt cảm ứng nhiệt, trực tiếp hoặc gián tiếp. Đối với các tấm bản in offset phủ cảm quang, màng phim cảm quang mạch in (dry film photoresist) hoặc giấy cảm ứng nhiệt, tiêu chí nào phân ranh giữa vật liệu nhạy sáng/cảm ứng nhiệt thuộc Chương 37 với giấy/bìa/vật liệu dệt không nhạy sáng thuộc Chương 48, 49, Phần XI hoặc tấm/trục bản in đã chế tạo thuộc nhóm 84.42?",
+      "cachHieu": [
+        "Cách hiểu 1: Mọi tấm, phim (trừ giấy, bìa, vật liệu dệt) thuộc 37.01–37.02 hoặc giấy, bìa, vật liệu dệt thuộc 37.03 có phủ lớp chất nhạy ánh sáng hoặc bức xạ khác (kể cả bề mặt cảm ứng nhiệt) nhằm tạo ảnh nhìn thấy được trực tiếp hoặc gián tiếp theo Chú giải 2 Chương 37, ở trạng thái chưa phơi sáng (37.01–37.03) hoặc đã phơi sáng (37.04–37.06), đều thuộc Chương 37.",
+        "Cách hiểu 2: Giấy nhiệt in hóa đơn không hoạt động theo nguyên lý bức xạ quang học (hoặc bản in kim loại đã tạo hình ảnh sẵn để lắp lên máy in mà không còn ở bước tạo ảnh bằng bức xạ, hoặc phế liệu/phế thải theo Chú giải 1 Chương 37) không thuộc Chương 37 mà thuộc Chương 48, nhóm 84.42 hoặc nhóm phế liệu tương ứng."
+      ],
+      "canCu": [
+        {
+          "idCau": "chuong:37:cg:1#1",
+          "trich": "1. Chương này không bao gồm các phế liệu hoặc phế thải.",
+          "vanTay": "25d5ba38bbf13b75983e03308fef8877efa6e0e40c79ffc5dbef3e4e1de75e83"
+        },
+        {
+          "idCau": "chuong:37:cg:2#1",
+          "trich": "2. Trong Chương này từ “tạo ảnh” liên quan đến quá trình tạo các ảnh có thể nhìn thấy được, bằng cách chiếu tia sáng hoặc các dạng tia phát xạ khác lên bề mặt nhạy sáng, kể cả bề mặt cảm ứng nhiệt, trực tiếp hoặc gián tiếp.",
+          "vanTay": "a2b891fe5e52e35b512512b81cf9adce6b2328b3ac7e7f3473b97fb7a8027429"
+        },
+        {
+          "idCau": "bieu:3701#1",
+          "trich": "Các tấm và phim để tạo ảnh ở dạng phẳng, có phủ lớp chất nhạy, chưa phơi sáng, bằng vật liệu bất kỳ trừ giấy, bìa hoặc vật liệu dệt; phim in ngay dạng phẳng, có phủ lớp chất nhạy, chưa phơi sáng, đã hoặc chưa đóng gói",
+          "vanTay": "7100a4a54975bb8c85a68da4d4190717c2e4bec38665a2cd430150e02cfc6671"
+        },
+        {
+          "idCau": "bieu:3703#1",
+          "trich": "Giấy, bìa và vật liệu dệt để tạo ảnh, có phủ lớp chất nhạy, chưa phơi sáng",
+          "vanTay": "9bdd6f0796f9801ac4ebd9ce688f4e5dc321d4d1244e3d4615fbd7f4346852f7"
+        }
+      ]
+    }
+  ]
 }
